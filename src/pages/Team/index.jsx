@@ -1,0 +1,441 @@
+import React, { useRef } from 'react';
+import {
+  Box, Container, Typography, Grid, Chip, Stack, alpha,
+} from '@mui/material';
+import { motion, useInView } from 'framer-motion';
+import { BLUE, BLUE_DARK, BLUE_LIGHT, BLUE_MID, WHITE, DARK_BG } from '../../theme/theme.js';
+
+const PURPLE_BG = '#1E3A8A';
+
+/* ── Animations ── */
+const fadeUp = {
+  hidden: { opacity: 0, y: 32 },
+  visible: (d = 0) => ({ opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.4, 0, 0.2, 1], delay: d } }),
+};
+function AnimSection({ children, delay = 0, ...props }) {
+  const ref = useRef(null);
+  const inView = useInView(ref, { once: true, margin: '-60px' });
+  return (
+    <motion.div ref={ref} initial="hidden" animate={inView ? 'visible' : 'hidden'} variants={fadeUp} custom={delay} {...props}>
+      {children}
+    </motion.div>
+  );
+}
+
+/* ── Team Card ── */
+function TeamCard({ name, role, department, img, delay = 0, featured = false }) {
+  return (
+    <AnimSection delay={delay}>
+      <motion.div whileHover={{ y: -6 }} transition={{ duration: 0.25 }}>
+        <Box sx={{
+          background: WHITE,
+          border: `1.5px solid ${alpha(BLUE, 0.1)}`,
+          borderRadius: 4,
+          overflow: 'hidden',
+          boxShadow: `0 4px 20px ${alpha(BLUE, 0.07)}`,
+          transition: 'all 0.3s ease',
+          height: '100%',
+          '&:hover': {
+            borderColor: alpha(BLUE, 0.35),
+            boxShadow: `0 20px 48px ${alpha(BLUE, 0.18)}`,
+          },
+        }}>
+          {/* Top color bar */}
+          <Box sx={{
+            height: 5,
+            background: `linear-gradient(90deg, ${BLUE} 0%, ${BLUE_LIGHT} 100%)`,
+          }} />
+
+          <Box sx={{ p: featured ? 3.5 : 3, textAlign: 'center' }}>
+            {/* Avatar */}
+            <Box sx={{
+              width: featured ? 110 : 90,
+              height: featured ? 110 : 90,
+              borderRadius: '50%',
+              mx: 'auto',
+              mb: 2,
+              border: `3px solid ${alpha(BLUE, 0.2)}`,
+              boxShadow: `0 4px 20px ${alpha(BLUE, 0.15)}`,
+              overflow: 'hidden',
+              transition: 'border-color 0.3s ease',
+              '&:hover': { borderColor: BLUE },
+            }}>
+              <Box
+                component="img"
+                src={img}
+                alt={name}
+                sx={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }}
+              />
+            </Box>
+
+            {/* Name */}
+            <Typography sx={{
+              fontWeight: 700,
+              fontSize: featured ? '1rem' : '0.92rem',
+              color: DARK_BG, mb: 0.5, lineHeight: 1.3,
+            }}>
+              {name}
+            </Typography>
+
+            {/* Role badge */}
+            <Box sx={{
+              display: 'inline-block',
+              background: alpha(BLUE, 0.08),
+              border: `1px solid ${alpha(BLUE, 0.2)}`,
+              borderRadius: 50, px: 1.8, py: 0.4, mb: 0.8,
+            }}>
+              <Typography sx={{ color: BLUE, fontWeight: 700, fontSize: '0.72rem', letterSpacing: '0.05em' }}>
+                {role}
+              </Typography>
+            </Box>
+
+            {/* Department */}
+            {department && (
+              <Typography sx={{ color: '#888', fontSize: '0.78rem', lineHeight: 1.5 }}>
+                {department}
+              </Typography>
+            )}
+          </Box>
+        </Box>
+      </motion.div>
+    </AnimSection>
+  );
+}
+
+/* ── Section Header ── */
+function SectionHeader({ overline, title, subtitle, light = false }) {
+  return (
+    <AnimSection>
+      <Box sx={{ textAlign: 'center', mb: { xs: 5, md: 7 } }}>
+        <Typography sx={{
+          color: light ? BLUE_LIGHT : BLUE,
+          fontWeight: 700, fontSize: '0.78rem',
+          letterSpacing: '0.22em', textTransform: 'uppercase', mb: 1.5,
+        }}>
+          {overline}
+        </Typography>
+        <Typography variant="h2" sx={{
+          color: light ? WHITE : DARK_BG,
+          fontSize: { xs: '2rem', md: '3rem' }, mb: subtitle ? 2 : 0,
+        }}>
+          {title}
+        </Typography>
+        {subtitle && (
+          <Typography sx={{
+            color: light ? alpha(WHITE, 0.65) : '#777',
+            fontSize: '0.97rem', maxWidth: 560, mx: 'auto',
+          }}>
+            {subtitle}
+          </Typography>
+        )}
+      </Box>
+    </AnimSection>
+  );
+}
+
+/* ── Data ── */
+const COMMITTEE = [
+  { name: 'Dr. C. N. Ratnaweera',          role: 'Chairperson',         department: 'Department of Chemistry',        img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&q=80' },
+  { name: 'Dr. A. J. D. Perera',           role: 'Senior Treasurer',    department: 'Department of Botany',           img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&q=80' },
+  { name: 'Mr. J. M. S. S. B. Jayasundara', role: 'President',          department: '',                               img: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=300&q=80' },
+  { name: 'A. M. K. S. Aththanayake',      role: 'Secretary',           department: '',                               img: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=300&q=80' },
+  { name: 'H. M. C. K. Madhuwanthi',       role: 'Secretary',           department: '',                               img: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&q=80' },
+  { name: 'Y. N. Kodithuwakku',            role: 'Vice President',      department: '',                               img: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&q=80' },
+  { name: 'W. S. M. N. Thissera',          role: 'Junior Treasurer',    department: '',                               img: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&q=80' },
+  { name: 'K. K. M. S. Wickramathilaka',   role: 'Media Co-ordinator',  department: '',                               img: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&q=80' },
+  { name: 'W. M. A. S. Malinga',           role: 'Junior Co-ordinator', department: '',                               img: 'https://images.unsplash.com/photo-1504199367641-aba8151af406?w=300&q=80' },
+  { name: 'U. R. Weligamage',              role: 'Junior Editor',       department: '',                               img: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&q=80' },
+  { name: 'S. M. D. P. Karunarathna',      role: 'Junior Editor',       department: '',                               img: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&q=80' },
+  { name: 'A. W. M. Prabashwari',          role: 'Junior Editor',       department: '',                               img: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=300&q=80' },
+];
+
+const ADVISORY = [
+  { name: 'Dr. W. K. K. D. Siriwardana',  role: 'Advisory Board',  department: 'Department of Chemistry',        img: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=300&q=80' },
+  { name: 'Dr. E. J. K. P. Nandani',      role: 'Advisory Board',  department: 'Department of Mathematics',      img: 'https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=300&q=80' },
+  { name: 'Mr. S. S. Abeywickrama',       role: 'Advisory Board',  department: 'Department of Physics',          img: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=300&q=80' },
+  { name: 'Dr. R. M. L. Rajapaksha',      role: 'Advisory Board',  department: 'Department of Zoology',          img: 'https://images.unsplash.com/photo-1563515273-93baf23bd162?w=300&q=80' },
+  { name: 'Mr. K. A. D. S. Abeysekera',  role: 'Advisory Board',  department: 'Department of Computer Science', img: 'https://images.unsplash.com/photo-1582015752624-e8b1f20620b1?w=300&q=80' },
+];
+
+const EDITORIAL = [
+  { name: 'Prof. K. Masakorala',        role: 'Editorial Board', department: 'Department of Botany',   img: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=300&q=80' },
+  { name: 'Dr. H. A. D. S. D. Perera', role: 'Editorial Board', department: 'Department of Physics',  img: 'https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=300&q=80' },
+];
+
+const WEB_DEV = [
+  { name: 'Yushan Dismitha',         role: 'Developer', department: 'Department of Computer Science', img: 'https://images.unsplash.com/photo-1537511446984-935f663eb1f4?w=300&q=80' },
+  { name: 'Menuja Wickramathilaka',  role: 'Developer', department: 'Department of Computer Science', img: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=300&q=80' },
+  { name: 'Sahan Srimal',            role: 'Developer', department: 'Department of Computer Science', img: 'https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=300&q=80' },
+  { name: 'Dinithi Perera',          role: 'Developer', department: 'Department of Computer Science', img: 'https://images.unsplash.com/photo-1509967419530-da38b4704bc6?w=300&q=80' },
+];
+
+/* ═══════════════════════════════════════════════
+   TEAM PAGE
+════════════════════════════════════════════════ */
+export default function Team() {
+  return (
+    <Box>
+
+      {/* ── HERO ── */}
+      <Box sx={{
+        background: `linear-gradient(135deg, ${DARK_BG} 0%, ${PURPLE_BG} 50%, ${BLUE} 100%)`,
+        py: { xs: 12, md: 16 },
+        position: 'relative', overflow: 'hidden',
+      }}>
+        {[...Array(3)].map((_, i) => (
+          <Box key={i} sx={{
+            position: 'absolute', borderRadius: '50%',
+            border: `1px solid ${alpha(WHITE, 0.05)}`,
+            width: `${280 + i * 200}px`, height: `${280 + i * 200}px`,
+            top: '50%', left: '50%',
+            transform: 'translate(-50%, -50%)', pointerEvents: 'none',
+          }} />
+        ))}
+        <Container maxWidth="lg" sx={{ position: 'relative', zIndex: 2, textAlign: 'center' }}>
+          <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.1}>
+            <Typography sx={{
+              color: BLUE_LIGHT, fontWeight: 700, fontSize: '0.78rem',
+              letterSpacing: '0.25em', textTransform: 'uppercase', mb: 2,
+            }}>
+              RIUSS 2026
+            </Typography>
+          </motion.div>
+          <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.25}>
+            <Typography variant="h1" sx={{
+              color: WHITE, fontSize: { xs: '3rem', md: '5rem' },
+              fontWeight: 900, lineHeight: 1, mb: 2,
+            }}>
+              Our Team
+            </Typography>
+          </motion.div>
+          <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.4}>
+            <Typography sx={{
+              color: alpha(WHITE, 0.7), fontSize: { xs: '1rem', md: '1.1rem' },
+              maxWidth: 560, mx: 'auto', lineHeight: 1.8,
+            }}>
+              Meet the passionate individuals behind RIUSS who work tirelessly
+              to bring you an exceptional symposium experience.
+            </Typography>
+          </motion.div>
+
+          {/* Stats row */}
+          <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.55}>
+            <Stack direction="row" spacing={{ xs: 3, sm: 6 }} justifyContent="center" sx={{ mt: 6 }} flexWrap="wrap">
+              {[
+                { value: '4', label: 'Boards' },
+                { value: '25+', label: 'Members' },
+                { value: '7', label: 'Departments' },
+              ].map(({ value, label }) => (
+                <Box key={label} sx={{ textAlign: 'center' }}>
+                  <Typography sx={{ color: WHITE, fontWeight: 900, fontSize: '2.5rem', lineHeight: 1 }}>
+                    {value}
+                  </Typography>
+                  <Typography sx={{ color: alpha(WHITE, 0.6), fontSize: '0.82rem', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
+                    {label}
+                  </Typography>
+                </Box>
+              ))}
+            </Stack>
+          </motion.div>
+        </Container>
+      </Box>
+
+      {/* ── COMMITTEE MEMBERS ── */}
+      <Box sx={{ py: { xs: 8, md: 12 }, background: '#f4f6fb' }}>
+        <Container maxWidth="xl">
+          <SectionHeader
+            overline="Core Team"
+            title="Committee Members"
+            subtitle="The core team responsible for planning and executing the symposium"
+          />
+          <Grid container spacing={3} justifyContent="center">
+            {COMMITTEE.map(({ name, role, department, img }, i) => (
+              <Grid item xs={6} sm={4} md={3} key={name}>
+                <TeamCard
+                  name={name} role={role} department={department} img={img}
+                  delay={i * 0.06}
+                  featured={i < 3}
+                />
+              </Grid>
+            ))}
+          </Grid>
+        </Container>
+      </Box>
+
+      {/* ── ADVISORY BOARD ── */}
+      <Box sx={{
+        py: { xs: 8, md: 12 },
+        background: `linear-gradient(135deg, ${DARK_BG} 0%, ${BLUE_MID} 100%)`,
+      }}>
+        <Container maxWidth="xl">
+          <SectionHeader
+            overline="Guidance"
+            title="Advisory Board"
+            subtitle="Experienced professionals providing guidance and expertise"
+            light
+          />
+          <Grid container spacing={3} justifyContent="center">
+            {ADVISORY.map(({ name, role, department, img }, i) => (
+              <Grid item xs={6} sm={4} md={3} lg={2.4} key={name}>
+                <AnimSection delay={i * 0.08}>
+                  <motion.div whileHover={{ y: -6 }} transition={{ duration: 0.25 }}>
+                    <Box sx={{
+                      background: alpha(WHITE, 0.05),
+                      border: `1.5px solid ${alpha(WHITE, 0.1)}`,
+                      borderRadius: 4, p: 3, textAlign: 'center',
+                      transition: 'all 0.3s ease',
+                      '&:hover': {
+                        background: alpha(WHITE, 0.09),
+                        borderColor: alpha(BLUE_LIGHT, 0.4),
+                        boxShadow: `0 16px 40px ${alpha(BLUE, 0.35)}`,
+                      },
+                    }}>
+                      <Box sx={{
+                        width: 90, height: 90, borderRadius: '50%', mx: 'auto', mb: 2,
+                        border: `3px solid ${alpha(BLUE_LIGHT, 0.4)}`,
+                        overflow: 'hidden',
+                      }}>
+                        <Box component="img" src={img} alt={name}
+                          sx={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }} />
+                      </Box>
+                      <Typography sx={{ fontWeight: 700, fontSize: '0.9rem', color: WHITE, mb: 0.5, lineHeight: 1.3 }}>
+                        {name}
+                      </Typography>
+                      <Typography sx={{ color: BLUE_LIGHT, fontSize: '0.75rem', fontWeight: 600 }}>
+                        {department}
+                      </Typography>
+                    </Box>
+                  </motion.div>
+                </AnimSection>
+              </Grid>
+            ))}
+          </Grid>
+        </Container>
+      </Box>
+
+      {/* ── EDITORIAL BOARD ── */}
+      <Box sx={{ py: { xs: 8, md: 12 }, background: '#f4f6fb' }}>
+        <Container maxWidth="lg">
+          <SectionHeader
+            overline="Academic Quality"
+            title="Editorial Board"
+            subtitle="Dedicated professionals ensuring quality academic content and review processes"
+          />
+          <Grid container spacing={3} justifyContent="center">
+            {EDITORIAL.map(({ name, role, department, img }, i) => (
+              <Grid item xs={12} sm={6} md={4} key={name}>
+                <AnimSection delay={i * 0.12}>
+                  <motion.div whileHover={{ y: -6 }} transition={{ duration: 0.25 }}>
+                    <Box sx={{
+                      background: WHITE,
+                      border: `1.5px solid ${alpha(BLUE, 0.1)}`,
+                      borderRadius: 4, overflow: 'hidden',
+                      boxShadow: `0 4px 20px ${alpha(BLUE, 0.07)}`,
+                      display: 'flex', alignItems: 'center', gap: 3, p: 3,
+                      transition: 'all 0.3s ease',
+                      '&:hover': {
+                        borderColor: alpha(BLUE, 0.35),
+                        boxShadow: `0 16px 40px ${alpha(BLUE, 0.15)}`,
+                      },
+                    }}>
+                      {/* Top color bar */}
+                      <Box sx={{
+                        position: 'absolute', top: 0, left: 0, right: 0, height: 4,
+                        background: `linear-gradient(90deg, ${BLUE}, ${BLUE_LIGHT})`,
+                      }} />
+                      <Box sx={{
+                        width: 80, height: 80, borderRadius: '50%', flexShrink: 0,
+                        border: `3px solid ${alpha(BLUE, 0.2)}`,
+                        overflow: 'hidden',
+                      }}>
+                        <Box component="img" src={img} alt={name}
+                          sx={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }} />
+                      </Box>
+                      <Box>
+                        <Typography sx={{ fontWeight: 700, fontSize: '1rem', color: DARK_BG, mb: 0.5 }}>
+                          {name}
+                        </Typography>
+                        <Box sx={{
+                          display: 'inline-block', background: alpha(BLUE, 0.08),
+                          borderRadius: 50, px: 1.5, py: 0.3, mb: 0.5,
+                        }}>
+                          <Typography sx={{ color: BLUE, fontWeight: 700, fontSize: '0.7rem' }}>
+                            {role}
+                          </Typography>
+                        </Box>
+                        <Typography sx={{ color: '#888', fontSize: '0.78rem' }}>
+                          {department}
+                        </Typography>
+                      </Box>
+                    </Box>
+                  </motion.div>
+                </AnimSection>
+              </Grid>
+            ))}
+          </Grid>
+        </Container>
+      </Box>
+
+      {/* ── WEB DEVELOPMENT TEAM ── */}
+      <Box sx={{
+        py: { xs: 8, md: 12 },
+        background: `linear-gradient(135deg, ${PURPLE_BG} 0%, ${BLUE} 100%)`,
+      }}>
+        <Container maxWidth="lg">
+          <SectionHeader
+            overline="Digital Experience"
+            title="Web Development Team"
+            subtitle="The talented developers behind the RIUSS digital experience and online platform"
+            light
+          />
+          <Grid container spacing={3} justifyContent="center">
+            {WEB_DEV.map(({ name, role, department, img }, i) => (
+              <Grid item xs={6} sm={6} md={3} key={name}>
+                <AnimSection delay={i * 0.1}>
+                  <motion.div whileHover={{ y: -6, scale: 1.02 }} transition={{ duration: 0.25 }}>
+                    <Box sx={{
+                      background: alpha(WHITE, 0.07),
+                      backdropFilter: 'blur(10px)',
+                      border: `1.5px solid ${alpha(WHITE, 0.15)}`,
+                      borderRadius: 4, p: 3, textAlign: 'center',
+                      transition: 'all 0.3s ease',
+                      '&:hover': {
+                        background: alpha(WHITE, 0.13),
+                        borderColor: alpha(WHITE, 0.35),
+                        boxShadow: `0 20px 48px ${alpha('#000', 0.25)}`,
+                      },
+                    }}>
+                      <Box sx={{
+                        width: 90, height: 90, borderRadius: '50%', mx: 'auto', mb: 2,
+                        border: `3px solid ${alpha(WHITE, 0.3)}`,
+                        overflow: 'hidden',
+                      }}>
+                        <Box component="img" src={img} alt={name}
+                          sx={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }} />
+                      </Box>
+                      <Typography sx={{ fontWeight: 700, fontSize: '0.92rem', color: WHITE, mb: 0.5, lineHeight: 1.3 }}>
+                        {name}
+                      </Typography>
+                      <Box sx={{
+                        display: 'inline-block', background: alpha(WHITE, 0.15),
+                        borderRadius: 50, px: 1.8, py: 0.4, mb: 0.8,
+                      }}>
+                        <Typography sx={{ color: WHITE, fontWeight: 700, fontSize: '0.7rem', letterSpacing: '0.05em' }}>
+                          {role}
+                        </Typography>
+                      </Box>
+                      <Typography sx={{ color: alpha(WHITE, 0.6), fontSize: '0.75rem' }}>
+                        {department}
+                      </Typography>
+                    </Box>
+                  </motion.div>
+                </AnimSection>
+              </Grid>
+            ))}
+          </Grid>
+        </Container>
+      </Box>
+
+    </Box>
+  );
+}
