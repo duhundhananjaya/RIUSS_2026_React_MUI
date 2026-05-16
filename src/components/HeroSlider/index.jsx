@@ -2,22 +2,21 @@ import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { Box, alpha } from '@mui/material';
 import { motion, AnimatePresence } from 'framer-motion';
 
-// Hero background slides - replace URLs with your actual University of Ruhuna images
 const HERO_SLIDES = [
   {
-    url: 'https://images.unsplash.com/photo-1607237138185-eedd9c632b0b?w=1800&q=80',
+    url: '/images/hero/1.jpg',
     alt: 'University Campus',
   },
   {
-    url: 'https://images.unsplash.com/photo-1562774053-701939374585?w=1800&q=80',
+    url: '/images/hero/2.jpg',
     alt: 'Science Faculty',
   },
   {
-    url: 'https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1800&q=80',
+    url: '/images/hero/3.jpg',
     alt: 'University Building',
   },
   {
-    url: 'https://images.unsplash.com/photo-1576086213369-97a306d36557?w=1800&q=80',
+    url: '/images/hero/4.jpg',
     alt: 'Research Lab',
   },
 ];
