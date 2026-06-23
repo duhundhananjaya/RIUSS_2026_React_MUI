@@ -70,9 +70,10 @@ const DOWNLOADS = [
 ];
 
 const CONTACTS = [
-  { name: 'Mr. Yathindu', phone: '+94 (74) 040 2652' },
-  { name: 'Ms. Sisara',   phone: '+94 (71) 742 4639' },
-  { name: 'Ms. Chamli',   phone: '+94 (77) 860 3340' },
+  { name: 'Dr. Nadani ', phone: '+94 (71) 570 7250' },
+  { name: 'Mr. Buddhika', phone: '+94 (76) 555 0915' },
+  { name: 'Ms. Oshini',   phone: '+94 (76) 306 7186' },
+  { name: 'Ms. Bhawanthi',   phone: '+94 (77) 811 0785' },
 ];
 
 /* ═══════════════════════════════════════════════
@@ -489,16 +490,59 @@ export default function Programme() {
                 px: 4, py: 2,
               }}>
                 <Typography sx={{ color: WHITE, fontWeight: 700, fontSize: '1rem' }}>
-                  Bank Details
+                  Bank Details For Local Transactions
                 </Typography>
               </Box>
               <Box sx={{ px: 4, py: 3 }}>
                 {[
                   { label: 'Bank Name',            value: "People's Bank" },
                   { label: 'Branch Name',          value: 'Matara Uyanwatta' },
-                  { label: 'Account No',           value: '032-1-001-1-2477589' },
+                  { label: 'Account No',           value: '032-1-001-2-0055581' },
+                  { label: 'Beneficiary',          value: 'University of Ruhuna' },
+                  { label: 'Address of Beneficiary', value: ' Project and Research account, University of Ruhuna' },
+                  { label: 'Reference',            value: 'NIC No.' },
+                ].map(({ label, value }, i, arr) => (
+                  <Box key={label}>
+                    <Box sx={{
+                      display: 'flex', justifyContent: 'space-between',
+                      alignItems: 'center', py: 1.8, flexWrap: 'wrap', gap: 1,
+                    }}>
+                      <Typography sx={{ color: '#555', fontWeight: 600, fontSize: '0.9rem' }}>
+                        {label}
+                      </Typography>
+                      <Typography sx={{ color: DARK_BG, fontWeight: 700, fontSize: '0.9rem' }}>
+                        {value}
+                      </Typography>
+                    </Box>
+                    {i < arr.length - 1 && <Divider sx={{ borderColor: alpha(BLUE, 0.08) }} />}
+                  </Box>
+                ))}
+              </Box>
+            </Box>
+          </AnimSection>
+          <AnimSection delay={0.25}>
+            <Box sx={{
+              background: WHITE,
+              border: `1.5px solid ${alpha(BLUE, 0.12)}`,
+              borderRadius: 4, overflow: 'hidden',
+              boxShadow: `0 4px 24px ${alpha(BLUE, 0.08)}`,
+            }}>
+              <Box sx={{
+                background: `linear-gradient(135deg, ${BLUE} 0%, ${BLUE_DARK} 100%)`,
+                px: 4, py: 2,
+              }}>
+                <Typography sx={{ color: WHITE, fontWeight: 700, fontSize: '1rem' }}>
+                  Bank Details For USD Transactions
+                </Typography>
+              </Box>
+              <Box sx={{ px: 4, py: 3 }}>
+                {[
+                  { label: 'Bank Name',            value: "People's Bank" },
+                  { label: 'Branch Name',          value: 'Matara Uyanwatta' },
+                  { label: 'Account No',           value: '032-4-021-4-2780602' },
                   { label: 'Beneficiary',          value: 'University of Ruhuna' },
                   { label: 'Address of Beneficiary', value: 'University of Ruhuna, Matara, Sri Lanka' },
+                  { label: 'SWIFT code',            value: 'PSBKLKLX' },
                   { label: 'Reference',            value: 'NIC No.' },
                 ].map(({ label, value }, i, arr) => (
                   <Box key={label}>

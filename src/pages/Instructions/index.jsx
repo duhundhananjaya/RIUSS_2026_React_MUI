@@ -248,13 +248,13 @@ const DOWNLOADS = [
 ];
 
 const CONTACTS = [
-  { name: 'Ms. Chamli',  phone: '+94 (77) 860 3340', email: 'riuss2026@sci.ruh.ac.lk' },
-  { name: 'Ms. Sisara',  phone: '+94 (71) 742 4639', email: 'riuss2026@sci.ruh.ac.lk' },
+  { name: 'Ms. Oshini',  phone: '+94 (76) 306 7186', email: 'oshinimeshadi2001@gmail.com' },
+  { name: 'Ms. Bhawanthi',  phone: '+94 (77) 811 0785', email: 'bhawanthithambugala2000@gmail.com' },
 ];
 
 /* ═══════════════════════════════════════════════
    INSTRUCTIONS PAGE
-════════════════════════════════════════════════ */
+═══════════════════════════════════════════════ */
 export default function Instructions() {
   return (
     <Box>
