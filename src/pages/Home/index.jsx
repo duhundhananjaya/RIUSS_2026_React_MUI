@@ -164,25 +164,18 @@ const STATS_ABOUT = [
 
 const SPEAKERS = [
   {
-    name: 'Dr. R.N. Wijesena',
-    title: 'Senior Research Scientist',
-    affiliation: 'University of Ruhuna',
-    img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80',
+    name: 'Dr. Nadeeka Rathnayake',
+    title: 'Senior Scientist, Environmental Chemistry & Geochemistry',
+    affiliation: 'Milton, Queensland, Australia',
+    img: './images/speakers/speaker1.png',
     tag: 'Keynote',
   },
   {
-    name: 'Professor R.M.K.T. Rathnayaka',
-    title: 'Professor of Biochemistry',
-    affiliation: 'Faculty of Science, UOR',
-    img: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80',
-    tag: 'Keynote',
-  },
-  {
-    name: 'Prof. A.B. Karunarathna',
-    title: 'Dean, Faculty of Science',
-    affiliation: 'University of Ruhuna',
-    img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80',
-    tag: 'Invited',
+    name: 'Kapila Mahesh Rajapaksha',
+    title: 'Director General, Central Environmental Authority',
+    affiliation: 'CEA, Sri Lanka',
+    img: './images/speakers/speaker2.png',
+    tag: 'Plenary',
   },
 ];
 
