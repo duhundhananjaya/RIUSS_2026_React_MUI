@@ -133,31 +133,36 @@ function SectionHeader({ overline, title, subtitle, light = false }) {
 
 /* ── Data ── */
 const COMMITTEE = [
-  { name: 'Dr. C. N. Ratnaweera',          role: 'Chairperson',         department: 'Department of Chemistry',        img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&q=80' },
-  { name: 'Dr. A. J. D. Perera',           role: 'Senior Treasurer',    department: 'Department of Botany',           img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&q=80' },
-  { name: 'Mr. J. M. S. S. B. Jayasundara', role: 'President',          department: '',                               img: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=300&q=80' },
-  { name: 'A. M. K. S. Aththanayake',      role: 'Secretary',           department: '',                               img: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=300&q=80' },
-  { name: 'H. M. C. K. Madhuwanthi',       role: 'Secretary',           department: '',                               img: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&q=80' },
-  { name: 'Y. N. Kodithuwakku',            role: 'Vice President',      department: '',                               img: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&q=80' },
-  { name: 'W. S. M. N. Thissera',          role: 'Junior Treasurer',    department: '',                               img: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&q=80' },
-  { name: 'K. K. M. S. Wickramathilaka',   role: 'Media Co-ordinator',  department: '',                               img: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&q=80' },
-  { name: 'W. M. A. S. Malinga',           role: 'Junior Co-ordinator', department: '',                               img: 'https://images.unsplash.com/photo-1504199367641-aba8151af406?w=300&q=80' },
-  { name: 'U. R. Weligamage',              role: 'Junior Editor',       department: '',                               img: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&q=80' },
-  { name: 'S. M. D. P. Karunarathna',      role: 'Junior Editor',       department: '',                               img: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&q=80' },
-  { name: 'A. W. M. Prabashwari',          role: 'Junior Editor',       department: '',                               img: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=300&q=80' },
+  { name: 'H. W. Buddhi Induranga',               role: 'President',           department: '',  img: './images/committee_members/President  H.W.Buddhi Induranga.jpg' },
+  { name: 'L. T. B. S. Thambugala',               role: 'Secretary',           department: '',  img: './images/committee_members/L.T.B.S. Thambugala Secretary.jpeg' },
+  { name: 'M. D. K. Oshini Nimeshadhi',           role: 'Secretary',           department: '',  img: './images/committee_members/M.D.K.Oshini Nimeshadhi Secretary.jpg' },
+  { name: 'K. Dinithi Jayarangi',                 role: 'Vice President',      department: '',  img: './images/committee_members/K.Dinithi Jayarangi Vice President.jpg' },
+  { name: 'M. A. F. Amha Junior',                 role: 'Junior Treasurer',    department: '',  img: './images/committee_members/M.A.F.Amha Junior tressurer.jpg' },
+  { name: 'K. R. T. Uthsara',                     role: 'Media Co-ordinator',  department: '',  img: './images/committee_members/K.R.T.Uthsara media_coordinator.jpeg' },
+  { name: 'I. D. Dasun Sandaruwan Weerawardhana', role: 'Junior Co-ordinator', department: '',  img: './images/committee_members/I.D.Dasun Sandaruwan Weerawardhana Junior Coordinator (L3-Bio).jpg' },
+  { name: 'K. L. S. A. Amarasekara',              role: 'Junior Co-ordinator', department: '',  img: './images/committee_members/K.L.S.A.Amarasekara Junior Coordinator .jpeg' },
+  { name: 'J. A. N. L. D Jayakody',               role: 'Committee Member',    department: '',  img: './images/committee_members/J.A.N.L.D Jayakody Committee member(L3 physical science ).jpg' },
+  { name: 'L. A. A. I. De Silva',                 role: 'Committee Member',    department: '',  img: './images/committee_members/L.A.A.I.De Silva Committee member (L2 physical science ).jpeg' },
+  { name: 'M. D. S. Muthunayaka',                 role: 'Committee Member',    department: '',  img: './images/committee_members/M.D.S.Muthunayaka Committee member (L1 - physical science).jpg' },
+  { name: 'O. H. V. I. Ranahansa',                role: 'Committee Member',    department: '',  img: './images/committee_members/O.H.V.I.Ranahansa Committee member (L3-Bio).jpg' },
+  { name: 'H. K. K. Ranaweera',                   role: 'Committee Member',    department: '',  img: './images/committee_members/H.K.K.Ranaweera Committee members Bio. Sci. Level I).jpeg' },
+  { name: 'K. A. N. Kehara',                      role: 'Committee Member',    department: '',  img: './images/committee_members/K.A.N.Kehara committee member L2 BIOSCIENCE.jpg' },
 ];
 
 const ADVISORY = [
-  { name: 'Dr. W. K. K. D. Siriwardana',  role: 'Advisory Board',  department: 'Department of Chemistry',        img: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=300&q=80' },
-  { name: 'Dr. E. J. K. P. Nandani',      role: 'Advisory Board',  department: 'Department of Mathematics',      img: 'https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=300&q=80' },
-  { name: 'Mr. S. S. Abeywickrama',       role: 'Advisory Board',  department: 'Department of Physics',          img: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=300&q=80' },
-  { name: 'Dr. R. M. L. Rajapaksha',      role: 'Advisory Board',  department: 'Department of Zoology',          img: 'https://images.unsplash.com/photo-1563515273-93baf23bd162?w=300&q=80' },
-  { name: 'Mr. K. A. D. S. Abeysekera',  role: 'Advisory Board',  department: 'Department of Computer Science', img: 'https://images.unsplash.com/photo-1582015752624-e8b1f20620b1?w=300&q=80' },
+  { name: 'Mr. A. V. Ravindu Hansana',   role: 'Advisory Board',  department: '', img: './images/advisory/A. V. Ravindu Hansana (Mr.).png' },
+  { name: 'Dr. C. N. Ratnaweera',        role: 'Advisory Board',  department: '', img: './images/advisory/C. N. Ratnaweera (Dr.).jpg' },
+  { name: 'Dr. E. J. K. P. Nandani',     role: 'Advisory Board',  department: '', img: './images/advisory/E. J. K. P. Nandani (Dr.).png' },
+  { name: 'Dr. H. M. V. Udayantha',      role: 'Advisory Board',  department: '', img: './images/advisory/H. M. V. Udayantha (Dr.).jpg' },
+  { name: 'Mr. K.R. Wijeweera',          role: 'Advisory Board',  department: '', img: './images/advisory/K.R. Wijeweera (Mr.).jpg' },
+  { name: 'Mr. K. A. S. Lakshan.jpg',    role: 'Advisory Board',  department: '', img: './images/advisory/Mr. K. A. S. Lakshan.jpg' },
+  { name: 'Dr. S.M.B.C. SAMARAKOON',     role: 'Advisory Board',  department: '', img: './images/advisory/S.M.B.C. SAMARAKOON (Dr.).jpg' },
+  { name: 'Dr. W. K. K. D. Siriwardana', role: 'Advisory Board',  department: '', img: './images/advisory/W. K. K. D. Siriwardana (Dr.).jpg' },
 ];
 
 const EDITORIAL = [
   { name: 'Prof. K. Masakorala',        role: 'Editorial Board', department: 'Department of Botany',   img: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=300&q=80' },
-  { name: 'Dr. H. A. D. S. D. Perera', role: 'Editorial Board', department: 'Department of Physics',  img: 'https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=300&q=80' },
+  { name: 'Dr. H. A. D. S. D. Perera',  role: 'Editorial Board', department: 'Department of Physics',  img: 'https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=300&q=80' },
 ];
 
 const WEB_DEV = [
@@ -274,7 +279,7 @@ export default function Team() {
           />
           <Grid container spacing={3} justifyContent="center">
             {ADVISORY.map(({ name, role, department, img }, i) => (
-              <Grid item xs={6} sm={4} md={3} lg={2.4} key={name}>
+              <Grid item xs={6} sm={4} md={3} key={name}>
                 <AnimSection delay={i * 0.08}>
                   <motion.div whileHover={{ y: -6 }} transition={{ duration: 0.25 }}>
                     <Box sx={{
