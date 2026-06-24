@@ -763,7 +763,7 @@ export default function HomePage() {
                   the energy, innovation, and collaboration that defined this unforgettable symposium.
                 </Typography>
                 <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2}>
-                  <Button href="https://www.sci.ruh.ac.lk/conference/RIUSS2025" sx={{
+                  <Button href="https://www.sci.ruh.ac.lk/conference/RIUSS2025/home" sx={{
                     borderRadius: 50, background: WHITE, color: BLUE, fontWeight: 700, px: 3, py: 1.2,
                     '&:hover': { background: alpha(WHITE, 0.9) },
                   }}>

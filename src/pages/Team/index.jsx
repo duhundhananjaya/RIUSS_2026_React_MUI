@@ -47,8 +47,8 @@ function TeamCard({ name, role, department, img, delay = 0, featured = false }) 
           <Box sx={{ p: featured ? 3.5 : 3, textAlign: 'center' }}>
             {/* Avatar */}
             <Box sx={{
-              width: featured ? 110 : 90,
-              height: featured ? 110 : 90,
+              width: { xs: 80, sm: 160 },
+              height: { xs: 80, sm: 160 },
               borderRadius: '50%',
               mx: 'auto',
               mb: 2,
@@ -299,7 +299,7 @@ export default function Team() {
                       },
                     }}>
                       <Box sx={{
-                        width: 90, height: 90, borderRadius: '50%', mx: 'auto', mb: 2,
+                        width: { xs: 80, sm: 160 }, height: { xs: 80, sm: 160 }, borderRadius: '50%', mx: 'auto', mb: 2,
                         border: `3px solid ${alpha(BLUE_LIGHT, 0.4)}`,
                         overflow: 'hidden',
                       }}>
@@ -352,7 +352,7 @@ export default function Team() {
                         background: `linear-gradient(90deg, ${BLUE}, ${BLUE_LIGHT})`,
                       }} />
                       <Box sx={{
-                        width: 80, height: 80, borderRadius: '50%', flexShrink: 0,
+                        width: { xs: 80, sm: 160 }, height: { xs: 80, sm: 160 }, borderRadius: '50%', flexShrink: 0,
                         border: `3px solid ${alpha(BLUE, 0.2)}`,
                         overflow: 'hidden',
                       }}>
@@ -414,7 +414,7 @@ export default function Team() {
                       },
                     }}>
                       <Box sx={{
-                        width: 90, height: 90, borderRadius: '50%', mx: 'auto', mb: 2,
+                        width: { xs: 80, sm: 160 }, height: { xs: 80, sm: 160 }, borderRadius: '50%', mx: 'auto', mb: 2,
                         border: `3px solid ${alpha(WHITE, 0.3)}`,
                         overflow: 'hidden',
                       }}>
