@@ -170,13 +170,11 @@ const EDITORIAL = [
   { name: 'K. M. H. KUMARADASA',       role: 'Editorial Board', department: '',  img: './images/editorial/K.M.H.KUMARADASA Physics.jpg' },
   { name: 'N. G. D. M. Karunarathna',  role: 'Editorial Board', department: '',  img: './images/editorial/N.G.D.M.Karunarathna (Bio Science).jpg' },
   { name: 'R. P. D. Rajapaksha',       role: 'Editorial Board', department: '',  img: './images/editorial/R.P.D.Rajapaksha Chemistry.jpg' },
-  { name: 'Prof. K. Masakorala',        role: 'Editorial Board', department: 'Department of Botany',   img: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=300&q=80' },
-  { name: 'Dr. H. A. D. S. D. Perera',  role: 'Editorial Board', department: 'Department of Physics',  img: 'https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=300&q=80' },
 ];
 
 const WEB_DEV = [
-  { name: 'Tharuka Uthsara',  role: 'Developer', department: 'Department of Computer Science', img: './images/developers/' },
-  { name: 'Duhun Dhananjaya', role: 'Developer', department: 'Department of Computer Science', img: './images/developers/' },
+  { name: 'Tharuka Uthsara',  role: 'Developer', department: 'Department of Computer Science', img: './images/developers/developer1.jpeg' },
+  { name: 'Duhun Dhananjaya', role: 'Developer', department: 'Department of Computer Science', img: './images/developers/developer2.jpeg' },
 ];
 
 /* ═══════════════════════════════════════════════
