@@ -3,6 +3,7 @@ import { Box, IconButton, Typography, alpha } from '@mui/material';
 import ChevronLeftIcon from '@mui/icons-material/ChevronLeft';
 import ChevronRightIcon from '@mui/icons-material/ChevronRight';
 import { motion, AnimatePresence } from 'framer-motion';
+import { BLUE, DARK_BG } from '../../theme/theme';
 
 // Replace these with actual RUSS 2025 event photos
 const PAST_SLIDES = [
@@ -70,7 +71,7 @@ export default function PastEventSlider() {
       borderRadius: 3, overflow: 'hidden',
       height: { xs: 260, sm: 380, md: 440 },
       boxShadow: '0 20px 60px rgba(0,0,0,0.4)',
-      border: '2px solid rgba(107,33,214,0.4)',
+      border: `2px solid ${alpha(BLUE, 0.4)}`
     }}>
       <AnimatePresence custom={direction} initial={false}>
         <motion.div
@@ -92,7 +93,7 @@ export default function PastEventSlider() {
           {/* Caption bar at bottom */}
           <Box sx={{
             position: 'absolute', bottom: 0, left: 0, right: 0,
-            background: 'linear-gradient(transparent, rgba(26,26,46,0.92))',
+            background: `linear-gradient(transparent, ${alpha(DARK_BG, 0.92)})`,
             px: 3, py: 2,
           }}>
             <motion.div

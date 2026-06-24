@@ -6,7 +6,7 @@ import {
 import MenuIcon from '@mui/icons-material/Menu';
 import CloseIcon from '@mui/icons-material/Close';
 import { useLocation, useNavigate } from 'react-router-dom';
-import { BLUE, BLUE_MID, WHITE, BLUE_DARK } from '../../theme/theme';
+import { BLUE, BLUE_MID, WHITE, BLUE_DARK, DARK_BG } from '../../theme/theme';
 
 const NAV_LINKS = [
   { label: 'Home',         href: '/',             type: 'route' },
@@ -92,8 +92,8 @@ export default function Navbar() {
         elevation={0}
         sx={{
           background: scrolled
-            ? alpha('#0d0d1a', 0.75)
-            : alpha('#0d0d1a', 0.15),
+            ? alpha(DARK_BG, 0.75)
+            : alpha(DARK_BG, 0.15),
           backdropFilter: 'blur(20px)',
           WebkitBackdropFilter: 'blur(20px)',
           borderBottom: scrolled
@@ -228,7 +228,7 @@ export default function Navbar() {
           sx: {
             width: 300,
             height: '100%',
-            background: '#0d0d1a',
+            background: DARK_BG,
             borderLeft: `1px solid ${alpha(WHITE, 0.1)}`,
             display: 'flex',
             flexDirection: 'column',
