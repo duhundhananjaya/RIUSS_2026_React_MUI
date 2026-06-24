@@ -186,22 +186,22 @@ const TIMELINE = [
     desc: 'Submissions are open through the online Microsoft Conference Management Toolkit (CMT) system.',
   },
   {
-    date: 'September 22',
+    date: 'August 30',
     event: 'Deadline for Submission of Abstracts',
-    desc: 'Abstracts must be submitted by 22 September 2026 to be considered for the symposium.',
+    desc: 'Abstracts must be submitted by 30 September 2026 to be considered for the symposium.',
   },
   {
-    date: 'October 25',
+    date: 'October 15',
     event: 'Notification of Acceptance',
     desc: 'Authors will be notified of abstract acceptance and presentation format by this date.',
   },
   {
-    date: 'November 10',
+    date: 'November 25',
     event: 'Full Paper / Extended Abstract Due',
     desc: 'Accepted authors must submit final manuscripts by this deadline.',
   },
   {
-    date: 'November 18',
+    date: 'November 4',
     event: 'Symposium Day',
     desc: 'The main event at Faculty of Science, University of Ruhuna, Matara.',
   },
