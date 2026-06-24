@@ -8,9 +8,7 @@ import FacebookIcon from '@mui/icons-material/Facebook';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import YouTubeIcon from '@mui/icons-material/YouTube';
 
-const BLUE = '#6B21D6';
-const WHITE = '#FFFFFF';
-const DARK_BG = '#1a1a2e';
+import { BLUE, WHITE, DARK_BG } from '../../theme/theme';
 
 const QUICK_LINKS = [
   { label: 'Home', href: '#hero' },

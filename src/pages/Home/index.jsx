@@ -21,6 +21,7 @@ import {
   WHITE,
   DARK_BG,
   PURPLE_BG, 
+  BLUE_MID
 } from '../../theme/theme.js';
 
 /* ── Animations ──────────────────────────────── */
@@ -346,7 +347,7 @@ export default function HomePage() {
 
       {/* ── COUNTDOWN ─────────────────────────────── */}
       <Box sx={{
-        background: `linear-gradient(135deg, ${PURPLE_BG} 0%, ${BLUE} 60%, #4A2BD4 100%)`,
+        background: `linear-gradient(135deg, ${PURPLE_BG} 0%, ${BLUE} 60%, ${BLUE_DARK} 100%)`,
         py: { xs: 5, md: 6 },
       }}>
         <Container maxWidth="lg">
@@ -506,7 +507,7 @@ export default function HomePage() {
       {/* ── KEYNOTE SPEAKERS ──────────────────────── */}
       <Box id="speakers" sx={{
         py: { xs: 8, md: 12 },
-        background: `linear-gradient(180deg, ${DARK_BG} 0%, #0f0a2a 100%)`,
+        background: `linear-gradient(180deg, ${DARK_BG} 0%, ${BLUE_MID} 100%)`,
       }}>
         <Container maxWidth="xl">
           <AnimSection>
@@ -751,7 +752,7 @@ export default function HomePage() {
       {/* ── PAST EVENT ────────────────────────────── */}
       <Box id="past-event" sx={{
         py: { xs: 8, md: 10 },
-        background: `linear-gradient(135deg, ${PURPLE_BG} 0%, ${BLUE} 50%, #8B44F0 100%)`,
+        background: `linear-gradient(135deg, ${PURPLE_BG} 0%, ${BLUE} 50%, ${BLUE_DARK} 100%)`,
       }}>
         <Container maxWidth="xl">
           <Grid container spacing={6} alignItems="center">

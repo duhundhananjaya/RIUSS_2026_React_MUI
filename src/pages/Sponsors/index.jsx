@@ -12,9 +12,7 @@ import EmojiEventsIcon from '@mui/icons-material/EmojiEvents';
 import CardGiftcardIcon from '@mui/icons-material/CardGiftcard';
 import CampaignIcon from '@mui/icons-material/Campaign';
 
-import { BLUE, BLUE_DARK, BLUE_LIGHT, WHITE, DARK_BG } from '../../theme/theme.js';
-
-const PURPLE_BG = '#1E3A8A';
+import { BLUE, BLUE_DARK, BLUE_LIGHT, WHITE, DARK_BG, PURPLE_BG } from '../../theme/theme.js';
 
 /* ── Animations ── */
 const fadeUp = {

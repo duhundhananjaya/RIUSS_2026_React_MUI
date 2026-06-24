@@ -17,10 +17,8 @@ import ComputerIcon from '@mui/icons-material/Computer';
 import WavesIcon from '@mui/icons-material/Waves';
 
 import {
-  BLUE, BLUE_DARK, BLUE_LIGHT, WHITE, DARK_BG,
+  BLUE, BLUE_DARK, BLUE_LIGHT, WHITE, DARK_BG, PURPLE_BG, BLUE_MID
 } from '../../theme/theme.js';
-
-const PURPLE_BG = '#1E3A8A';
 
 /* ── Animations ── */
 const fadeUp = {
@@ -630,7 +628,7 @@ export default function Programme() {
       {/* ── DOWNLOADS ── */}
       <Box sx={{
         py: { xs: 8, md: 11 },
-        background: `linear-gradient(180deg, ${DARK_BG} 0%, #0f0a2a 100%)`,
+        background: `linear-gradient(180deg, ${DARK_BG} 0%, ${BLUE_MID} 100%)`,
       }}>
         <Container maxWidth="lg">
           <AnimSection>

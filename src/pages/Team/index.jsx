@@ -3,9 +3,7 @@ import {
   Box, Container, Typography, Grid, Chip, Stack, alpha,
 } from '@mui/material';
 import { motion, useInView } from 'framer-motion';
-import { BLUE, BLUE_DARK, BLUE_LIGHT, BLUE_MID, WHITE, DARK_BG } from '../../theme/theme.js';
-
-const PURPLE_BG = '#1E3A8A';
+import { BLUE, BLUE_DARK, BLUE_LIGHT, BLUE_MID, WHITE, DARK_BG, PURPLE_BG } from '../../theme/theme.js';
 
 /* ── Animations ── */
 const fadeUp = {
