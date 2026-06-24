@@ -55,16 +55,17 @@ const IMPORTANT_DATES = [
 ];
 
 const DOWNLOADS = [
-  'Abstract Template',
-  'Author Declaration Form (Word)',
-  'Author Declaration Form (PDF)',
-  'Author Instructions',
-  'Camera Ready Submission Form',
-  'Camera Ready Template',
-  'CMT Instructions',
-  'Event Flyer',
-  'Program Book',
-  'Registration Form',
+  { label: 'Abstract Template',              file: 'Abstract_Template.docx' },
+  { label: 'Author Declaration Form (Word)', file: 'Author_Declaration_Form.docx' },
+  { label: 'Author Declaration Form (PDF)',  file: 'Author_Declaration_Form.pdf' },
+  { label: 'Author Instructions',            file: 'Author_Instructions.pdf' },
+  { label: 'Camera Ready Submission Form',   file: 'Camera_Ready_Submission_Form.pdf' },
+  { label: 'Camera Ready Template',          file: 'Camera_Ready_Template.docx' },
+  { label: 'CMT Instructions',               file: 'CMT_Instructions.pdf' },
+  { label: 'Event Flyer',                    file: 'Event_Flyer.pdf' },
+  { label: 'Program Book',                   file: 'Program_Book.pdf' },
+  { label: 'Registration Form',              file: 'Registration_Form.pdf' },
+  { label: 'Sponsor Proposal',               file: 'Final Proposal.pdf' },
 ];
 
 const CONTACTS = [
@@ -650,11 +651,16 @@ export default function Programme() {
 
           <Grid container spacing={2}>
             {DOWNLOADS.map((item, i) => (
-              <Grid item xs={12} sm={6} md={4} key={item}>
+              <Grid item xs={12} sm={6} md={4} key={item.label}>
                 <AnimSection delay={i * 0.05}>
                   <motion.div whileHover={{ y: -3 }} transition={{ duration: 0.2 }}>
-                    <Box sx={{
+                    <Box 
+                    component="a"
+                    href={`/download_files/${item.file}`}
+                    download  
+                    sx={{
                       background: alpha(WHITE, 0.05),
+                      textDecoration: 'none',
                       border: `1px solid ${alpha(WHITE, 0.1)}`,
                       borderRadius: 2.5, px: 3, py: 2,
                       display: 'flex', alignItems: 'center', justifyContent: 'space-between',
@@ -666,7 +672,7 @@ export default function Programme() {
                       },
                     }}>
                       <Typography sx={{ color: WHITE, fontWeight: 600, fontSize: '0.88rem' }}>
-                        {item}
+                        {item.label}
                       </Typography>
                       <DownloadIcon sx={{ color: BLUE_LIGHT, fontSize: '1.1rem', flexShrink: 0, ml: 1 }} />
                     </Box>
