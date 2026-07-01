@@ -69,11 +69,11 @@ const DOWNLOADS = [
 ];
 
 const CONTACTS = [
- tharuka
   { name: 'Dr. Nadani ', phone: '+94 (71) 570 7250' },
-
+  { name: 'Dr. Tharuka', phone: '+94 (71) 570 7250' },
+  { name: 'Dr. E.J.K.P. Nandani', phone: '+94 (71) 570 7250' },
+  { name: 'Dr. Nadani ', phone: '+94 (71) 570 7250' },
   { name: 'Dr.E.J.K.P. Nandani ', phone: '+94 (71) 570 7250' },
- main
   { name: 'Mr. Buddhika', phone: '+94 (76) 555 0915' },
   { name: 'Ms. Oshini',   phone: '+94 (76) 306 7186' },
   { name: 'Ms. Bhawanthi',   phone: '+94 (77) 811 0785' },

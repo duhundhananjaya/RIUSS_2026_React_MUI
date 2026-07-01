@@ -131,7 +131,40 @@ function SectionHeader({ overline, title, subtitle, light = false }) {
   );
 }
 
-/* ── Data ── */
+/* ── Sub-section label (for tiers within Team Members) ── */
+function SubHeader({ label }) {
+  return (
+    <AnimSection>
+      <Stack direction="row" alignItems="center" justifyContent="center" spacing={2} sx={{ mb: 3 }}>
+        <Box sx={{ flex: 1, maxWidth: 80, height: '1px', background: alpha(BLUE, 0.25) }} />
+        <Typography sx={{
+          color: BLUE, fontWeight: 700, fontSize: '0.85rem',
+          letterSpacing: '0.15em', textTransform: 'uppercase',
+          whiteSpace: 'nowrap',
+        }}>
+          {label}
+        </Typography>
+        <Box sx={{ flex: 1, maxWidth: 80, height: '1px', background: alpha(BLUE, 0.25) }} />
+      </Stack>
+    </AnimSection>
+  );
+}
+
+/* ── Data ──────────────────────────────────────
+   Team Members is now split into three tiers: Chairperson, Secretary,
+   and Committee Members. Everyone who isn't Chairperson or Secretary
+   (VP, Treasurer, Media Co-ordinator, Junior Co-ordinators, existing
+   committee members) falls under Committee Members. */
+const CHAIRPERSON = [
+  { name: 'Dr. E. J. K. P. Nandani', role: 'Chairperson', department: '', img: './images/advisory/E. J. K. P. Nandani (Dr.).png' },
+];
+
+// Assumption: both people currently tagged "Secretary" are kept here —
+// trim this array to one if you only want a single Secretary card.
+const SECRETARY = [
+  { name: 'Dr. H. M. V. Udayantha',     role: 'Secretary', department: '', img: './images/advisory/H. M. V. Udayantha (Dr.).jpg' },
+];
+
 const COMMITTEE = [
   { name: 'H. W. Buddhi Induranga',               role: 'President',           department: '',  img: './images/committee_members/President  H.W.Buddhi Induranga.jpg' },
   { name: 'L. T. B. S. Thambugala',               role: 'Secretary',           department: '',  img: './images/committee_members/L.T.B.S. Thambugala Secretary.jpeg' },
@@ -248,25 +281,50 @@ export default function Team() {
         </Container>
       </Box>
 
-      {/* ── COMMITTEE MEMBERS ── */}
+      {/* ── TEAM MEMBERS ── */}
       <Box sx={{ py: { xs: 8, md: 12 }, background: '#f4f6fb' }}>
         <Container maxWidth="xl">
           <SectionHeader
             overline="Core Team"
-            title="Committee Members"
+            title="Team Members"
             subtitle="The core team responsible for planning and executing the symposium"
           />
-          <Grid container spacing={3} justifyContent="center">
-            {COMMITTEE.map(({ name, role, department, img }, i) => (
-              <Grid item xs={6} sm={4} md={3} key={name}>
-                <TeamCard
-                  name={name} role={role} department={department} img={img}
-                  delay={i * 0.06}
-                  featured={i < 3}
-                />
-              </Grid>
-            ))}
-          </Grid>
+
+          {/* Chairperson */}
+          <Box sx={{ mb: { xs: 6, md: 8 } }}>
+            <SubHeader label="Chairperson" />
+            <Grid container spacing={3} justifyContent="center">
+              {CHAIRPERSON.map(({ name, role, department, img }, i) => (
+                <Grid item xs={8} sm={5} md={3} key={name}>
+                  <TeamCard name={name} role={role} department={department} img={img} delay={i * 0.06} featured />
+                </Grid>
+              ))}
+            </Grid>
+          </Box>
+
+          {/* Secretary */}
+          <Box sx={{ mb: { xs: 6, md: 8 } }}>
+            <SubHeader label="Secretary" />
+            <Grid container spacing={3} justifyContent="center">
+              {SECRETARY.map(({ name, role, department, img }, i) => (
+                <Grid item xs={8} sm={5} md={3} key={name}>
+                  <TeamCard name={name} role={role} department={department} img={img} delay={i * 0.06} featured />
+                </Grid>
+              ))}
+            </Grid>
+          </Box>
+
+          {/* Committee Members */}
+          <Box>
+            <SubHeader label="Committee Members" />
+            <Grid container spacing={3} justifyContent="center">
+              {COMMITTEE.map(({ name, role, department, img }, i) => (
+                <Grid item xs={6} sm={4} md={3} key={name}>
+                  <TeamCard name={name} role={role} department={department} img={img} delay={i * 0.06} />
+                </Grid>
+              ))}
+            </Grid>
+          </Box>
         </Container>
       </Box>
 

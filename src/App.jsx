@@ -5,9 +5,11 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import HomePage from './pages/Home';
 import Programme from './pages/Programme';
+import Registration from './pages/Registration';
 import Instructions from './pages/Instructions';
 import Team from './pages/Team';
 import Sponsors from './pages/Sponsors';
+import PastEvents from './pages/PastEvents';
 import ScrollToTop from './components/ScrollToTop';
 
 export default function App() {
@@ -19,10 +21,11 @@ export default function App() {
           <Routes>
             <Route path="/"             element={<HomePage />} />
             <Route path="/programme"    element={<Programme />} />
+            <Route path="/registration" element={<Registration />} />
             <Route path="/instructions" element={<Instructions />} />
             <Route path="/team"         element={<Team />} />
             <Route path="/sponsors"     element={<Sponsors />} />
-            {/* Add more routes as pages are built */}
+            <Route path="/past-events"  element={<PastEvents />} />
           </Routes>
         </Box>
         <Footer />

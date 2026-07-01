@@ -8,28 +8,31 @@ import { BLUE, DARK_BG } from '../../theme/theme';
 // Replace these with actual RIUSS 2025 event photos
 const PAST_SLIDES = [
   {
-    url: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?w=1200&q=80',
-    caption: 'Ruhuna Undergraduate Science Symposium - 2025',
+    url: './images/past_event/1.jpeg',
     sub: 'Organized by Faculty of Science',
   },
   {
-    url: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&q=80',
-    caption: 'Research Presentations — RIUSS 2025',
+    url: './images/past_event/2.jpeg',
     sub: 'Organized by Faculty of Science',
   },
   {
-    url: 'https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=1200&q=80',
-    caption: 'Poster Session — RIUSS 2025',
+    url: './images/past_event/3.jpeg',
     sub: 'Organized by Faculty of Science',
   },
   {
-    url: 'https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=1200&q=80',
-    caption: 'Networking & Collaboration — RIUSS 2025',
+    url: './images/past_event/4.jpeg',
     sub: 'Organized by Faculty of Science',
   },
   {
-    url: 'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=1200&q=80',
-    caption: 'Award Ceremony — RIUSS 2025',
+    url: './images/past_event/5.jpeg',
+    sub: 'Organized by Faculty of Science',
+  },
+  {
+    url: './images/past_event/6.jpeg',
+    sub: 'Organized by Faculty of Science',
+  },
+  {
+    url: './images/past_event/7.jpeg',
     sub: 'Organized by Faculty of Science',
   },
 ];
@@ -87,7 +90,7 @@ export default function PastEventSlider() {
           <Box
             component="img"
             src={PAST_SLIDES[current].url}
-            alt={PAST_SLIDES[current].caption}
+            alt={PAST_SLIDES[current].sub}
             sx={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
           />
           {/* Caption bar at bottom */}
