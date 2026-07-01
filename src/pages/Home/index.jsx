@@ -738,19 +738,19 @@ export default function HomePage() {
                   color: WHITE, fontSize: { xs: '2rem', md: '2.8rem' }, mb: 2, fontWeight: 700,
                 }}>
                   Past Event :{' '}
-                  <Box component="span" sx={{ display: 'block' }}>RUSS</Box>
+                  <Box component="span" sx={{ display: 'block' }}>RIUSS</Box>
                   January 2025
                 </Typography>
                 <Typography sx={{ color: alpha(WHITE, 0.85), lineHeight: 1.85, mb: 4, fontSize: '0.97rem' }}>
-                  Step into the excitement of RUSS 2025! Browse our photo gallery and revisit
+                  Step into the excitement of RIUSS 2025! Browse our photo gallery and revisit
                   the energy, innovation, and collaboration that defined this unforgettable symposium.
                 </Typography>
                 <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2}>
-                  <Button href="#" sx={{
+                  <Button href="https://www.sci.ruh.ac.lk/conference/RIUSS2025/home" sx={{
                     borderRadius: 50, background: WHITE, color: BLUE, fontWeight: 700, px: 3, py: 1.2,
                     '&:hover': { background: alpha(WHITE, 0.9) },
                   }}>
-                    View RUSS Website
+                    View RIUSS Website
                   </Button>
                   <Button href="#" sx={{
                     borderRadius: 50, background: WHITE, color: BLUE, fontWeight: 700, px: 3, py: 1.2,

@@ -11,16 +11,17 @@ import YouTubeIcon from '@mui/icons-material/YouTube';
 import { BLUE, WHITE, DARK_BG } from '../../theme/theme';
 
 const QUICK_LINKS = [
-  { label: 'Home', href: '#hero' },
-  { label: 'Symposium', href: '#about' },
-  { label: 'Downloads', href: '#' },
-  { label: 'Contact US', href: '#' },
+  { label: 'Home', href: '/' },
+  { label: 'Programme', href: '/programme' },
+  { label: 'Instructions', href: '/instructions' },
+  { label: 'Team', href: '/team' },
+  { label: 'Sponsors', href: '/sponsors' },
 ];
 const POPULAR_LINKS = [
-  { label: 'University of Ruhuna', href: 'https://ruh.ac.lk' },
-  { label: 'Faculty of Science, UOR', href: 'https://sci.ruh.ac.lk' },
-  { label: 'UOR Library', href: '#' },
-  { label: 'ResearchGate', href: 'https://www.researchgate.net' },
+  { label: 'University of Ruhuna', href: 'https://www.ruh.ac.lk/index.php/en/' },
+  { label: 'Faculty of Science, UOR', href: 'https://www.sci.ruh.ac.lk/FacultyofScience' },
+  { label: 'UOR Library', href: 'https://www.lib.ruh.ac.lk/' },
+  { label: 'ResearchGate', href: 'https://www.researchgate.net/' },
 ];
 
 export default function Footer() {
@@ -48,8 +49,6 @@ export default function Footer() {
             {/* University emblems row */}
             <Stack direction="row" spacing={1.5} alignItems="center" sx={{ mb: 2 }}>
               {[
-                { label: 'UOR' },
-                { label: 'SCI' },
                 { label: 'RIUSS' },
               ].map(({ label }) => (
                 <Box key={label} sx={{
