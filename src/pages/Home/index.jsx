@@ -186,7 +186,10 @@ const TIMELINE = [
     desc: 'Submissions are open through the online Microsoft Conference Management Toolkit (CMT) system.',
   },
   {
+ tharuka
+    date: 'September 10',
     date: 'August 30',
+ main
     event: 'Deadline for Submission of Abstracts',
     desc: 'Abstracts must be submitted by 30 September 2026 to be considered for the symposium.',
   },
@@ -197,12 +200,20 @@ const TIMELINE = [
   },
   {
     date: 'November 25',
+tharuka
+    event: 'Camera Ready Submission',
+
     event: 'Full Paper / Extended Abstract Due',
+ main
     desc: 'Accepted authors must submit final manuscripts by this deadline.',
   },
   {
     date: 'November 4',
+ tharuka
+    event: 'Symposium Day',
+
     event: 'Symposium',
+ main
     desc: 'The main event at Faculty of Science, University of Ruhuna, Matara.',
   },
 ];
@@ -303,7 +314,7 @@ export default function HomePage() {
                 color: alpha(WHITE, 0.8), fontSize: { xs: '0.95rem', md: '1.05rem' },
                 fontStyle: 'italic', mb: 5, lineHeight: 1.7, maxWidth: 580,
               }}>
-                "Undergraduate Research and Innovations: Foundation for Next-Gen Science"
+                "Empowering Future Scientists Through Research"
               </Typography>
             </motion.div>
 

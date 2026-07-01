@@ -210,12 +210,12 @@ const ACCORDION_SECTIONS = [
     title: 'Registration',
     content: (
       <Stack>
-        <BulletItem text="All presenters and participants must complete registration before November 10, 2026." />
+        <BulletItem text="All presenters and participants must complete registration before November 04, 2026." />
         <BulletItem text="Registration Fee — Local Attendees: LKR 750 | International Attendees: USD 5." />
         <BulletItem text="Payment must be made via bank transfer or direct deposit to the University of Ruhuna account." />
         <BulletItem text="Upload your payment slip/receipt to the registration form and bring it on the event day for verification." />
         <BulletItem
-          text="All registered participants and presenters will receive a complimentary gift pack (Pen, Notebook, Certificate, Name Tag)."
+          text="All registered participants and presenters will receive a complimentary conference pack & Certificate."
           highlight
         />
       </Stack>
@@ -228,7 +228,7 @@ const ACCORDION_SECTIONS = [
         <BulletItem text="All submissions must be made through the Microsoft CMT system." />
         <BulletItem text="Create a free account at cmt3.research.microsoft.com before submitting." />
         <BulletItem text="Ensure your abstract follows the provided template before submission." />
-        <BulletItem text="The submission portal opens July 31, 2026 and closes September 22, 2026." />
+        <BulletItem text="The submission portal opens July 31, 2026 and closes September 10, 2026." />
         <BulletItem text="Late submissions will not be accepted under any circumstances." />
         <BulletItem
           text="Authors will be notified of acceptance by October 25, 2026."
@@ -246,8 +246,11 @@ const DOWNLOADS = [
 ];
 
 const CONTACTS = [
+ tharuka
+
    { name: 'Dr .E.J.K.P. Nandani ', phone: '+94 (71) 570 7250' },
   { name: 'Mr. Buddhika', phone: '+94 (76) 555 0915' },
+ main
   { name: 'Ms. Oshini',  phone: '+94 (76) 306 7186', email: 'oshinimeshadi2001@gmail.com' },
   { name: 'Ms. Bhawanthi',  phone: '+94 (77) 811 0785', email: 'bhawanthithambugala2000@gmail.com' },
 ];
