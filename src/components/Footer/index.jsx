@@ -13,9 +13,11 @@ import { BLUE, WHITE, DARK_BG } from '../../theme/theme';
 const QUICK_LINKS = [
   { label: 'Home', href: '/' },
   { label: 'Programme', href: '/programme' },
+  { label: 'Registration', href: '/registration' },
   { label: 'Instructions', href: '/instructions' },
   { label: 'Team', href: '/team' },
   { label: 'Sponsors', href: '/sponsors' },
+  { label: 'Past Events', href: '/past-events' },
 ];
 const POPULAR_LINKS = [
   { label: 'University of Ruhuna', href: 'https://www.ruh.ac.lk/index.php/en/' },
@@ -48,20 +50,20 @@ export default function Footer() {
           <Grid item xs={12} md={4}>
             {/* University emblems row */}
             <Stack direction="row" spacing={1.5} alignItems="center" sx={{ mb: 2 }}>
-              {[
-                { label: 'RIUSS' },
-              ].map(({ label }) => (
-                <Box key={label} sx={{
-                  width: 48, height: 48, borderRadius: '50%',
-                  background: alpha(WHITE, 0.07),
-                  border: `1px solid ${alpha(WHITE, 0.15)}`,
-                  display: 'flex', alignItems: 'center', justifyContent: 'center',
-                }}>
-                  <Typography sx={{ fontSize: '0.55rem', color: alpha(WHITE, 0.6), fontWeight: 700 }}>
-                    {label}
-                  </Typography>
-                </Box>
-              ))}
+              <Box sx={{
+                width: 48, height: 48, borderRadius: '50%',
+                background: alpha(WHITE, 0.07),
+                border: `1px solid ${alpha(WHITE, 0.15)}`,
+                display: 'flex', alignItems: 'center', justifyContent: 'center',
+                overflow: 'hidden',
+              }}>
+                <Box
+                  component="img"
+                  src="/images/logos/logo.png"
+                  alt="RIUSS logo"
+                  sx={{ width: '70%', height: '70%', objectFit: 'contain' }}
+                />
+              </Box>
             </Stack>
 
             <Typography sx={{
@@ -88,7 +90,6 @@ export default function Footer() {
               {[
                 { icon: <FacebookIcon fontSize="small" />, href: '#' },
                 { icon: <LinkedInIcon fontSize="small" />, href: '#' },
-                { icon: <YouTubeIcon fontSize="small" />, href: '#' },
               ].map((s, i) => (
                 <IconButton
                   key={i}

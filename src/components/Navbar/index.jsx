@@ -11,9 +11,11 @@ import { BLUE, BLUE_MID, WHITE, BLUE_DARK, DARK_BG } from '../../theme/theme';
 const NAV_LINKS = [
   { label: 'Home',         href: '/',             type: 'route' },
   { label: 'Programme',    href: '/programme',    type: 'route' },
+  { label: 'Registration', href: '/registration', type: 'route' },
   { label: 'Instructions', href: '/instructions', type: 'route' },
   { label: 'Team',         href: '/team',         type: 'route' },
   { label: 'Sponsors',     href: '/sponsors',     type: 'route' },
+  { label: 'Past Events',  href: '/past-events',  type: 'route' },
 ];
 
 function Logo() {
@@ -23,26 +25,12 @@ function Logo() {
       onClick={() => navigate('/')}
       sx={{ display: 'flex', alignItems: 'center', gap: 1.5, textDecoration: 'none', cursor: 'pointer' }}
     >
-      <Box sx={{ position: 'relative', width: 44, height: 44 }}>
-        <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path
-            d="M22 2L40 12V32L22 42L4 32V12L22 2Z"
-            fill={alpha(BLUE_MID, 0.9)} stroke={WHITE} strokeWidth="1.5"
-          />
-          <path
-            d="M22 8L35 15.5V30.5L22 38L9 30.5V15.5L22 8Z"
-            fill="none" stroke={alpha(WHITE, 0.4)} strokeWidth="0.8"
-          />
-          <circle cx="22" cy="22" r="5" fill={WHITE} opacity="0.9" />
-          <circle cx="22" cy="22" r="2.5" fill={BLUE} />
-          <line x1="22" y1="11" x2="22" y2="17" stroke={WHITE} strokeWidth="1.5" strokeLinecap="round" />
-          <line x1="22" y1="27" x2="22" y2="33" stroke={WHITE} strokeWidth="1.5" strokeLinecap="round" />
-          <line x1="13" y1="16.5" x2="18" y2="19.5" stroke={WHITE} strokeWidth="1.5" strokeLinecap="round" />
-          <line x1="26" y1="24.5" x2="31" y2="27.5" stroke={WHITE} strokeWidth="1.5" strokeLinecap="round" />
-          <line x1="31" y1="16.5" x2="26" y2="19.5" stroke={WHITE} strokeWidth="1.5" strokeLinecap="round" />
-          <line x1="18" y1="24.5" x2="13" y2="27.5" stroke={WHITE} strokeWidth="1.5" strokeLinecap="round" />
-        </svg>
-      </Box>
+      <Box
+        component="img"
+        src="/images/logos/logo.png"
+        alt="RIUSS 2026 logo"
+        sx={{ width: 44, height: 44, objectFit: 'contain', display: 'block' }}
+      />
       <Box>
         <Typography sx={{
           fontFamily: '"DM Sans", sans-serif',
@@ -124,7 +112,7 @@ export default function Navbar() {
                 disableRipple={false}
                 sx={{
                   color: isActive(link.href) ? WHITE : alpha(WHITE, 0.75),
-                  fontSize: '0.82rem',
+                  fontSize: '1rem',
                   fontWeight: isActive(link.href) ? 600 : 400,
                   letterSpacing: '0.04em',
                   px: 1.5,
@@ -163,7 +151,7 @@ export default function Navbar() {
             sx={{
               display: { xs: 'none', lg: 'flex' },
               ml: 2,
-              fontSize: '0.8rem',
+              fontSize: '1rem',
               py: 1,
               px: 3,
               whiteSpace: 'nowrap',
