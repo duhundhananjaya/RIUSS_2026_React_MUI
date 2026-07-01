@@ -18,6 +18,9 @@ const QUICK_LINKS = [
   { label: 'Team', href: '/team' },
   { label: 'Sponsors', href: '/sponsors' },
   { label: 'Past Events', href: '/past-events' },
+  { label: 'Instructions', href: '/instructions' },
+  { label: 'Team', href: '/team' },
+  { label: 'Sponsors', href: '/sponsors' },
 ];
 const POPULAR_LINKS = [
   { label: 'University of Ruhuna', href: 'https://www.ruh.ac.lk/index.php/en/' },
@@ -64,6 +67,20 @@ export default function Footer() {
                   sx={{ width: '70%', height: '70%', objectFit: 'contain' }}
                 />
               </Box>
+              {[
+                { label: 'RIUSS' },
+              ].map(({ label }) => (
+                <Box key={label} sx={{
+                  width: 48, height: 48, borderRadius: '50%',
+                  background: alpha(WHITE, 0.07),
+                  border: `1px solid ${alpha(WHITE, 0.15)}`,
+                  display: 'flex', alignItems: 'center', justifyContent: 'center',
+                }}>
+                  <Typography sx={{ fontSize: '0.55rem', color: alpha(WHITE, 0.6), fontWeight: 700 }}>
+                    {label}
+                  </Typography>
+                </Box>
+              ))}
             </Stack>
 
             <Typography sx={{

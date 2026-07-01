@@ -48,10 +48,10 @@ const KEY_AREAS = [
 
 const IMPORTANT_DATES = [
   { date: 'July 31, 2026',      label: 'Calling for Abstracts' },
-  { date: 'September 22, 2026', label: 'Abstract Submission Deadline' },
+  { date: 'September 10, 2026', label: 'Abstract Submission Deadline' },
   { date: 'October 25, 2026',   label: 'Notification of Acceptance' },
-  { date: 'November 10, 2026',  label: 'Full Paper / Extended Abstract Due' },
-  { date: 'November 18, 2026',  label: 'Symposium Day' },
+  { date: 'November 10, 2026',  label: 'Camera Ready Submission' },
+  { date: 'November 4, 2026',  label: 'Symposium' },
 ];
 
 const DOWNLOADS = [
@@ -69,12 +69,11 @@ const DOWNLOADS = [
 ];
 
 const CONTACTS = [
-<<<<<<< Updated upstream
   { name: 'Dr. Nadani ', phone: '+94 (71) 570 7250' },
-=======
   { name: 'Dr. Tharuka', phone: '+94 (71) 570 7250' },
   { name: 'Dr. E.J.K.P. Nandani', phone: '+94 (71) 570 7250' },
->>>>>>> Stashed changes
+  { name: 'Dr. Nadani ', phone: '+94 (71) 570 7250' },
+  { name: 'Dr.E.J.K.P. Nandani ', phone: '+94 (71) 570 7250' },
   { name: 'Mr. Buddhika', phone: '+94 (76) 555 0915' },
   { name: 'Ms. Oshini',   phone: '+94 (76) 306 7186' },
   { name: 'Ms. Bhawanthi',   phone: '+94 (77) 811 0785' },
@@ -151,8 +150,8 @@ export default function Programme() {
                 <Typography variant="h2" sx={{
                   color: DARK_BG, fontSize: { xs: '1.8rem', md: '2.6rem' }, mb: 3,
                 }}>
-                  "Undergraduate Research and Innovations:{' '}
-                  <Box component="span" sx={{ color: BLUE }}>Foundation for Next-Gen Science"</Box>
+                  "Empowering Future Scientists {' '}
+                  <Box component="span" sx={{ color: BLUE }}>Through Research"</Box>
                 </Typography>
                 <Typography sx={{ color: '#555', lineHeight: 1.85, fontSize: '0.97rem', mb: 3 }}>
                   RIUSS 2026 brings together the brightest undergraduate minds across South Asia and
@@ -430,8 +429,8 @@ export default function Programme() {
           {/* Fee cards */}
           <Grid container spacing={4} justifyContent="center" sx={{ mb: 6 }}>
             {[
-              { type: 'Local Attendees', fee: 'LKR 750', flag: '🇱🇰' },
-              { type: 'International Attendees', fee: 'USD 5', flag: '🌐' },
+              { type: 'Local Attendees (Physical)', fee: 'LKR 750' },
+              { type: 'International Attendees (Hybrid)', fee: 'USD 5' },
             ].map(({ type, fee, flag }, i) => (
               <Grid item xs={12} sm={6} md={4} key={type}>
                 <AnimSection delay={i * 0.15}>
@@ -657,10 +656,10 @@ export default function Programme() {
                 <Box component="span" sx={{ color: WHITE, fontWeight: 700 }}>participants</Box>
                 {' '}and{' '}
                 <Box component="span" sx={{ color: WHITE, fontWeight: 700 }}>presenters</Box>
-                {' '}will receive a complimentary gift pack containing:
+                {' '}will receive a complimentary conference pack containing:
               </Typography>
               <Stack direction="row" spacing={2} justifyContent="center" flexWrap="wrap" sx={{ mb: 2 }}>
-                {['Pen', 'Notebook', 'Certificate', 'Name Tag'].map((item) => (
+                {['Certificate'].map((item) => (
                   <Chip key={item} label={item} sx={{
                     background: alpha(WHITE, 0.15), color: WHITE,
                     fontWeight: 600, border: `1px solid ${alpha(WHITE, 0.25)}`,
