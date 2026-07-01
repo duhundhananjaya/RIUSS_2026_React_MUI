@@ -187,7 +187,6 @@ const TIMELINE = [
   },
   {
     date: 'September 10',
-    date: 'August 30',
     event: 'Deadline for Submission of Abstracts',
     desc: 'Abstracts must be submitted by 30 September 2026 to be considered for the symposium.',
   },
@@ -199,12 +198,10 @@ const TIMELINE = [
   {
     date: 'November 25',
     event: 'Camera Ready Submission',
-    event: 'Full Paper / Extended Abstract Due',
     desc: 'Accepted authors must submit final manuscripts by this deadline.',
   },
   {
     date: 'November 4',
-    event: 'Symposium Day',
     event: 'Symposium',
     desc: 'The main event at Faculty of Science, University of Ruhuna, Matara.',
   },
@@ -360,7 +357,7 @@ export default function HomePage() {
                   color: alpha(WHITE, 0.75), fontSize: '0.9rem',
                   textAlign: { xs: 'center', md: 'left' },
                 }}>
-                  Next Stop: Symposium Day — 18th November 2026
+                  Next Stop: Symposium Day - 04th November 2026
                 </Typography>
               </Grid>
               <Grid item xs={12} md={6}>
@@ -471,7 +468,7 @@ export default function HomePage() {
                 }}>
                   <Box
                     component="img"
-                    src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=900&q=80"  
+                    src="./images/about/2.jpeg"  
                     alt="RIUSS 2026"
                     sx={{
                       width: '100%',

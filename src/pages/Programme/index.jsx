@@ -181,7 +181,7 @@ export default function Programme() {
                 }}>
                   <Box
                     component="img"
-                    src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&q=80"
+                    src="./images/about/2.jpeg"
                     alt="Science Research"
                     sx={{ width: '100%', height: 340, objectFit: 'cover', display: 'block' }}
                   />
@@ -207,7 +207,7 @@ export default function Programme() {
                 }}>
                   <Box
                     component="img"
-                    src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80"
+                    src="./images/about/1.jpeg"
                     alt="Abstract Submission"
                     sx={{ width: '100%', height: 340, objectFit: 'cover', display: 'block' }}
                   />
