@@ -3,8 +3,9 @@ import { Box, IconButton, Typography, alpha } from '@mui/material';
 import ChevronLeftIcon from '@mui/icons-material/ChevronLeft';
 import ChevronRightIcon from '@mui/icons-material/ChevronRight';
 import { motion, AnimatePresence } from 'framer-motion';
+import { BLUE, DARK_BG } from '../../theme/theme';
 
-// Replace these with actual RUSS 2025 event photos
+// Replace these with actual RIUSS 2025 event photos
 const PAST_SLIDES = [
   {
     url: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?w=1200&q=80',
@@ -13,22 +14,22 @@ const PAST_SLIDES = [
   },
   {
     url: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&q=80',
-    caption: 'Research Presentations — RUSS 2025',
+    caption: 'Research Presentations — RIUSS 2025',
     sub: 'Organized by Faculty of Science',
   },
   {
     url: 'https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=1200&q=80',
-    caption: 'Poster Session — RUSS 2025',
+    caption: 'Poster Session — RIUSS 2025',
     sub: 'Organized by Faculty of Science',
   },
   {
     url: 'https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=1200&q=80',
-    caption: 'Networking & Collaboration — RUSS 2025',
+    caption: 'Networking & Collaboration — RIUSS 2025',
     sub: 'Organized by Faculty of Science',
   },
   {
     url: 'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=1200&q=80',
-    caption: 'Award Ceremony — RUSS 2025',
+    caption: 'Award Ceremony — RIUSS 2025',
     sub: 'Organized by Faculty of Science',
   },
 ];
@@ -70,7 +71,7 @@ export default function PastEventSlider() {
       borderRadius: 3, overflow: 'hidden',
       height: { xs: 260, sm: 380, md: 440 },
       boxShadow: '0 20px 60px rgba(0,0,0,0.4)',
-      border: '2px solid rgba(107,33,214,0.4)',
+      border: `2px solid ${alpha(BLUE, 0.4)}`
     }}>
       <AnimatePresence custom={direction} initial={false}>
         <motion.div
@@ -92,7 +93,7 @@ export default function PastEventSlider() {
           {/* Caption bar at bottom */}
           <Box sx={{
             position: 'absolute', bottom: 0, left: 0, right: 0,
-            background: 'linear-gradient(transparent, rgba(26,26,46,0.92))',
+            background: `linear-gradient(transparent, ${alpha(DARK_BG, 0.92)})`,
             px: 3, py: 2,
           }}>
             <motion.div

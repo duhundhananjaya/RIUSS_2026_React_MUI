@@ -1,31 +1,33 @@
 import { createTheme, alpha } from '@mui/material/styles';
 
-export const BLUE        = '#1D4ED8';   // primary blue
-export const BLUE_DARK   = '#1E3A8A';   // dark blue
-export const BLUE_MID    = '#0A1628';   // deep navy background
-export const BLUE_LIGHT  = '#60A5FA';   // light blue
-export const PURPLE_BG   = '#1E3A8A';
-export const WHITE       = '#FFFFFF';
-export const OFF_WHITE   = '#F4F6FB';
-export const LIGHT_GRAY  = '#E8ECF4';
-export const DARK_BG     = '#1A1A2E';
-export const SLATE       = '#6B7A95';
-export const TEXT_DARK   = '#1a1a2e';
+export const BLUE        = '#7A1F2B';   // primary maroon
+export const BLUE_DARK   = '#5C0F1B';   // dark maroon
+export const BLUE_MID    = '#3D0A12';   // deep maroon background
+export const BLUE_LIGHT  = '#A24A58';   // light maroon
+export const PURPLE_BG   = '#3D0A12';
 
-// Keep these exports for any components still referencing old names
+export const WHITE       = '#FFFFFF';
+export const OFF_WHITE   = '#FAF7F8';
+export const LIGHT_GRAY  = '#EDE6E8';
+export const DARK_BG     = '#1A0508';
+export const SLATE       = '#9E7E84';
+export const TEXT_DARK   = '#1A0508';
+
 export const GOLD        = BLUE;
 export const GOLD_LIGHT  = BLUE_LIGHT;
-export const GOLD_PALE   = '#D4BCFF';
+export const GOLD_PALE   = '#E8CDD2';   // pale maroon/pink tint
+
 export const NAVY        = DARK_BG;
 export const NAVY_MID    = BLUE_MID;
-export const TEAL        = '#3B82F6';   // accent blue
-export const TEAL_DARK   = '#1D4ED8';
+
+export const TEAL        = '#C4687A';   // maroon accent
+export const TEAL_DARK   = '#8A2A3A';
 
 export const theme = createTheme({
   palette: {
     mode: 'dark',
     primary:   { main: BLUE, light: BLUE_LIGHT, dark: BLUE_DARK, contrastText: WHITE },
-    secondary: { main: '#3B82F6', light: '#60A5FA', dark: '#1D4ED8', contrastText: WHITE },
+    secondary: { main: '#C4687A', light: '#D48A96', dark: '#8A2A3A', contrastText: WHITE },
     background: { default: DARK_BG, paper: BLUE_MID },
     text: { primary: WHITE, secondary: SLATE },
     divider: alpha(BLUE, 0.25),
@@ -93,9 +95,9 @@ export const theme = createTheme({
           },
         },
         containedSecondary: {
-          background: '#3B82F6',
+          background: TEAL,
           color: WHITE,
-          '&:hover': { transform: 'translateY(-2px)', boxShadow: `0 8px 28px ${alpha('#3B82F6', 0.45)}` },
+          '&:hover': { transform: 'translateY(-2px)', boxShadow: `0 8px 28px ${alpha(TEAL, 0.45)}` },
         },
       },
     },

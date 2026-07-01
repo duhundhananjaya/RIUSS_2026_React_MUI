@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { Box, alpha } from '@mui/material';
 import { motion, AnimatePresence } from 'framer-motion';
+import { DARK_BG } from '../../theme/theme';
 
 const HERO_SLIDES = [
   {
@@ -59,7 +60,7 @@ export default function HeroSlider() {
       {/* Dark overlay for text readability */}
       <Box sx={{
         position: 'absolute', inset: 0,
-        background: 'linear-gradient(105deg, rgba(26,26,46,0.92) 0%, rgba(26,26,46,0.82) 50%, rgba(26,26,46,0.6) 100%)',
+        background: `linear-gradient(105deg, ${alpha(DARK_BG, 0.97)} 0%, ${alpha(DARK_BG, 0.5)} 50%, rgba(0,0,0,0) 100%)`,
         zIndex: 1,
       }} />
 

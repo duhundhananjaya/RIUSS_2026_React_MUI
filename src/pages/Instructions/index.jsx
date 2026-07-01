@@ -10,9 +10,7 @@ import PhoneIcon from '@mui/icons-material/Phone';
 import EmailIcon from '@mui/icons-material/Email';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 
-import { BLUE, BLUE_DARK, BLUE_LIGHT, BLUE_MID, WHITE, DARK_BG } from '../../theme/theme.js';
-
-const PURPLE_BG = '#1E3A8A';
+import { BLUE, BLUE_DARK, BLUE_LIGHT, BLUE_MID, WHITE, DARK_BG, PURPLE_BG } from '../../theme/theme.js';
 
 /* ── Animations ── */
 const fadeUp = {
@@ -248,6 +246,11 @@ const DOWNLOADS = [
 ];
 
 const CONTACTS = [
+ tharuka
+
+   { name: 'Dr .E.J.K.P. Nandani ', phone: '+94 (71) 570 7250' },
+  { name: 'Mr. Buddhika', phone: '+94 (76) 555 0915' },
+ main
   { name: 'Ms. Oshini',  phone: '+94 (76) 306 7186', email: 'oshinimeshadi2001@gmail.com' },
   { name: 'Ms. Bhawanthi',  phone: '+94 (77) 811 0785', email: 'bhawanthithambugala2000@gmail.com' },
 ];

@@ -21,6 +21,7 @@ import {
   WHITE,
   DARK_BG,
   PURPLE_BG, 
+  BLUE_MID
 } from '../../theme/theme.js';
 
 /* ── Animations ──────────────────────────────── */
@@ -47,7 +48,7 @@ function AnimSection({ children, delay = 0, ...props }) {
 }
 
 /* ── Countdown ───────────────────────────────── */
-const TARGET_DATE = new Date('2026-11-18T08:00:00');
+const TARGET_DATE = new Date('2026-11-04T08:00:00');
 
 function useCountdown(target) {
   const calc = () => {
@@ -163,25 +164,18 @@ const STATS_ABOUT = [
 
 const SPEAKERS = [
   {
-    name: 'Dr. R.N. Wijesena',
-    title: 'Senior Research Scientist',
-    affiliation: 'University of Ruhuna',
-    img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80',
+    name: 'Dr. Nadeeka Rathnayake',
+    title: 'Senior Scientist, Environmental Chemistry & Geochemistry',
+    affiliation: 'Milton, Queensland, Australia',
+    img: './images/speakers/speaker1.png',
     tag: 'Keynote',
   },
   {
-    name: 'Professor R.M.K.T. Rathnayaka',
-    title: 'Professor of Biochemistry',
-    affiliation: 'Faculty of Science, UOR',
-    img: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80',
-    tag: 'Keynote',
-  },
-  {
-    name: 'Prof. A.B. Karunarathna',
-    title: 'Dean, Faculty of Science',
-    affiliation: 'University of Ruhuna',
-    img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80',
-    tag: 'Invited',
+    name: 'Kapila Mahesh Rajapaksha',
+    title: 'Director General, Central Environmental Authority',
+    affiliation: 'CEA, Sri Lanka',
+    img: './images/speakers/speaker2.png',
+    tag: 'Plenary',
   },
 ];
 
@@ -192,7 +186,10 @@ const TIMELINE = [
     desc: 'Submissions are open through the online Microsoft Conference Management Toolkit (CMT) system.',
   },
   {
+ tharuka
     date: 'September 10',
+    date: 'August 30',
+ main
     event: 'Deadline for Submission of Abstracts',
     desc: 'Abstracts must be submitted by 30 September 2026 to be considered for the symposium.',
   },
@@ -203,12 +200,20 @@ const TIMELINE = [
   },
   {
     date: 'November 25',
+tharuka
     event: 'Camera Ready Submission',
+
+    event: 'Full Paper / Extended Abstract Due',
+ main
     desc: 'Accepted authors must submit final manuscripts by this deadline.',
   },
   {
     date: 'November 4',
+ tharuka
     event: 'Symposium Day',
+
+    event: 'Symposium',
+ main
     desc: 'The main event at Faculty of Science, University of Ruhuna, Matara.',
   },
 ];
@@ -288,7 +293,7 @@ export default function HomePage() {
                 }}>
                   <CalendarTodayIcon sx={{ fontSize: '1rem', color: BLUE_LIGHT }} />
                   <Typography sx={{ color: WHITE, fontSize: '0.9rem', fontWeight: 600 }}>
-                    <span style={{ color: BLUE_LIGHT, fontWeight: 800 }}>18th</span> November 2026
+                    <span style={{ color: BLUE_LIGHT, fontWeight: 800 }}>04th</span> November 2026
                   </Typography>
                 </Box>
                 <Box sx={{
@@ -346,7 +351,7 @@ export default function HomePage() {
 
       {/* ── COUNTDOWN ─────────────────────────────── */}
       <Box sx={{
-        background: `linear-gradient(135deg, ${PURPLE_BG} 0%, ${BLUE} 60%, #4A2BD4 100%)`,
+        background: `linear-gradient(135deg, ${PURPLE_BG} 0%, ${BLUE} 60%, ${BLUE_DARK} 100%)`,
         py: { xs: 5, md: 6 },
       }}>
         <Container maxWidth="lg">
@@ -395,23 +400,12 @@ export default function HomePage() {
                 }}>
                   About RIUSS 2026
                 </Typography>
-                <Typography variant="h2" sx={{
-                  color: DARK_BG, fontSize: { xs: '2rem', md: '2.8rem' }, mb: 3,
-                }}>
-                  Experience the{' '}
-                  <Box component="span" sx={{ color: BLUE }}>Next-Gen</Box>{' '}
-                  Science Innovations.
-                </Typography>
+                
                 <Typography sx={{ color: '#444', lineHeight: 1.85, mb: 3, fontSize: '0.97rem' }}>
-                  RIUSS is the premier international platform for undergraduate scientists to showcase
-                  groundbreaking research. The symposium explores cutting-edge discoveries across key
-                  scientific disciplines, bringing together the brightest undergraduate minds from
-                  across South Asia and beyond.
+                  The Faculty of Science, University of Ruhuna is proud to organize the 2nd Ruhuna International Undergraduate Science Symposium (RIUSS) 2026, a premier undergraduate science symposium dedicated to showcasing and promoting the research achievements of undergraduate students in science disciplines. 
                 </Typography>
                 <Typography sx={{ color: '#666', lineHeight: 1.85, mb: 4, fontSize: '0.94rem' }}>
-                  Organized by the Faculty of Science, University of Ruhuna, RIUSS provides an
-                  unmatched opportunity for research presentation, networking with global academics,
-                  and laying the foundation for the next generation of scientific leadership.
+                  Under the theme “Empowering Future Scientists Through Research”, RIUSS 2026 aims to empower young mind to purse meaningfully to scientific advancement.  The symposium is committed to nurturing young researchers by providing opportunities to develop their   knowledge, research skills, and professional networks while addressing contemporary scientific and global challenges
                 </Typography>
 
                 {/* Stats row */}
@@ -506,7 +500,7 @@ export default function HomePage() {
       {/* ── KEYNOTE SPEAKERS ──────────────────────── */}
       <Box id="speakers" sx={{
         py: { xs: 8, md: 12 },
-        background: `linear-gradient(180deg, ${DARK_BG} 0%, #0f0a2a 100%)`,
+        background: `linear-gradient(180deg, ${DARK_BG} 0%, ${BLUE_MID} 100%)`,
       }}>
         <Container maxWidth="xl">
           <AnimSection>
@@ -522,13 +516,7 @@ export default function HomePage() {
               }}>
                 Our Keynote Speakers
               </Typography>
-              <Typography sx={{
-                color: alpha(WHITE, 0.6), maxWidth: 540, mx: 'auto', lineHeight: 1.75, fontSize: '0.97rem',
-              }}>
-                Meet the distinguished minds leading the way in science and innovation. Our keynote
-                speakers bring global perspectives, groundbreaking research, and thought-provoking
-                insights to the RIUSS stage.
-              </Typography>
+              
             </Box>
           </AnimSection>
 
@@ -751,7 +739,7 @@ export default function HomePage() {
       {/* ── PAST EVENT ────────────────────────────── */}
       <Box id="past-event" sx={{
         py: { xs: 8, md: 10 },
-        background: `linear-gradient(135deg, ${PURPLE_BG} 0%, ${BLUE} 50%, #8B44F0 100%)`,
+        background: `linear-gradient(135deg, ${PURPLE_BG} 0%, ${BLUE} 50%, ${BLUE_DARK} 100%)`,
       }}>
         <Container maxWidth="xl">
           <Grid container spacing={6} alignItems="center">
@@ -761,19 +749,19 @@ export default function HomePage() {
                   color: WHITE, fontSize: { xs: '2rem', md: '2.8rem' }, mb: 2, fontWeight: 700,
                 }}>
                   Past Event :{' '}
-                  <Box component="span" sx={{ display: 'block' }}>RUSS</Box>
+                  <Box component="span" sx={{ display: 'block' }}>RIUSS</Box>
                   January 2025
                 </Typography>
                 <Typography sx={{ color: alpha(WHITE, 0.85), lineHeight: 1.85, mb: 4, fontSize: '0.97rem' }}>
-                  Step into the excitement of RUSS 2025! Browse our photo gallery and revisit
+                  Step into the excitement of RIUSS 2025! Browse our photo gallery and revisit
                   the energy, innovation, and collaboration that defined this unforgettable symposium.
                 </Typography>
                 <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2}>
-                  <Button href="#" sx={{
+                  <Button href="https://www.sci.ruh.ac.lk/conference/RIUSS2025/home" sx={{
                     borderRadius: 50, background: WHITE, color: BLUE, fontWeight: 700, px: 3, py: 1.2,
                     '&:hover': { background: alpha(WHITE, 0.9) },
                   }}>
-                    View RUSS Website
+                    View RIUSS Website
                   </Button>
                   <Button href="#" sx={{
                     borderRadius: 50, background: WHITE, color: BLUE, fontWeight: 700, px: 3, py: 1.2,
