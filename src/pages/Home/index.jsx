@@ -48,7 +48,7 @@ function AnimSection({ children, delay = 0, ...props }) {
 }
 
 /* ── Countdown ───────────────────────────────── */
-const TARGET_DATE = new Date('2026-11-18T08:00:00');
+const TARGET_DATE = new Date('2026-11-04T08:00:00');
 
 function useCountdown(target) {
   const calc = () => {
@@ -202,7 +202,7 @@ const TIMELINE = [
   },
   {
     date: 'November 4',
-    event: 'Symposium Day',
+    event: 'Symposium',
     desc: 'The main event at Faculty of Science, University of Ruhuna, Matara.',
   },
 ];
@@ -282,7 +282,7 @@ export default function HomePage() {
                 }}>
                   <CalendarTodayIcon sx={{ fontSize: '1rem', color: BLUE_LIGHT }} />
                   <Typography sx={{ color: WHITE, fontSize: '0.9rem', fontWeight: 600 }}>
-                    <span style={{ color: BLUE_LIGHT, fontWeight: 800 }}>18th</span> November 2026
+                    <span style={{ color: BLUE_LIGHT, fontWeight: 800 }}>04th</span> November 2026
                   </Typography>
                 </Box>
                 <Box sx={{
@@ -389,23 +389,12 @@ export default function HomePage() {
                 }}>
                   About RIUSS 2026
                 </Typography>
-                <Typography variant="h2" sx={{
-                  color: DARK_BG, fontSize: { xs: '2rem', md: '2.8rem' }, mb: 3,
-                }}>
-                  Experience the{' '}
-                  <Box component="span" sx={{ color: BLUE }}>Next-Gen</Box>{' '}
-                  Science Innovations.
-                </Typography>
+                
                 <Typography sx={{ color: '#444', lineHeight: 1.85, mb: 3, fontSize: '0.97rem' }}>
-                  RIUSS is the premier international platform for undergraduate scientists to showcase
-                  groundbreaking research. The symposium explores cutting-edge discoveries across key
-                  scientific disciplines, bringing together the brightest undergraduate minds from
-                  across South Asia and beyond.
+                  The Faculty of Science, University of Ruhuna is proud to organize the 2nd Ruhuna International Undergraduate Science Symposium (RIUSS) 2026, a premier undergraduate science symposium dedicated to showcasing and promoting the research achievements of undergraduate students in science disciplines. 
                 </Typography>
                 <Typography sx={{ color: '#666', lineHeight: 1.85, mb: 4, fontSize: '0.94rem' }}>
-                  Organized by the Faculty of Science, University of Ruhuna, RIUSS provides an
-                  unmatched opportunity for research presentation, networking with global academics,
-                  and laying the foundation for the next generation of scientific leadership.
+                  Under the theme “Empowering Future Scientists Through Research”, RIUSS 2026 aims to empower young mind to purse meaningfully to scientific advancement.  The symposium is committed to nurturing young researchers by providing opportunities to develop their   knowledge, research skills, and professional networks while addressing contemporary scientific and global challenges
                 </Typography>
 
                 {/* Stats row */}
@@ -516,13 +505,7 @@ export default function HomePage() {
               }}>
                 Our Keynote Speakers
               </Typography>
-              <Typography sx={{
-                color: alpha(WHITE, 0.6), maxWidth: 540, mx: 'auto', lineHeight: 1.75, fontSize: '0.97rem',
-              }}>
-                Meet the distinguished minds leading the way in science and innovation. Our keynote
-                speakers bring global perspectives, groundbreaking research, and thought-provoking
-                insights to the RIUSS stage.
-              </Typography>
+              
             </Box>
           </AnimSection>
 
