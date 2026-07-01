@@ -185,10 +185,8 @@ const COMMITTEE = [
 const ADVISORY = [
   { name: 'Mr. A. V. Ravindu Hansana',   role: 'Advisory Board',  department: '', img: './images/advisory/A. V. Ravindu Hansana (Mr.).png' },
   { name: 'Dr. C. N. Ratnaweera',        role: 'Advisory Board',  department: '', img: './images/advisory/C. N. Ratnaweera (Dr.).jpg' },
-  { name: 'Dr. E. J. K. P. Nandani',     role: 'Advisory Board',  department: '', img: './images/advisory/E. J. K. P. Nandani (Dr.).png' },
-  { name: 'Dr. H. M. V. Udayantha',      role: 'Advisory Board',  department: '', img: './images/advisory/H. M. V. Udayantha (Dr.).jpg' },
   { name: 'Mr. K.R. Wijeweera',          role: 'Advisory Board',  department: '', img: './images/advisory/K.R. Wijeweera (Mr.).jpg' },
-  { name: 'Mr. K. A. S. Lakshan.jpg',    role: 'Advisory Board',  department: '', img: './images/advisory/Mr. K. A. S. Lakshan.jpg' },
+  { name: 'Mr. K. A. S. Lakshan',        role: 'Advisory Board',  department: '', img: './images/advisory/Mr. K. A. S. Lakshan.jpg' },
   { name: 'Dr. S.M.B.C. SAMARAKOON',     role: 'Advisory Board',  department: '', img: './images/advisory/S.M.B.C. SAMARAKOON (Dr.).jpg' },
   { name: 'Dr. W. K. K. D. Siriwardana', role: 'Advisory Board',  department: '', img: './images/advisory/W. K. K. D. Siriwardana (Dr.).jpg' },
 ];
