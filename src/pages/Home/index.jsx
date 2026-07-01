@@ -192,7 +192,7 @@ const TIMELINE = [
     desc: 'Submissions are open through the online Microsoft Conference Management Toolkit (CMT) system.',
   },
   {
-    date: 'August 30',
+    date: 'September 10',
     event: 'Deadline for Submission of Abstracts',
     desc: 'Abstracts must be submitted by 30 September 2026 to be considered for the symposium.',
   },
@@ -203,7 +203,7 @@ const TIMELINE = [
   },
   {
     date: 'November 25',
-    event: 'Full Paper / Extended Abstract Due',
+    event: 'Camera Ready Submission',
     desc: 'Accepted authors must submit final manuscripts by this deadline.',
   },
   {
@@ -309,7 +309,7 @@ export default function HomePage() {
                 color: alpha(WHITE, 0.8), fontSize: { xs: '0.95rem', md: '1.05rem' },
                 fontStyle: 'italic', mb: 5, lineHeight: 1.7, maxWidth: 580,
               }}>
-                "Undergraduate Research and Innovations: Foundation for Next-Gen Science"
+                "Empowering Future Scientists Through Research"
               </Typography>
             </motion.div>
 
