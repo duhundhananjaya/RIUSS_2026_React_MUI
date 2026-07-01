@@ -246,6 +246,10 @@ const DOWNLOADS = [
 ];
 
 const CONTACTS = [
+<<<<<<< Updated upstream
+=======
+
+>>>>>>> Stashed changes
   { name: 'Dr .E.J.K.P. Nandani ', phone: '+94 (71) 570 7250' },
   { name: 'Dr. Tharuka', phone: '+94 (71) 570 7250' },
   { name: 'Mr. Buddhika', phone: '+94 (76) 555 0915' },
