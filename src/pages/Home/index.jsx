@@ -167,14 +167,14 @@ const SPEAKERS = [
     name: 'Dr. Nadeeka Rathnayake',
     title: 'Senior Scientist, Environmental Chemistry & Geochemistry',
     affiliation: 'Milton, Queensland, Australia',
-    img: './images/speakers/speaker1.png',
+    img: `${import.meta.env.BASE_URL}images/speakers/speaker1.png`,
     tag: 'Keynote',
   },
   {
     name: 'Kapila Mahesh Rajapaksha',
     title: 'Director General, Central Environmental Authority',
     affiliation: 'CEA, Sri Lanka',
-    img: './images/speakers/speaker2.png',
+    img: `${import.meta.env.BASE_URL}images/speakers/speaker2.png`,
     tag: 'Plenary',
   },
 ];
@@ -281,7 +281,7 @@ export default function HomePage() {
                   borderRadius: 1, px: 2, py: 1.2,
                 }}>
                   <CalendarTodayIcon sx={{ fontSize: '1rem', color: BLUE_LIGHT }} />
-                  <Typography sx={{ color: WHITE, fontSize: '0.9rem', fontWeight: 600 }}>
+                  <Typography sx={{ color: WHITE, fontSize: '1rem', fontWeight: 600 }}>
                     <span style={{ color: BLUE_LIGHT, fontWeight: 800 }}>04th</span> November 2026
                   </Typography>
                 </Box>
@@ -291,7 +291,7 @@ export default function HomePage() {
                   borderRadius: 1, px: 2, py: 1.2,
                 }}>
                   <PlaceIcon sx={{ fontSize: '1rem', color: BLUE_LIGHT }} />
-                  <Typography sx={{ color: WHITE, fontSize: '0.9rem', fontWeight: 500 }}>
+                  <Typography sx={{ color: WHITE, fontSize: '1rem', fontWeight: 500 }}>
                     Faculty of Science, University of Ruhuna
                   </Typography>
                 </Box>
@@ -300,7 +300,7 @@ export default function HomePage() {
 
             <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.65}>
               <Typography sx={{
-                color: alpha(WHITE, 0.8), fontSize: { xs: '0.95rem', md: '1.05rem' },
+                color: alpha(WHITE, 0.8), fontSize: { xs: '0.95rem', md: '1.25rem' },
                 fontStyle: 'italic', mb: 5, lineHeight: 1.7, maxWidth: 580,
               }}>
                 "Empowering Future Scientists Through Research"
@@ -315,7 +315,7 @@ export default function HomePage() {
                   href="https://cmt3.research.microsoft.com"
                   target="_blank"
                   sx={{
-                    background: BLUE, color: WHITE, fontSize: '0.9rem', py: 1.5, px: 4, borderRadius: 50,
+                    background: BLUE, color: WHITE, fontSize: '1.25rem', py: 1.5, px: 4, borderRadius: 50,
                     '&:hover': { background: BLUE_DARK },
                   }}
                 >
@@ -390,10 +390,10 @@ export default function HomePage() {
                   About RIUSS 2026
                 </Typography>
                 
-                <Typography sx={{ color: '#444', lineHeight: 1.85, mb: 3, fontSize: '0.97rem' }}>
+                <Typography sx={{ color: '#444', lineHeight: 1.85, mb: 3, fontSize: '1.25rem' }}>
                   The Faculty of Science, University of Ruhuna is proud to organize the 2nd Ruhuna International Undergraduate Science Symposium (RIUSS) 2026, a premier undergraduate science symposium dedicated to showcasing and promoting the research achievements of undergraduate students in science disciplines. 
                 </Typography>
-                <Typography sx={{ color: '#666', lineHeight: 1.85, mb: 4, fontSize: '0.94rem' }}>
+                <Typography sx={{ color: '#666', lineHeight: 1.85, mb: 4, fontSize: '1.25rem' }}>
                   Under the theme “Empowering Future Scientists Through Research”, RIUSS 2026 aims to empower young mind to purse meaningfully to scientific advancement.  The symposium is committed to nurturing young researchers by providing opportunities to develop their   knowledge, research skills, and professional networks while addressing contemporary scientific and global challenges
                 </Typography>
 
@@ -442,7 +442,7 @@ export default function HomePage() {
                     {DISCIPLINES.map(({ icon, label }) => (
                       <Chip
                         key={label}
-                        icon={React.cloneElement(icon, { sx: { fontSize: '0.9rem !important', color: `${BLUE} !important` } })}
+                        icon={React.cloneElement(icon, { sx: { fontSize: '1rem !important', color: `${BLUE} !important` } })}
                         label={label}
                         size="small"
                         sx={{
@@ -468,7 +468,7 @@ export default function HomePage() {
                 }}>
                   <Box
                     component="img"
-                    src="./images/about/2.jpeg"  
+                    src={`${import.meta.env.BASE_URL}images/about/2.jpeg`} 
                     alt="RIUSS 2026"
                     sx={{
                       width: '100%',
@@ -546,7 +546,7 @@ export default function HomePage() {
                           position: 'absolute', top: 14, right: 14,
                           background: BLUE, borderRadius: 50, px: 1.8, py: 0.4,
                         }}>
-                          <Typography sx={{ color: WHITE, fontSize: '0.65rem', fontWeight: 700, letterSpacing: '0.1em' }}>
+                          <Typography sx={{ color: WHITE, fontSize: '0.85rem', fontWeight: 700, letterSpacing: '0.1em' }}>
                             {tag}
                           </Typography>
                         </Box>
@@ -557,13 +557,13 @@ export default function HomePage() {
                         px: 3, py: 2.5,
                         background: `linear-gradient(135deg, ${alpha(BLUE, 0.18)}, ${alpha(BLUE_LIGHT, 0.08)})`,
                       }}>
-                        <Typography sx={{ fontWeight: 700, fontSize: '1.05rem', color: WHITE, mb: 0.4 }}>
+                        <Typography sx={{ fontWeight: 700, fontSize: '1.45rem', color: WHITE, mb: 0.4 }}>
                           {name}
                         </Typography>
-                        <Typography sx={{ color: BLUE_LIGHT, fontSize: '0.82rem', fontWeight: 500, mb: 0.3 }}>
+                        <Typography sx={{ color: BLUE_LIGHT, fontSize: '1.25rem', fontWeight: 500, mb: 0.3 }}>
                           {title}
                         </Typography>
-                        <Typography sx={{ color: alpha(WHITE, 0.5), fontSize: '0.78rem' }}>
+                        <Typography sx={{ color: alpha(WHITE, 0.5), fontSize: '1rem' }}>
                           {affiliation}
                         </Typography>
                       </Box>
@@ -573,22 +573,6 @@ export default function HomePage() {
               </Grid>
             ))}
           </Grid>
-
-          <AnimSection delay={0.3}>
-            <Box sx={{ textAlign: 'center', mt: 6 }}>
-              <Button
-                size="large"
-                endIcon={<ArrowForwardIcon />}
-                sx={{
-                  border: `1px solid ${alpha(WHITE, 0.4)}`, color: WHITE, borderRadius: 50,
-                  px: 4, py: 1.3,
-                  '&:hover': { borderColor: WHITE, background: alpha(WHITE, 0.07) },
-                }}
-              >
-                More info
-              </Button>
-            </Box>
-          </AnimSection>
         </Container>
       </Box>
 
@@ -653,22 +637,22 @@ export default function HomePage() {
                   }}>
                     <CalendarTodayIcon sx={{ fontSize: '0.85rem', color: alpha(WHITE, 0.85) }} />
                     <Typography sx={{
-                      color: WHITE, fontWeight: 700, fontSize: '0.82rem',
+                      color: WHITE, fontWeight: 700, fontSize: '1rem',
                       letterSpacing: '0.08em', textTransform: 'uppercase',
                     }}>
                       {date}
                     </Typography>
                     <Box sx={{ ml: 'auto' }}>
-                      <Typography sx={{ color: alpha(WHITE, 0.6), fontWeight: 800, fontSize: '0.75rem' }}>
+                      <Typography sx={{ color: alpha(WHITE, 0.6), fontWeight: 800, fontSize: '1rem' }}>
                         {String(i + 1).padStart(2, '0')} / {String(TIMELINE.length).padStart(2, '0')}
                       </Typography>
                     </Box>
                   </Box>
                   <Box sx={{ px: 2.5, py: 2 }}>
-                    <Typography sx={{ fontWeight: 700, fontSize: '1rem', color: DARK_BG, mb: 0.6 }}>
+                    <Typography sx={{ fontWeight: 700, fontSize: '1.25rem', color: DARK_BG, mb: 0.6 }}>
                       {event}
                     </Typography>
-                    <Typography sx={{ color: '#666', fontSize: '0.86rem', lineHeight: 1.7 }}>
+                    <Typography sx={{ color: '#666', fontSize: '1rem', lineHeight: 1.7 }}>
                       {desc}
                     </Typography>
                   </Box>
@@ -741,19 +725,19 @@ export default function HomePage() {
                   <Box component="span" sx={{ display: 'block' }}>RIUSS</Box>
                   January 2025
                 </Typography>
-                <Typography sx={{ color: alpha(WHITE, 0.85), lineHeight: 1.85, mb: 4, fontSize: '0.97rem' }}>
+                <Typography sx={{ color: alpha(WHITE, 0.85), lineHeight: 1.85, mb: 4, fontSize: '1.25rem' }}>
                   Step into the excitement of RIUSS 2025! Browse our photo gallery and revisit
                   the energy, innovation, and collaboration that defined this unforgettable symposium.
                 </Typography>
                 <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2}>
                   <Button href="https://www.sci.ruh.ac.lk/conference/RIUSS2025/home" sx={{
-                    borderRadius: 50, background: WHITE, color: BLUE, fontWeight: 700, px: 3, py: 1.2,
+                    borderRadius: 50, background: WHITE, color: BLUE, fontWeight: 700, px: 3, py: 1.2, fontSize: '1rem',
                     '&:hover': { background: alpha(WHITE, 0.9) },
                   }}>
                     View RIUSS Website
                   </Button>
                   <Button href="#" sx={{
-                    borderRadius: 50, background: WHITE, color: BLUE, fontWeight: 700, px: 3, py: 1.2,
+                    borderRadius: 50, background: WHITE, color: BLUE, fontWeight: 700, px: 3, py: 1.2, fontSize: '1rem',
                     '&:hover': { background: alpha(WHITE, 0.9) },
                   }}>
                     View Facebook Album
@@ -793,7 +777,7 @@ export default function HomePage() {
             </Typography>
             <Typography sx={{
               color: '#666', maxWidth: 500, mx: 'auto',
-              lineHeight: 1.85, mb: 5, fontSize: '0.97rem',
+              lineHeight: 1.85, mb: 5, fontSize: '1.25rem',
             }}>
               Submit your abstract and join the brightest undergraduate minds from around the
               world at RIUSS 2026. Applications open July 15, 2026.
@@ -805,7 +789,7 @@ export default function HomePage() {
                 href="https://cmt3.research.microsoft.com"
                 target="_blank"
                 sx={{
-                  background: BLUE, color: WHITE, fontSize: '0.9rem', py: 1.7, px: 5, borderRadius: 50,
+                  background: BLUE, color: WHITE, fontSize: '1rem', py: 1.7, px: 5, borderRadius: 50,
                   '&:hover': { background: BLUE_DARK },
                 }}
               >
@@ -832,7 +816,7 @@ export default function HomePage() {
           </Typography>
           <Typography sx={{
             color: '#191919',
-            fontSize: '0.9rem',
+            fontSize: '1rem',
             lineHeight: 1.7,
             textAlign: 'center',
           }}>

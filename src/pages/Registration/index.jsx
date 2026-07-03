@@ -222,7 +222,7 @@ export default function Registration() {
                         <motion.div whileHover={{ x: 4 }} transition={{ duration: 0.2 }}>
                           <Box
                             component="a"
-                            href={`/download_files/${item.file}`}
+                            href={`${import.meta.env.BASE_URL}download_files/${item.file}`}
                             download
                             sx={{
                               background: alpha(WHITE, 0.05),

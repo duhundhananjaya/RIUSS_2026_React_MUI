@@ -27,7 +27,7 @@ function Logo() {
     >
       <Box
         component="img"
-        src="/images/logos/logo.png"
+        src={`${import.meta.env.BASE_URL}images/logos/logo.png`}
         alt="RIUSS 2026 logo"
         sx={{ width: 44, height: 44, objectFit: 'contain', display: 'block' }}
       />
@@ -35,7 +35,7 @@ function Logo() {
         <Typography sx={{
           fontFamily: '"DM Sans", sans-serif',
           fontWeight: 900,
-          fontSize: '1.2rem',
+          fontSize: '1.7rem',
           color: WHITE,
           lineHeight: 1.1,
           letterSpacing: '0.02em',
