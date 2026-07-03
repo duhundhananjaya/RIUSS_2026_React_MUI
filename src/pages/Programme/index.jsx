@@ -58,9 +58,9 @@ const DOWNLOADS = [
   { label: 'Abstract Template',              file: 'Abstract_Template.docx' },
   { label: 'Author Declaration Form (Word)', file: 'Author_Declaration_Form.docx' },
   { label: 'Author Declaration Form (PDF)',  file: 'Author_Declaration_Form.pdf' },
-  { label: 'Author Instructions',            file: 'Author_Instructions.pdf' },
+  { label: 'Author Instructions',            file: 'Author_Instruction.pdf' },
   { label: 'Camera Ready Submission Form',   file: 'Camera_Ready_Submission_Form.pdf' },
-  { label: 'Camera Ready Template',          file: 'Camera_Ready_Template.docx' },
+  { label: 'Camera Ready Template',          file: 'Camera Ready Template.docx' },
   { label: 'CMT Instructions',               file: 'CMT_Instructions.pdf' },
   { label: 'Event Flyer',                    file: 'Event_Flyer.pdf' },
   { label: 'Program Book',                   file: 'Program_Book.pdf' },
@@ -178,7 +178,6 @@ export default function Programme() {
                   <Box
                     component="img"
                     src={`${import.meta.env.BASE_URL}images/about/2.jpeg`}
-                    src="./images/about/2.jpeg"
                     alt="Science Research"
                     sx={{ width: '100%', height: 340, objectFit: 'cover', display: 'block' }}
                   />
@@ -205,7 +204,6 @@ export default function Programme() {
                   <Box
                     component="img"
                     src={`${import.meta.env.BASE_URL}images/about/1.jpeg`}
-                    src="./images/about/1.jpeg"
                     alt="Abstract Submission"
                     sx={{ width: '100%', height: 340, objectFit: 'cover', display: 'block' }}
                   />
