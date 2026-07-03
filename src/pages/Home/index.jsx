@@ -816,6 +816,33 @@ export default function HomePage() {
         </Container>
       </Box>
 
+      {/* ── CMT ACKNOWLEDGMENT ────────────────────── */}
+      <Box sx={{ py: { xs: 3, md: 4 }, background: '#f4f6fb', borderTop: `1px solid ${alpha(BLUE, 0.1)}` }}>
+        <Container maxWidth="md">
+          <Typography sx={{
+            fontWeight: 700,
+            fontSize: '1rem',
+            letterSpacing: '0.15em',
+            textTransform: 'uppercase',
+            color: BLUE,
+            textAlign: 'center',
+            mb: 1,
+          }}>
+            CMT Acknowledgment
+          </Typography>
+          <Typography sx={{
+            color: '#191919',
+            fontSize: '0.9rem',
+            lineHeight: 1.7,
+            textAlign: 'center',
+          }}>
+            The Microsoft CMT service was used for managing the peer-reviewing process for this
+            conference. This service was provided for free by Microsoft and they bore all expenses,
+            including costs for Azure cloud services as well as for software development and support.
+          </Typography>
+        </Container>
+      </Box>
+
     </Box>
   );
 }
