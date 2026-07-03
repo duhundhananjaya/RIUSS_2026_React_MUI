@@ -469,6 +469,7 @@ export default function HomePage() {
                   <Box
                     component="img"
                     src={`${import.meta.env.BASE_URL}images/about/2.jpeg`} 
+                    src="./images/about/2.jpeg"  
                     alt="RIUSS 2026"
                     sx={{
                       width: '100%',
@@ -817,6 +818,7 @@ export default function HomePage() {
           <Typography sx={{
             color: '#191919',
             fontSize: '1rem',
+            fontSize: '0.9rem',
             lineHeight: 1.7,
             textAlign: 'center',
           }}>

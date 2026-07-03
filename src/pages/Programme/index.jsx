@@ -178,6 +178,7 @@ export default function Programme() {
                   <Box
                     component="img"
                     src={`${import.meta.env.BASE_URL}images/about/2.jpeg`}
+                    src="./images/about/2.jpeg"
                     alt="Science Research"
                     sx={{ width: '100%', height: 340, objectFit: 'cover', display: 'block' }}
                   />
@@ -204,6 +205,7 @@ export default function Programme() {
                   <Box
                     component="img"
                     src={`${import.meta.env.BASE_URL}images/about/1.jpeg`}
+                    src="./images/about/1.jpeg"
                     alt="Abstract Submission"
                     sx={{ width: '100%', height: 340, objectFit: 'cover', display: 'block' }}
                   />
