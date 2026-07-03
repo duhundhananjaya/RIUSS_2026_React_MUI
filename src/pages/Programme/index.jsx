@@ -177,6 +177,7 @@ export default function Programme() {
                 }}>
                   <Box
                     component="img"
+                    src={`${import.meta.env.BASE_URL}images/about/2.jpeg`}
                     src="./images/about/2.jpeg"
                     alt="Science Research"
                     sx={{ width: '100%', height: 340, objectFit: 'cover', display: 'block' }}
@@ -203,6 +204,7 @@ export default function Programme() {
                 }}>
                   <Box
                     component="img"
+                    src={`${import.meta.env.BASE_URL}images/about/1.jpeg`}
                     src="./images/about/1.jpeg"
                     alt="Abstract Submission"
                     sx={{ width: '100%', height: 340, objectFit: 'cover', display: 'block' }}
@@ -663,7 +665,7 @@ export default function Programme() {
                 ))}
               </Stack>
               <Typography sx={{ color: WHITE, fontWeight: 700, fontSize: '1.05rem' }}>
-                🏆 Each category will feature awards for the Best Oral & Poster Presenters
+                Each category will feature awards for the Best Oral & Poster Presenters
               </Typography>
             </Box>
           </AnimSection>
@@ -700,7 +702,7 @@ export default function Programme() {
                   <motion.div whileHover={{ y: -3 }} transition={{ duration: 0.2 }}>
                     <Box 
                     component="a"
-                    href={`/download_files/${item.file}`}
+                    href={`${import.meta.env.BASE_URL}download_files/${item.file}`}
                     download  
                     sx={{
                       background: alpha(WHITE, 0.05),
@@ -841,7 +843,7 @@ export default function Programme() {
             <Typography sx={{ fontWeight: 700, color: DARK_BG, fontSize: '1rem', mb: 1.5 }}>
               CMT Acknowledgement
             </Typography>
-            <Typography sx={{ color: '#777', lineHeight: 1.85, fontSize: '0.88rem' }}>
+            <Typography sx={{ color: '#191919', lineHeight: 1.85, fontSize: '1rem' }}>
               The Microsoft CMT service was used for managing the peer-reviewing process for this
               conference. This service was provided for free by Microsoft and they bore all expenses,
               including costs for Azure cloud services as well as for software development and support.

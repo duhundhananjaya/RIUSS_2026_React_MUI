@@ -180,7 +180,7 @@ const TIERS = [
       {
         name: 'KanLook Ambalangoda',
         website: 'https://www.facebook.com/kanlookfashion',
-        logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Amazon_logo.svg/2560px-Amazon_logo.svg.png', // replace with actual logo
+        logo: `${import.meta.env.BASE_URL}images/sponsors/`, 
       },
     ],
   },
@@ -194,12 +194,12 @@ const TIERS = [
       {
         name: 'Commercial Bank',
         website: 'https://www.combank.lk',
-        logo: 'https://upload.wikimedia.org/wikipedia/en/thumb/6/6a/Commercial_Bank_of_Ceylon_logo.svg/1200px-Commercial_Bank_of_Ceylon_logo.svg.png',
+        logo: `${import.meta.env.BASE_URL}images/sponsors/`,
       },
       {
         name: 'Sri Lanka Insurance',
         website: 'https://www.srilankainsurance.com',
-        logo: 'https://upload.wikimedia.org/wikipedia/en/thumb/0/09/Sri_Lanka_Insurance_logo.svg/1200px-Sri_Lanka_Insurance_logo.svg.png',
+        logo: `${import.meta.env.BASE_URL}images/sponsors/`,
       },
     ],
   },
@@ -227,7 +227,7 @@ const TIERS = [
       {
         name: 'All Conference Alert',
         website: 'https://www.allconferencealert.com',
-        logo: 'https://www.allconferencealert.com/images/logo.png',
+        logo: `${import.meta.env.BASE_URL}images/sponsors/all_conference_alert.png`,
       },
     ],
   },

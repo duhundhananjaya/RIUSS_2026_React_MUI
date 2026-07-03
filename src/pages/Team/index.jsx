@@ -156,58 +156,56 @@ function SubHeader({ label }) {
    (VP, Treasurer, Media Co-ordinator, Junior Co-ordinators, existing
    committee members) falls under Committee Members. */
 const CHAIRPERSON = [
-  { name: 'Dr. E. J. K. P. Nandani', role: 'Chairperson', department: '', img: './images/advisory/E. J. K. P. Nandani (Dr.).png' },
+  { name: 'Dr. E. J. K. P. Nandani', role: 'Chairperson', department: '', img: `${import.meta.env.BASE_URL}images/advisory/E. J. K. P. Nandani (Dr.).png` }
 ];
 
 // Assumption: both people currently tagged "Secretary" are kept here —
 // trim this array to one if you only want a single Secretary card.
 const SECRETARY = [
-  { name: 'Dr. H. M. V. Udayantha',     role: 'Secretary', department: '', img: './images/advisory/H. M. V. Udayantha (Dr.).jpg' },
+  { name: 'Dr. H. M. V. Udayantha',     role: 'Secretary', department: '', img: `${import.meta.env.BASE_URL}images/advisory/H. M. V. Udayantha (Dr.).jpg`}
 ];
 
 const COMMITTEE = [
-  { name: 'H. W. Buddhi Induranga',               role: 'President',           department: '',  img: './images/committee_members/President  H.W.Buddhi Induranga.jpg' },
-  { name: 'L. T. B. S. Thambugala',               role: 'Secretary',           department: '',  img: './images/committee_members/L.T.B.S. Thambugala Secretary.jpeg' },
-  { name: 'M. D. K. Oshini Nimeshadhi',           role: 'Secretary',           department: '',  img: './images/committee_members/M.D.K.Oshini Nimeshadhi Secretary.jpg' },
-  { name: 'K. Dinithi Jayarangi',                 role: 'Vice President',      department: '',  img: './images/committee_members/K.Dinithi Jayarangi Vice President.jpg' },
-  { name: 'M. A. F. Amha Junior',                 role: 'Junior Treasurer',    department: '',  img: './images/committee_members/M.A.F.Amha Junior tressurer.jpg' },
-  { name: 'K. R. T. Uthsara',                     role: 'Media Co-ordinator',  department: '',  img: './images/committee_members/K.R.T.Uthsara media_coordinator.jpeg' },
-  { name: 'I. D. Dasun Sandaruwan Weerawardhana', role: 'Junior Co-ordinator', department: '',  img: './images/committee_members/I.D.Dasun Sandaruwan Weerawardhana Junior Coordinator (L3-Bio).jpg' },
-  { name: 'K. L. S. A. Amarasekara',              role: 'Junior Co-ordinator', department: '',  img: './images/committee_members/K.L.S.A.Amarasekara Junior Coordinator .jpeg' },
-  { name: 'J. A. N. L. D Jayakody',               role: 'Committee Member',    department: '',  img: './images/committee_members/J.A.N.L.D Jayakody Committee member(L3 physical science ).jpg' },
-  { name: 'L. A. A. I. De Silva',                 role: 'Committee Member',    department: '',  img: './images/committee_members/L.A.A.I.De Silva Committee member (L2 physical science ).jpeg' },
-  { name: 'M. D. S. Muthunayaka',                 role: 'Committee Member',    department: '',  img: './images/committee_members/M.D.S.Muthunayaka Committee member (L1 - physical science).jpg' },
-  { name: 'O. H. V. I. Ranahansa',                role: 'Committee Member',    department: '',  img: './images/committee_members/O.H.V.I.Ranahansa Committee member (L3-Bio).jpg' },
-  { name: 'H. K. K. Ranaweera',                   role: 'Committee Member',    department: '',  img: './images/committee_members/H.K.K.Ranaweera Committee members Bio. Sci. Level I).jpeg' },
-  { name: 'K. A. N. Kehara',                      role: 'Committee Member',    department: '',  img: './images/committee_members/K.A.N.Kehara committee member L2 BIOSCIENCE.jpg' },
+  { name: 'H. W. Buddhi Induranga',               role: 'President',           department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/President  H.W.Buddhi Induranga.jpg`},
+  { name: 'L. T. B. S. Thambugala',               role: 'Secretary',           department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/L.T.B.S. Thambugala Secretary.jpeg`},
+  { name: 'M. D. K. Oshini Nimeshadhi',           role: 'Secretary',           department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/M.D.K.Oshini Nimeshadhi Secretary.jpg`},
+  { name: 'K. Dinithi Jayarangi',                 role: 'Vice President',      department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.Dinithi Jayarangi Vice President.jpg`},
+  { name: 'M. A. F. Amha Junior',                 role: 'Junior Treasurer',    department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/M.A.F.Amha Junior tressurer.jpg`},
+  { name: 'K. R. T. Uthsara',                     role: 'Media Co-ordinator',  department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.R.T.Uthsara media_coordinator.jpeg`},
+  { name: 'I. D. Dasun Sandaruwan Weerawardhana', role: 'Junior Co-ordinator', department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/I.D.Dasun Sandaruwan Weerawardhana Junior Coordinator (L3-Bio).jpg`},
+  { name: 'K. L. S. A. Amarasekara',              role: 'Junior Co-ordinator', department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.L.S.A.Amarasekara Junior Coordinator .jpeg`},
+  { name: 'J. A. N. L. D Jayakody',               role: 'Committee Member',    department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/J.A.N.L.D Jayakody Committee member(L3 physical science ).jpg`},
+  { name: 'L. A. A. I. De Silva',                 role: 'Committee Member',    department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/L.A.A.I.De Silva Committee member (L2 physical science ).jpeg`},
+  { name: 'M. D. S. Muthunayaka',                 role: 'Committee Member',    department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/M.D.S.Muthunayaka Committee member (L1 - physical science).jpg`},
+  { name: 'O. H. V. I. Ranahansa',                role: 'Committee Member',    department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/O.H.V.I.Ranahansa Committee member (L3-Bio).jpg`},
+  { name: 'H. K. K. Ranaweera',                   role: 'Committee Member',    department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/H.K.K.Ranaweera Committee members Bio. Sci. Level I).jpeg`},
+  { name: 'K. A. N. Kehara',                      role: 'Committee Member',    department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.A.N.Kehara committee member L2 BIOSCIENCE.jpg`},
 ];
 
 const ADVISORY = [
-  { name: 'Mr. A. V. Ravindu Hansana',   role: 'Advisory Board',  department: '', img: './images/advisory/A. V. Ravindu Hansana (Mr.).png' },
-  { name: 'Dr. C. N. Ratnaweera',        role: 'Advisory Board',  department: '', img: './images/advisory/C. N. Ratnaweera (Dr.).jpg' },
-  { name: 'Dr. E. J. K. P. Nandani',     role: 'Advisory Board',  department: '', img: './images/advisory/E. J. K. P. Nandani (Dr.).png' },
-  { name: 'Dr. H. M. V. Udayantha',      role: 'Advisory Board',  department: '', img: './images/advisory/H. M. V. Udayantha (Dr.).jpg' },
-  { name: 'Mr. K.R. Wijeweera',          role: 'Advisory Board',  department: '', img: './images/advisory/K.R. Wijeweera (Mr.).jpg' },
-  { name: 'Mr. K. A. S. Lakshan.jpg',    role: 'Advisory Board',  department: '', img: './images/advisory/Mr. K. A. S. Lakshan.jpg' },
-  { name: 'Dr. S.M.B.C. SAMARAKOON',     role: 'Advisory Board',  department: '', img: './images/advisory/S.M.B.C. SAMARAKOON (Dr.).jpg' },
-  { name: 'Dr. W. K. K. D. Siriwardana', role: 'Advisory Board',  department: '', img: './images/advisory/W. K. K. D. Siriwardana (Dr.).jpg' },
+  { name: 'Mr. A. V. Ravindu Hansana',   role: 'Advisory Board',  department: '', img: `${import.meta.env.BASE_URL}images/advisory/A. V. Ravindu Hansana (Mr.).png`},
+  { name: 'Dr. C. N. Ratnaweera',        role: 'Advisory Board',  department: '', img: `${import.meta.env.BASE_URL}images/advisory/C. N. Ratnaweera (Dr.).jpg`},
+  { name: 'Mr. K.R. Wijeweera',          role: 'Advisory Board',  department: '', img: `${import.meta.env.BASE_URL}images/advisory/K.R. Wijeweera (Mr.).jpg`},
+  { name: 'Mr. K. A. S. Lakshan.jpg',    role: 'Advisory Board',  department: '', img: `${import.meta.env.BASE_URL}images/advisory/Mr. K. A. S. Lakshan.jpg`},
+  { name: 'Dr. S.M.B.C. SAMARAKOON',     role: 'Advisory Board',  department: '', img: `${import.meta.env.BASE_URL}images/advisory/S.M.B.C. SAMARAKOON (Dr.).jpg`},
+  { name: 'Dr. W. K. K. D. Siriwardana', role: 'Advisory Board',  department: '', img: `${import.meta.env.BASE_URL}images/advisory/W. K. K. D. Siriwardana (Dr.).jpg`},
 ];
 
 const EDITORIAL = [
-  { name: 'Prof. H.C.E. Wegiriya',     role: 'Senior Editor',   department: '',  img: './images/editorial/Prof. (Mrs.) H.C.E. Wegiriya.jpg' },
-  { name: 'Prof. G. D. K. Mahanama',   role: 'Senior Editor',   department: '',  img: './images/editorial/Prof. G. D. K. Mahanama.jpg' },
-  { name: 'H. D. M. K. M. Disanayaka', role: 'Junior Editor',   department: '',  img: './images/editorial/H.D.M.K.M.Disanayaka Junior editor Botany Department.jpeg' },
-  { name: 'L. D. D. Dewmini Perera',   role: 'Junior Editor',   department: '',  img: './images/editorial/L.D.D. Dewmini       Perera               Junior Editor (Physical Science).jpeg' },
-  { name: 'M. M. K. Saara',            role: 'Junior Editor',   department: '',  img: './images/editorial/M.M.K.Saara Junior Editor (Zoology ).jpg' },
-  { name: 'D. P. A. Rashini Perera',   role: 'Editorial Board', department: '',  img: './images/editorial/D.P.A. Rashini Perera CS.jpeg' },
-  { name: 'K. M. H. KUMARADASA',       role: 'Editorial Board', department: '',  img: './images/editorial/K.M.H.KUMARADASA Physics.jpg' },
-  { name: 'N. G. D. M. Karunarathna',  role: 'Editorial Board', department: '',  img: './images/editorial/N.G.D.M.Karunarathna (Bio Science).jpg' },
-  { name: 'R. P. D. Rajapaksha',       role: 'Editorial Board', department: '',  img: './images/editorial/R.P.D.Rajapaksha Chemistry.jpg' },
+  { name: 'Prof. H.C.E. Wegiriya',     role: 'Senior Editor',   department: '',  img: `${import.meta.env.BASE_URL}images/editorial/Prof. (Mrs.) H.C.E. Wegiriya.jpg`},
+  { name: 'Prof. G. D. K. Mahanama',   role: 'Senior Editor',   department: '',  img: `${import.meta.env.BASE_URL}images/editorial/Prof. G. D. K. Mahanama.jpg`},
+  { name: 'H. D. M. K. M. Disanayaka', role: 'Junior Editor',   department: '',  img: `${import.meta.env.BASE_URL}images/editorial/H.D.M.K.M.Disanayaka Junior editor Botany Department.jpeg`},
+  { name: 'L. D. D. Dewmini Perera',   role: 'Junior Editor',   department: '',  img: `${import.meta.env.BASE_URL}images/editorial/L.D.D. Dewmini       Perera               Junior Editor (Physical Science).jpeg`},
+  { name: 'M. M. K. Saara',            role: 'Junior Editor',   department: '',  img: `${import.meta.env.BASE_URL}images/editorial/M.M.K.Saara Junior Editor (Zoology ).jpg`},
+  { name: 'D. P. A. Rashini Perera',   role: 'Editorial Board', department: '',  img: `${import.meta.env.BASE_URL}images/editorial/D.P.A. Rashini Perera CS.jpeg`},
+  { name: 'K. M. H. KUMARADASA',       role: 'Editorial Board', department: '',  img: `${import.meta.env.BASE_URL}images/editorial/K.M.H.KUMARADASA Physics.jpg`},
+  { name: 'N. G. D. M. Karunarathna',  role: 'Editorial Board', department: '',  img: `${import.meta.env.BASE_URL}images/editorial/N.G.D.M.Karunarathna (Bio Science).jpg`},
+  { name: 'R. P. D. Rajapaksha',       role: 'Editorial Board', department: '',  img: `${import.meta.env.BASE_URL}images/editorial/R.P.D.Rajapaksha Chemistry.jpg`},
 ];
 
 const WEB_DEV = [
-  { name: 'Tharuka Uthsara',  role: 'Developer', department: 'Department of Computer Science', img: './images/developers/developer1.jpeg' },
-  { name: 'Duhun Dhananjaya', role: 'Developer', department: 'Department of Computer Science', img: './images/developers/developer2.jpeg' },
+  { name: 'Tharuka Uthsara',  role: 'Developer', department: 'Department of Computer Science', img: `${import.meta.env.BASE_URL}images/developers/developer1.jpeg`},
+  { name: 'Duhun Dhananjaya', role: 'Developer', department: 'Department of Computer Science', img: `${import.meta.env.BASE_URL}images/developers/developer2.jpeg`},
 ];
 
 /* ═══════════════════════════════════════════════

@@ -8,31 +8,31 @@ import { BLUE, DARK_BG } from '../../theme/theme';
 // Replace these with actual RIUSS 2025 event photos
 const PAST_SLIDES = [
   {
-    url: './images/past_event/1.jpeg',
+    url: `${import.meta.env.BASE_URL}images/past_event/1.jpeg`,
     sub: 'Organized by Faculty of Science',
   },
   {
-    url: './images/past_event/2.jpeg',
+    url: `${import.meta.env.BASE_URL}images/past_event/2.jpeg`,
     sub: 'Organized by Faculty of Science',
   },
   {
-    url: './images/past_event/3.jpeg',
+    url: `${import.meta.env.BASE_URL}images/past_event/3.jpeg`,
     sub: 'Organized by Faculty of Science',
   },
   {
-    url: './images/past_event/4.jpeg',
+    url: `${import.meta.env.BASE_URL}images/past_event/4.jpeg`,
     sub: 'Organized by Faculty of Science',
   },
   {
-    url: './images/past_event/5.jpeg',
+    url: `${import.meta.env.BASE_URL}images/past_event/5.jpeg`,
     sub: 'Organized by Faculty of Science',
   },
   {
-    url: './images/past_event/6.jpeg',
+    url: `${import.meta.env.BASE_URL}images/past_event/6.jpeg`,
     sub: 'Organized by Faculty of Science',
   },
   {
-    url: './images/past_event/7.jpeg',
+    url: `${import.meta.env.BASE_URL}images/past_event/7.jpeg`,
     sub: 'Organized by Faculty of Science',
   },
 ];

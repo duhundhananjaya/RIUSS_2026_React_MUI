@@ -7,6 +7,7 @@ import EmailIcon from '@mui/icons-material/Email';
 import FacebookIcon from '@mui/icons-material/Facebook';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import YouTubeIcon from '@mui/icons-material/YouTube';
+import { useNavigate } from 'react-router-dom';
 
 import { BLUE, WHITE, DARK_BG } from '../../theme/theme';
 
@@ -27,6 +28,8 @@ const POPULAR_LINKS = [
 ];
 
 export default function Footer() {
+  const navigate = useNavigate();
+
   const handleNav = (href) => {
     if (href.startsWith('#')) {
       const id = href.replace('#', '');
@@ -59,7 +62,7 @@ export default function Footer() {
               }}>
                 <Box
                   component="img"
-                  src="/images/logos/logo.png"
+                  src={`${import.meta.env.BASE_URL}images/logos/logo.png`}
                   alt="RIUSS logo"
                   sx={{ width: '70%', height: '70%', objectFit: 'contain' }}
                 />
@@ -71,14 +74,14 @@ export default function Footer() {
             }}>
               RIUSS 2026
             </Typography>
-            <Typography sx={{ color: alpha(WHITE, 0.55), fontSize: '0.85rem', mt: 0.5, lineHeight: 1.6 }}>
+            <Typography sx={{ color: alpha(WHITE, 0.55), fontSize: '1rem', mt: 0.5, lineHeight: 1.6 }}>
               Ruhuna International Undergraduate<br />Science Symposium
             </Typography>
             <Link
               href="mailto:riuss2026@sci.ruh.ac.lk"
               sx={{
                 display: 'flex', alignItems: 'center', gap: 0.75, mt: 1.5,
-                color: alpha(WHITE, 0.7), textDecoration: 'none', fontSize: '0.85rem',
+                color: alpha(WHITE, 0.7), textDecoration: 'none', fontSize: '1rem',
                 '&:hover': { color: WHITE },
               }}
             >
@@ -111,7 +114,7 @@ export default function Footer() {
           {/* Quick Links */}
           <Grid item xs={6} md={2.5}>
             <Typography sx={{
-              color: WHITE, fontWeight: 700, fontSize: '0.8rem',
+              color: WHITE, fontWeight: 700, fontSize: '1rem',
               letterSpacing: '0.1em', textTransform: 'uppercase', mb: 2.5,
             }}>
               Quick Links
@@ -120,11 +123,10 @@ export default function Footer() {
               {QUICK_LINKS.map(({ label, href }) => (
                 <Link
                   key={label}
-                  component={href.startsWith('#') ? 'button' : 'a'}
-                  href={href.startsWith('#') ? undefined : href}
-                  onClick={href.startsWith('#') ? () => handleNav(href) : undefined}
+                  component="button"
+                  onClick={() => navigate(href)}
                   sx={{
-                    color: alpha(WHITE, 0.6), fontSize: '0.88rem', textDecoration: 'none',
+                    color: alpha(WHITE, 0.6), fontSize: '1rem', textDecoration: 'none',
                     textAlign: 'left', fontFamily: '"DM Sans", sans-serif',
                     transition: 'color 0.2s', cursor: 'pointer',
                     '&:hover': { color: WHITE },
@@ -139,7 +141,7 @@ export default function Footer() {
           {/* Popular Links */}
           <Grid item xs={6} md={2.5}>
             <Typography sx={{
-              color: WHITE, fontWeight: 700, fontSize: '0.8rem',
+              color: WHITE, fontWeight: 700, fontSize: '1rem',
               letterSpacing: '0.1em', textTransform: 'uppercase', mb: 2.5,
             }}>
               Popular Links
@@ -152,7 +154,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener"
                   sx={{
-                    color: alpha(WHITE, 0.6), fontSize: '0.88rem', textDecoration: 'none',
+                    color: alpha(WHITE, 0.6), fontSize: '1rem', textDecoration: 'none',
                     transition: 'color 0.2s',
                     '&:hover': { color: WHITE },
                   }}
@@ -166,13 +168,13 @@ export default function Footer() {
           {/* About */}
           <Grid item xs={12} md={3}>
             <Typography sx={{
-              color: WHITE, fontWeight: 700, fontSize: '0.8rem',
+              color: WHITE, fontWeight: 700, fontSize: '1rem',
               letterSpacing: '0.1em', textTransform: 'uppercase', mb: 2.5,
             }}>
               About the Symposium
             </Typography>
             <Typography sx={{
-              color: alpha(WHITE, 0.5), fontSize: '0.85rem', lineHeight: 1.75,
+              color: alpha(WHITE, 0.5), fontSize: '1rem', lineHeight: 1.75,
             }}>
               RIUSS 2026 is the annual international undergraduate science symposium
               hosted by the Faculty of Science, University of Ruhuna, bringing together

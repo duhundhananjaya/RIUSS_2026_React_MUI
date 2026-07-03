@@ -5,19 +5,19 @@ import { DARK_BG } from '../../theme/theme';
 
 const HERO_SLIDES = [
   {
-    url: '/images/hero/1.jpg',
+    url: `${import.meta.env.BASE_URL}images/hero/1.jpg`,
     alt: 'University Campus',
   },
   {
-    url: '/images/hero/2.jpg',
+    url: `${import.meta.env.BASE_URL}images/hero/2.jpg`,
     alt: 'Science Faculty',
   },
   {
-    url: '/images/hero/3.jpg',
+    url: `${import.meta.env.BASE_URL}images/hero/3.jpg`,
     alt: 'University Building',
   },
   {
-    url: '/images/hero/4.jpg',
+    url: `${import.meta.env.BASE_URL}images/hero/4.jpg`,
     alt: 'Research Lab',
   },
 ];
