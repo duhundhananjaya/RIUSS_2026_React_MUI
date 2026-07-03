@@ -69,7 +69,7 @@ function TeamCard({ name, role, department, img, delay = 0, featured = false }) 
             {/* Name */}
             <Typography sx={{
               fontWeight: 700,
-              fontSize: featured ? '1rem' : '0.92rem',
+              fontSize: featured ? '1.15rem' : '1.15rem',
               color: DARK_BG, mb: 0.5, lineHeight: 1.3,
             }}>
               {name}
@@ -82,7 +82,7 @@ function TeamCard({ name, role, department, img, delay = 0, featured = false }) 
               border: `1px solid ${alpha(BLUE, 0.2)}`,
               borderRadius: 50, px: 1.8, py: 0.4, mb: 0.8,
             }}>
-              <Typography sx={{ color: BLUE, fontWeight: 700, fontSize: '0.72rem', letterSpacing: '0.05em' }}>
+              <Typography sx={{ color: BLUE, fontWeight: 700, fontSize: '0.85rem', letterSpacing: '0.05em' }}>
                 {role}
               </Typography>
             </Box>
@@ -107,7 +107,7 @@ function SectionHeader({ overline, title, subtitle, light = false }) {
       <Box sx={{ textAlign: 'center', mb: { xs: 5, md: 7 } }}>
         <Typography sx={{
           color: light ? BLUE_LIGHT : BLUE,
-          fontWeight: 700, fontSize: '0.78rem',
+          fontWeight: 700, fontSize: '1rem',
           letterSpacing: '0.22em', textTransform: 'uppercase', mb: 1.5,
         }}>
           {overline}
@@ -138,7 +138,7 @@ function SubHeader({ label }) {
       <Stack direction="row" alignItems="center" justifyContent="center" spacing={2} sx={{ mb: 3 }}>
         <Box sx={{ flex: 1, maxWidth: 80, height: '1px', background: alpha(BLUE, 0.25) }} />
         <Typography sx={{
-          color: BLUE, fontWeight: 700, fontSize: '0.85rem',
+          color: BLUE, fontWeight: 700, fontSize: '1rem',
           letterSpacing: '0.15em', textTransform: 'uppercase',
           whiteSpace: 'nowrap',
         }}>
@@ -362,7 +362,7 @@ export default function Team() {
                         <Box component="img" src={img} alt={name}
                           sx={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }} />
                       </Box>
-                      <Typography sx={{ fontWeight: 700, fontSize: '0.9rem', color: WHITE, mb: 0.5, lineHeight: 1.3 }}>
+                      <Typography sx={{ fontWeight: 700, fontSize: '1.15rem', color: WHITE, mb: 0.5, lineHeight: 1.3 }}>
                         {name}
                       </Typography>
                       <Typography sx={{ color: BLUE_LIGHT, fontSize: '0.75rem', fontWeight: 600 }}>
@@ -416,14 +416,14 @@ export default function Team() {
                           sx={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }} />
                       </Box>
                       <Box>
-                        <Typography sx={{ fontWeight: 700, fontSize: '1rem', color: DARK_BG, mb: 0.5 }}>
+                        <Typography sx={{ fontWeight: 700, fontSize: '1.15rem', color: DARK_BG, mb: 0.5 }}>
                           {name}
                         </Typography>
                         <Box sx={{
                           display: 'inline-block', background: alpha(BLUE, 0.08),
                           borderRadius: 50, px: 1.5, py: 0.3, mb: 0.5,
                         }}>
-                          <Typography sx={{ color: BLUE, fontWeight: 700, fontSize: '0.7rem' }}>
+                          <Typography sx={{ color: BLUE, fontWeight: 700, fontSize: '1rem' }}>
                             {role}
                           </Typography>
                         </Box>
@@ -477,7 +477,7 @@ export default function Team() {
                         <Box component="img" src={img} alt={name}
                           sx={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }} />
                       </Box>
-                      <Typography sx={{ fontWeight: 700, fontSize: '0.92rem', color: WHITE, mb: 0.5, lineHeight: 1.3 }}>
+                      <Typography sx={{ fontWeight: 700, fontSize: '1.15rem', color: WHITE, mb: 0.5, lineHeight: 1.3 }}>
                         {name}
                       </Typography>
                       <Box sx={{

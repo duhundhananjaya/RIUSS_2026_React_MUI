@@ -149,7 +149,7 @@ export default function Programme() {
                   "Empowering Future Scientists {' '}
                   <Box component="span" sx={{ color: BLUE }}>Through Research"</Box>
                 </Typography>
-                <Typography sx={{ color: '#555', lineHeight: 1.85, fontSize: '0.97rem', mb: 3 }}>
+                <Typography sx={{ color: '#555', lineHeight: 1.85, fontSize: '1.25rem', mb: 3 }}>
                   RIUSS 2026 brings together the brightest undergraduate minds across South Asia and
                   beyond to showcase groundbreaking research and foster the next generation of
                   scientific leadership.
@@ -160,7 +160,7 @@ export default function Programme() {
                   target="_blank"
                   sx={{
                     background: BLUE, color: WHITE, borderRadius: 50, px: 4, py: 1.4,
-                    fontWeight: 700,
+                    fontWeight: 700, fontSize: '1rem',
                     '&:hover': { background: BLUE_DARK },
                   }}
                 >
@@ -225,7 +225,7 @@ export default function Programme() {
                 }}>
                   Calling for Abstracts
                 </Typography>
-                <Typography sx={{ color: alpha(WHITE, 0.75), lineHeight: 1.85, mb: 4, fontSize: '0.97rem' }}>
+                <Typography sx={{ color: alpha(WHITE, 0.75), lineHeight: 1.85, mb: 4, fontSize: '1.25rem' }}>
                   Submit your abstract for this exciting symposium through the official Microsoft
                   Conference Management Toolkit (CMT) system.
                 </Typography>
@@ -242,11 +242,11 @@ export default function Programme() {
                         background: BLUE, display: 'flex', alignItems: 'center', justifyContent: 'center',
                         mt: '1px', flexShrink: 0,
                       }}>
-                        <Typography sx={{ color: WHITE, fontWeight: 800, fontSize: '0.75rem' }}>
+                        <Typography sx={{ color: WHITE, fontWeight: 800, fontSize: '0.95rem' }}>
                           {i + 1}
                         </Typography>
                       </Box>
-                      <Typography sx={{ color: alpha(WHITE, 0.85), lineHeight: 1.7, fontSize: '0.95rem' }}>
+                      <Typography sx={{ color: alpha(WHITE, 0.85), lineHeight: 1.7, fontSize: '1.25rem' }}>
                         {item}
                       </Typography>
                     </Box>
@@ -259,7 +259,7 @@ export default function Programme() {
                   target="_blank"
                   sx={{
                     background: WHITE, color: BLUE, borderRadius: 50, px: 4, py: 1.4,
-                    fontWeight: 700,
+                    fontWeight: 700, fontSize: '1rem',
                     '&:hover': { background: alpha(WHITE, 0.9) },
                   }}
                 >
@@ -322,7 +322,7 @@ export default function Programme() {
                           color: i === IMPORTANT_DATES.length - 1 ? WHITE : BLUE,
                         }} />
                       </Box>
-                      <Typography sx={{ fontWeight: 700, fontSize: '1rem', color: DARK_BG }}>
+                      <Typography sx={{ fontWeight: 700, fontSize: '1.25rem', color: DARK_BG }}>
                         {label}
                       </Typography>
                     </Box>
@@ -332,7 +332,7 @@ export default function Programme() {
                     }}>
                       <Typography sx={{
                         color: i === IMPORTANT_DATES.length - 1 ? WHITE : BLUE,
-                        fontWeight: 700, fontSize: '0.82rem',
+                        fontWeight: 700, fontSize: '1.15rem',
                       }}>
                         {date}
                       </Typography>
@@ -390,7 +390,7 @@ export default function Programme() {
                       }}>
                         {React.cloneElement(icon, { sx: { color: WHITE, fontSize: '1.3rem' } })}
                       </Box>
-                      <Typography sx={{ color: WHITE, fontWeight: 600, fontSize: '0.95rem' }}>
+                      <Typography sx={{ color: WHITE, fontWeight: 600, fontSize: '1.25rem' }}>
                         {label}
                       </Typography>
                     </Box>
@@ -416,7 +416,7 @@ export default function Programme() {
               <Typography variant="h2" sx={{ color: DARK_BG, fontSize: { xs: '2rem', md: '3rem' }, mb: 2 }}>
                 Registration
               </Typography>
-              <Typography sx={{ color: '#666', maxWidth: 580, mx: 'auto', lineHeight: 1.8, fontSize: '0.97rem' }}>
+              <Typography sx={{ color: '#666', maxWidth: 580, mx: 'auto', lineHeight: 1.8, fontSize: '1.25rem' }}>
                 All attendees, including presenters, must complete registration by{' '}
                 <Box component="span" sx={{ color: BLUE, fontWeight: 700 }}>November 10, 2026</Box>.
                 The Registration Form must be duly filled and submitted.
@@ -429,7 +429,7 @@ export default function Programme() {
             {[
               { type: 'Local Attendees (Physical)', fee: 'LKR 750' },
               { type: 'International Attendees (Hybrid)', fee: 'USD 5' },
-            ].map(({ type, fee, flag }, i) => (
+            ].map(({ type, fee }, i) => (
               <Grid item xs={12} sm={6} md={4} key={type}>
                 <AnimSection delay={i * 0.15}>
                   <motion.div whileHover={{ y: -6 }} transition={{ duration: 0.25 }}>
@@ -444,8 +444,8 @@ export default function Programme() {
                         background: `linear-gradient(135deg, ${BLUE} 0%, ${BLUE_DARK} 100%)`,
                         px: 3, py: 2, textAlign: 'center',
                       }}>
-                        <Typography sx={{ color: WHITE, fontWeight: 700, fontSize: '1rem' }}>
-                          {flag} {type}
+                        <Typography sx={{ color: WHITE, fontWeight: 700, fontSize: '1.15rem' }}>
+                          {type}
                         </Typography>
                       </Box>
                       <Box sx={{ px: 3, py: 4, textAlign: 'center', background: WHITE }}>
@@ -470,7 +470,7 @@ export default function Programme() {
               border: `1px solid ${alpha(BLUE, 0.15)}`,
               borderRadius: 3, px: 3, py: 2.5, textAlign: 'center', mb: 6,
             }}>
-              <Typography sx={{ color: '#555', fontSize: '0.9rem', lineHeight: 1.7 }}>
+              <Typography sx={{ color: '#555', fontSize: '1rem', lineHeight: 1.7 }}>
                 <Box component="span" sx={{ fontWeight: 700, color: BLUE }}>Note: </Box>
                 Please upload your payment slip/receipt to the registration form and bring it on the
                 event day for verification at the registration desk.
@@ -490,7 +490,7 @@ export default function Programme() {
                 background: `linear-gradient(135deg, ${BLUE} 0%, ${BLUE_DARK} 100%)`,
                 px: 4, py: 2,
               }}>
-                <Typography sx={{ color: WHITE, fontWeight: 700, fontSize: '1rem' }}>
+                <Typography sx={{ color: WHITE, fontWeight: 700, fontSize: '1.25rem' }}>
                   Bank Details For Local Transactions
                 </Typography>
               </Box>
@@ -508,10 +508,10 @@ export default function Programme() {
                       display: 'flex', justifyContent: 'space-between',
                       alignItems: 'center', py: 1.8, flexWrap: 'wrap', gap: 1,
                     }}>
-                      <Typography sx={{ color: '#555', fontWeight: 600, fontSize: '0.9rem' }}>
+                      <Typography sx={{ color: '#555', fontWeight: 600, fontSize: '1.25rem' }}>
                         {label}
                       </Typography>
-                      <Typography sx={{ color: DARK_BG, fontWeight: 700, fontSize: '0.9rem' }}>
+                      <Typography sx={{ color: DARK_BG, fontWeight: 700, fontSize: '1.25rem' }}>
                         {value}
                       </Typography>
                     </Box>
@@ -532,7 +532,7 @@ export default function Programme() {
                 background: `linear-gradient(135deg, ${BLUE} 0%, ${BLUE_DARK} 100%)`,
                 px: 4, py: 2,
               }}>
-                <Typography sx={{ color: WHITE, fontWeight: 700, fontSize: '1rem' }}>
+                <Typography sx={{ color: WHITE, fontWeight: 700, fontSize: '1.25rem' }}>
                   Bank Details For USD Transactions
                 </Typography>
               </Box>
@@ -551,10 +551,10 @@ export default function Programme() {
                       display: 'flex', justifyContent: 'space-between',
                       alignItems: 'center', py: 1.8, flexWrap: 'wrap', gap: 1,
                     }}>
-                      <Typography sx={{ color: '#555', fontWeight: 600, fontSize: '0.9rem' }}>
+                      <Typography sx={{ color: '#555', fontWeight: 600, fontSize: '1.25rem' }}>
                         {label}
                       </Typography>
-                      <Typography sx={{ color: DARK_BG, fontWeight: 700, fontSize: '0.9rem' }}>
+                      <Typography sx={{ color: DARK_BG, fontWeight: 700, fontSize: '1.25rem' }}>
                         {value}
                       </Typography>
                     </Box>
@@ -614,7 +614,7 @@ export default function Programme() {
                       display: 'inline-flex', alignItems: 'center', gap: 1,
                       background: alpha(BLUE, 0.08), borderRadius: 50, px: 2, py: 0.6, mb: 3,
                     }}>
-                      <Typography sx={{ color: BLUE, fontWeight: 700, fontSize: '0.8rem', letterSpacing: '0.05em' }}>
+                      <Typography sx={{ color: BLUE, fontWeight: 700, fontSize: '1rem', letterSpacing: '0.05em' }}>
                         {title}
                       </Typography>
                     </Box>
@@ -626,11 +626,11 @@ export default function Programme() {
                             background: BLUE, display: 'flex', alignItems: 'center',
                             justifyContent: 'center', flexShrink: 0, mt: '1px',
                           }}>
-                            <Typography sx={{ color: WHITE, fontWeight: 800, fontSize: '0.7rem' }}>
+                            <Typography sx={{ color: WHITE, fontWeight: 800, fontSize: '0.9rem' }}>
                               {i + 1}
                             </Typography>
                           </Box>
-                          <Typography sx={{ color: '#555', lineHeight: 1.75, fontSize: '0.92rem' }}>
+                          <Typography sx={{ color: '#555', lineHeight: 1.75, fontSize: '1.25rem' }}>
                             {step}
                           </Typography>
                         </Box>
@@ -649,7 +649,7 @@ export default function Programme() {
               background: `linear-gradient(135deg, ${BLUE} 0%, ${BLUE_DARK} 100%)`,
               borderRadius: 4, p: { xs: 3, md: 4 }, textAlign: 'center',
             }}>
-              <Typography sx={{ color: alpha(WHITE, 0.8), fontSize: '0.95rem', mb: 1 }}>
+              <Typography sx={{ color: alpha(WHITE, 0.8), fontSize: '1rem', mb: 1 }}>
                 All registered{' '}
                 <Box component="span" sx={{ color: WHITE, fontWeight: 700 }}>participants</Box>
                 {' '}and{' '}
@@ -689,7 +689,7 @@ export default function Programme() {
               <Typography variant="h2" sx={{ color: WHITE, fontSize: { xs: '2rem', md: '3rem' }, mb: 2 }}>
                 Downloads
               </Typography>
-              <Typography sx={{ color: alpha(WHITE, 0.6), fontSize: '0.97rem' }}>
+              <Typography sx={{ color: alpha(WHITE, 0.6), fontSize: '1.25rem' }}>
                 Access essential documents and resources below.
               </Typography>
             </Box>
@@ -717,7 +717,7 @@ export default function Programme() {
                         borderColor: alpha(BLUE_LIGHT, 0.4),
                       },
                     }}>
-                      <Typography sx={{ color: WHITE, fontWeight: 600, fontSize: '0.88rem' }}>
+                      <Typography sx={{ color: WHITE, fontWeight: 600, fontSize: '1.15rem' }}>
                         {item.label}
                       </Typography>
                       <DownloadIcon sx={{ color: BLUE_LIGHT, fontSize: '1.1rem', flexShrink: 0, ml: 1 }} />
@@ -744,7 +744,7 @@ export default function Programme() {
               <Typography variant="h2" sx={{ color: DARK_BG, fontSize: { xs: '2rem', md: '3rem' }, mb: 2 }}>
                 Contact Us
               </Typography>
-              <Typography sx={{ color: '#666', fontSize: '0.97rem' }}>
+              <Typography sx={{ color: '#666', fontSize: '1.25rem' }}>
                 Have questions or need assistance? Reach out to the RIUSS team.
               </Typography>
             </Box>
@@ -773,10 +773,10 @@ export default function Programme() {
                       }}>
                         <PhoneIcon sx={{ color: BLUE, fontSize: '1.3rem' }} />
                       </Box>
-                      <Typography sx={{ fontWeight: 700, fontSize: '1rem', color: DARK_BG, mb: 0.5 }}>
+                      <Typography sx={{ fontWeight: 700, fontSize: '1.15rem', color: DARK_BG, mb: 0.5 }}>
                         {name}
                       </Typography>
-                      <Typography sx={{ color: BLUE, fontWeight: 600, fontSize: '0.88rem' }}>
+                      <Typography sx={{ color: BLUE, fontWeight: 600, fontSize: '1rem' }}>
                         {phone}
                       </Typography>
                     </Box>
@@ -799,7 +799,7 @@ export default function Programme() {
             <Typography variant="h2" sx={{ color: WHITE, fontSize: { xs: '2rem', md: '2.8rem' }, mb: 2 }}>
               Stay Connected
             </Typography>
-            <Typography sx={{ color: alpha(WHITE, 0.75), mb: 5, fontSize: '0.97rem', lineHeight: 1.75 }}>
+            <Typography sx={{ color: alpha(WHITE, 0.75), mb: 5, fontSize: '1.25rem', lineHeight: 1.75 }}>
               Receive timely updates and key information about the event.
             </Typography>
             <Stack direction="row" spacing={3} justifyContent="center">

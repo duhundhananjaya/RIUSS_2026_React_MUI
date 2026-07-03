@@ -327,7 +327,7 @@ export default function HomePage() {
                   sx={{
                     borderColor: alpha(WHITE, 0.6), color: WHITE, borderRadius: 50, py: 1.5, px: 3,
                     border: `1px solid ${alpha(WHITE, 0.6)}`,
-                    '&:hover': { borderColor: WHITE, background: alpha(WHITE, 0.1) },
+                    '&:hover': { borderColor: WHITE, background: alpha(WHITE, 0.1) }, fontSize: '1rem',
                   }}
                 >
                   Learn More
@@ -354,7 +354,7 @@ export default function HomePage() {
                   Event Starts In
                 </Typography>
                 <Typography sx={{
-                  color: alpha(WHITE, 0.75), fontSize: '0.9rem',
+                  color: alpha(WHITE, 0.75), fontSize: '1.15rem',
                   textAlign: { xs: 'center', md: 'left' },
                 }}>
                   Next Stop: Symposium Day - 04th November 2026

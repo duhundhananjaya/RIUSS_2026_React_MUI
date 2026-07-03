@@ -128,7 +128,7 @@ export default function Registration() {
               <Typography variant="h2" sx={{ color: DARK_BG, fontSize: { xs: '2rem', md: '3rem' }, mb: 2 }}>
                 Registration Fees
               </Typography>
-              <Typography sx={{ color: '#666', maxWidth: 580, mx: 'auto', lineHeight: 1.8, fontSize: '0.97rem' }}>
+              <Typography sx={{ color: '#666', maxWidth: 580, mx: 'auto', lineHeight: 1.8, fontSize: '1.25rem' }}>
                 All attendees, including presenters, must complete registration by{' '}
                 <Box component="span" sx={{ color: BLUE, fontWeight: 700 }}>November 10, 2026</Box>.
                 The Registration Form must be duly filled and submitted.
@@ -183,7 +183,7 @@ export default function Registration() {
                       border: `1px solid ${alpha(BLUE, 0.15)}`,
                       borderRadius: 3, px: 3, py: 2.5, textAlign: 'center',
                     }}>
-                      <Typography sx={{ color: '#555', fontSize: '0.9rem', lineHeight: 1.7 }}>
+                      <Typography sx={{ color: '#555', fontSize: '1rem', lineHeight: 1.7 }}>
                         <Box component="span" sx={{ fontWeight: 700, color: BLUE }}>Note: </Box>
                         Please upload your payment slip/receipt to the registration form and bring it on the
                         event day for verification at the registration desk.
@@ -245,7 +245,7 @@ export default function Registration() {
                             }}>
                               <DescriptionIcon sx={{ color: BLUE_LIGHT, fontSize: '1rem' }} />
                             </Box>
-                            <Typography sx={{ color: WHITE, fontWeight: 600, fontSize: '0.85rem', flex: 1 }}>
+                            <Typography sx={{ color: WHITE, fontWeight: 600, fontSize: '1.15rem', flex: 1 }}>
                               {item.label}
                             </Typography>
                             <DownloadIcon sx={{ color: BLUE_LIGHT, fontSize: '1.05rem', flexShrink: 0 }} />
@@ -283,10 +283,10 @@ export default function Registration() {
                       display: 'flex', justifyContent: 'space-between',
                       alignItems: 'center', py: 1.8, flexWrap: 'wrap', gap: 1,
                     }}>
-                      <Typography sx={{ color: '#555', fontWeight: 600, fontSize: '0.9rem' }}>
+                      <Typography sx={{ color: '#555', fontWeight: 600, fontSize: '1.25rem' }}>
                         {label}
                       </Typography>
-                      <Typography sx={{ color: DARK_BG, fontWeight: 700, fontSize: '0.9rem' }}>
+                      <Typography sx={{ color: DARK_BG, fontWeight: 700, fontSize: '1.25rem' }}>
                         {value}
                       </Typography>
                     </Box>
@@ -319,10 +319,10 @@ export default function Registration() {
                       display: 'flex', justifyContent: 'space-between',
                       alignItems: 'center', py: 1.8, flexWrap: 'wrap', gap: 1,
                     }}>
-                      <Typography sx={{ color: '#555', fontWeight: 600, fontSize: '0.9rem' }}>
+                      <Typography sx={{ color: '#555', fontWeight: 600, fontSize: '1.25rem' }}>
                         {label}
                       </Typography>
-                      <Typography sx={{ color: DARK_BG, fontWeight: 700, fontSize: '0.9rem' }}>
+                      <Typography sx={{ color: DARK_BG, fontWeight: 700, fontSize: '1.25rem' }}>
                         {value}
                       </Typography>
                     </Box>
