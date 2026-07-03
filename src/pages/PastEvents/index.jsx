@@ -142,7 +142,7 @@ export default function PastEvents() {
                 }}>
                   {featured.year}
                 </Typography>
-                <Typography sx={{ color: alpha(WHITE, 0.85), lineHeight: 1.85, mb: 3, fontSize: '0.97rem' }}>
+                <Typography sx={{ color: alpha(WHITE, 0.85), lineHeight: 1.85, mb: 3, fontSize: '1.25rem' }}>
                   Step into the excitement of {featured.year}! Browse our photo gallery and
                   revisit the energy, innovation, and collaboration that defined this
                   unforgettable symposium.
@@ -151,13 +151,13 @@ export default function PastEvents() {
                 <Stack spacing={1.5} sx={{ mb: 4 }}>
                   <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.2 }}>
                     <CalendarTodayIcon sx={{ fontSize: '1rem', color: BLUE_LIGHT }} />
-                    <Typography sx={{ color: WHITE, fontSize: '0.9rem', fontWeight: 600 }}>
+                    <Typography sx={{ color: WHITE, fontSize: '1.15rem', fontWeight: 600 }}>
                       {featured.date}
                     </Typography>
                   </Box>
                   <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.2 }}>
                     <PlaceIcon sx={{ fontSize: '1rem', color: BLUE_LIGHT }} />
-                    <Typography sx={{ color: WHITE, fontSize: '0.9rem', fontWeight: 500 }}>
+                    <Typography sx={{ color: WHITE, fontSize: '1.15rem', fontWeight: 500 }}>
                       {featured.venue}
                     </Typography>
                   </Box>
@@ -165,7 +165,7 @@ export default function PastEvents() {
 
                 <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2}>
                   <Button href={featured.website} target="_blank" endIcon={<ArrowForwardIcon />} sx={{
-                    borderRadius: 50, background: WHITE, color: BLUE, fontWeight: 700, px: 3, py: 1.2,
+                    borderRadius: 50, background: WHITE, color: BLUE, fontWeight: 700, px: 3, py: 1.2, fontSize: '1rem',
                     '&:hover': { background: alpha(WHITE, 0.9) },
                   }}>
                     View {featured.year} Website
@@ -174,7 +174,7 @@ export default function PastEvents() {
                     borderRadius: 50,
                     border: `1px solid ${alpha(WHITE, 0.5)}`,
                     color: WHITE, fontWeight: 700, px: 3, py: 1.2,
-                    '&:hover': { borderColor: WHITE, background: alpha(WHITE, 0.08) },
+                    '&:hover': { borderColor: WHITE, background: alpha(WHITE, 0.08) }, fontSize: '1rem',
                   }}>
                     View Facebook Album
                   </Button>
@@ -222,10 +222,10 @@ export default function PastEvents() {
                       transition: 'all 0.3s ease',
                       '&:hover': { borderColor: alpha(BLUE, 0.3), boxShadow: `0 16px 40px ${alpha(BLUE, 0.14)}` },
                     }}>
-                      <Typography sx={{ fontWeight: 700, fontSize: '1.05rem', color: DARK_BG, mb: 1 }}>
+                      <Typography sx={{ fontWeight: 700, fontSize: '1.25rem', color: DARK_BG, mb: 1 }}>
                         {title}
                       </Typography>
-                      <Typography sx={{ color: '#666', lineHeight: 1.75, fontSize: '0.9rem' }}>
+                      <Typography sx={{ color: '#666', lineHeight: 1.75, fontSize: '1.15rem' }}>
                         {desc}
                       </Typography>
                     </Box>
@@ -259,7 +259,7 @@ export default function PastEvents() {
             </Typography>
             <Typography sx={{
               color: alpha(WHITE, 0.75), maxWidth: 520, mx: 'auto',
-              lineHeight: 1.85, mb: 5, fontSize: '0.97rem',
+              lineHeight: 1.85, mb: 5, fontSize: '1.25rem',
             }}>
               Join the next chapter of the Ruhuna International Undergraduate Science
               Symposium. Submit your research and help shape the future of science.
@@ -271,7 +271,7 @@ export default function PastEvents() {
                 href="https://cmt3.research.microsoft.com"
                 target="_blank"
                 sx={{
-                  background: BLUE, color: WHITE, fontSize: '0.9rem', py: 1.7, px: 5, borderRadius: 50,
+                  background: BLUE, color: WHITE, fontSize: '1rem', py: 1.7, px: 5, borderRadius: 50,
                   '&:hover': { background: BLUE_DARK },
                 }}
               >

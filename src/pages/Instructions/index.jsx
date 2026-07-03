@@ -67,7 +67,7 @@ function AccordionItem({ title, children, defaultOpen = false, index = 0 }) {
                 {String(index + 1).padStart(2, '0')}
               </Typography>
             </Box>
-            <Typography sx={{ fontWeight: 700, fontSize: '1rem', color: DARK_BG }}>
+            <Typography sx={{ fontWeight: 700, fontSize: '1.25rem', color: DARK_BG }}>
               {title}
             </Typography>
           </Box>
@@ -107,7 +107,7 @@ function BulletItem({ text, highlight = false, link = null }) {
       <Typography sx={{
         color: highlight ? BLUE : '#555',
         fontWeight: highlight ? 700 : 400,
-        fontSize: '0.92rem', lineHeight: 1.75,
+        fontSize: '1.25rem', lineHeight: 1.75,
       }}>
         {link ? (
           <>
@@ -240,9 +240,9 @@ const ACCORDION_SECTIONS = [
 ];
 
 const DOWNLOADS = [
-  { label: 'Download Author Instructions', href: '#' },
-  { label: 'Download Abstract Template',   href: '#' },
-  { label: 'Download CMT Instructions',    href: '#' },
+  { label: 'Download Author Instructions', file: 'Author_Instructions.pdf' },
+  { label: 'Download Abstract Template',   file: 'Abstract_Template.docx' },
+  { label: 'Download CMT Instructions',    file: 'CMT_Instructions.pdf' },
 ];
 
 const CONTACTS = [
@@ -353,12 +353,13 @@ export default function Instructions() {
           </AnimSection>
 
           <Stack spacing={2}>
-            {DOWNLOADS.map(({ label, href }, i) => (
+            {DOWNLOADS.map(({ label, file }, i) => (
               <AnimSection key={label} delay={i * 0.1}>
                 <motion.div whileHover={{ x: 6 }} transition={{ duration: 0.2 }}>
                   <Box
                     component="a"
-                    href={href}
+                    href={`${import.meta.env.BASE_URL}download_files/${file}`}
+                    download
                     sx={{
                       display: 'flex', alignItems: 'center', justifyContent: 'space-between',
                       px: 4, py: 2.5,
@@ -374,7 +375,7 @@ export default function Instructions() {
                       },
                     }}
                   >
-                    <Typography sx={{ color: WHITE, fontWeight: 700, fontSize: '0.97rem' }}>
+                    <Typography sx={{ color: WHITE, fontWeight: 700, fontSize: '1.15rem' }}>
                       {label}
                     </Typography>
                     <Box sx={{
@@ -436,10 +437,10 @@ export default function Instructions() {
                       }}>
                         <PhoneIcon sx={{ color: WHITE, fontSize: '1.4rem' }} />
                       </Box>
-                      <Typography sx={{ fontWeight: 800, fontSize: '1.1rem', color: DARK_BG, mb: 1 }}>
+                      <Typography sx={{ fontWeight: 800, fontSize: '1.15rem', color: DARK_BG, mb: 1 }}>
                         {name}
                       </Typography>
-                      <Typography sx={{ color: BLUE, fontWeight: 600, fontSize: '0.95rem', mb: 0.5 }}>
+                      <Typography sx={{ color: BLUE, fontWeight: 600, fontSize: '1rem', mb: 0.5 }}>
                         {phone}
                       </Typography>
                       <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 0.5 }}>
@@ -464,7 +465,7 @@ export default function Instructions() {
                 target="_blank"
                 sx={{
                   background: BLUE, color: WHITE, borderRadius: 50,
-                  px: 5, py: 1.6, fontWeight: 700, fontSize: '0.95rem',
+                  px: 5, py: 1.6, fontWeight: 700, fontSize: '1rem',
                   boxShadow: `0 8px 28px ${alpha(BLUE, 0.35)}`,
                   '&:hover': { background: BLUE_DARK, transform: 'translateY(-2px)' },
                   transition: 'all 0.3s ease',
