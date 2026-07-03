@@ -18,9 +18,6 @@ const QUICK_LINKS = [
   { label: 'Team', href: '/team' },
   { label: 'Sponsors', href: '/sponsors' },
   { label: 'Past Events', href: '/past-events' },
-  { label: 'Instructions', href: '/instructions' },
-  { label: 'Team', href: '/team' },
-  { label: 'Sponsors', href: '/sponsors' },
 ];
 const POPULAR_LINKS = [
   { label: 'University of Ruhuna', href: 'https://www.ruh.ac.lk/index.php/en/' },
