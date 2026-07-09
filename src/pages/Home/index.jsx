@@ -245,7 +245,7 @@ export default function HomePage() {
 
             <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.2}>
               <Typography variant="h1" sx={{
-                fontSize: { xs: '3.5rem', sm: '5rem', md: '6.5rem', lg: '7rem' },
+                fontSize: { xs: '3.5rem', sm: '5rem', md: '6.5rem', lg: '2.5rem' },
                 color: WHITE, lineHeight: 0.95, mb: 0, fontWeight: 900,
                 textShadow: '0 2px 30px rgba(0,0,0,0.4)',
               }}>
@@ -255,7 +255,7 @@ export default function HomePage() {
 
             <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.35}>
               <Typography sx={{
-                fontSize: { xs: '3rem', sm: '4.5rem', md: '5.8rem', lg: '6.5rem' },
+                fontSize: { xs: '3rem', sm: '4.5rem', md: '5.8rem', lg: '2rem' },
                 color: BLUE_LIGHT, lineHeight: 0.95, mb: 1, fontWeight: 900,
               }}>
                 INTERNATIONAL
@@ -265,7 +265,7 @@ export default function HomePage() {
             <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.45}>
               <Typography sx={{
                 fontWeight: 700,
-                fontSize: { xs: '1rem', sm: '1.3rem', md: '1.55rem' },
+                fontSize: { xs: '2.5rem', sm: '3.5rem', md: '2.8rem', lg: '3rem' },
                 letterSpacing: { xs: '0.08em', md: '0.14em' },
                 textTransform: 'uppercase', color: WHITE, mb: 4,
               }}>
@@ -397,39 +397,7 @@ export default function HomePage() {
                   Under the theme “Empowering Future Scientists Through Research”, RIUSS 2026 aims to empower young mind to purse meaningfully to scientific advancement.  The symposium is committed to nurturing young researchers by providing opportunities to develop their   knowledge, research skills, and professional networks while addressing contemporary scientific and global challenges
                 </Typography>
 
-                {/* Stats row */}
-                <Grid container spacing={2} sx={{ mb: 4 }}>
-                  {STATS_ABOUT.map(({ value, suffix, label }) => (
-                    <Grid item xs={4} key={label}>
-                      <Box sx={{
-                        background: alpha(BLUE, 0.06),
-                        border: `1px solid ${alpha(BLUE, 0.15)}`,
-                        borderRadius: 2,
-                        py: 2, px: 1.5,
-                        textAlign: 'center',
-                      }}>
-                        <Typography sx={{
-                          fontWeight: 800,
-                          fontSize: { xs: '1.8rem', md: '2.2rem' },
-                          color: BLUE,
-                          lineHeight: 1.1,
-                          mb: 0.5,
-                        }}>
-                          <AnimCounter value={value} suffix={suffix} />
-                        </Typography>
-                        <Typography sx={{
-                          fontSize: '0.72rem',
-                          color: '#666',
-                          letterSpacing: '0.05em',
-                          textTransform: 'uppercase',
-                          fontWeight: 600,
-                        }}>
-                          {label}
-                        </Typography>
-                      </Box>
-                    </Grid>
-                  ))}
-                </Grid>
+                
                 
                 <Box>
                   <Typography sx={{
@@ -504,7 +472,7 @@ export default function HomePage() {
               <Typography variant="h2" sx={{
                 color: WHITE, fontSize: { xs: '2rem', md: '3rem' }, mb: 2,
               }}>
-                Our Keynote Speakers
+                Conference Speakers
               </Typography>
               
             </Box>
