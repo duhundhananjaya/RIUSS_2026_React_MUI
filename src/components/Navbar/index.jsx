@@ -29,13 +29,13 @@ function Logo() {
         component="img"
         src={`${import.meta.env.BASE_URL}images/logos/logo.png`}
         alt="RIUSS 2026 logo"
-        sx={{ width: 44, height: 44, objectFit: 'contain', display: 'block' }}
+        sx={{ width: 62, height: 62, objectFit: 'contain', display: 'block' }}
       />
       <Box>
         <Typography sx={{
           fontFamily: '"DM Sans", sans-serif',
           fontWeight: 900,
-          fontSize: '1.7rem',
+          fontSize: '1.8rem',
           color: WHITE,
           lineHeight: 1.1,
           letterSpacing: '0.02em',
@@ -98,7 +98,7 @@ export default function Navbar() {
             mx: 'auto',
             px: { xs: 2, md: 4 },
             py: 0.5,
-            minHeight: { xs: 64, md: 72 },
+            minHeight: { xs: 80, md: 96 },
           }}
         >
           <Logo />
@@ -112,7 +112,7 @@ export default function Navbar() {
                 disableRipple={false}
                 sx={{
                   color: isActive(link.href) ? WHITE : alpha(WHITE, 0.75),
-                  fontSize: '1rem',
+                  fontSize: '1.05rem',
                   fontWeight: isActive(link.href) ? 600 : 400,
                   letterSpacing: '0.04em',
                   px: 1.5,
@@ -151,7 +151,7 @@ export default function Navbar() {
             sx={{
               display: { xs: 'none', lg: 'flex' },
               ml: 2,
-              fontSize: '1rem',
+              fontSize: '1.05rem',
               py: 1,
               px: 3,
               whiteSpace: 'nowrap',
@@ -233,7 +233,7 @@ export default function Navbar() {
           px: 2.5,
           pt: 2,
           pb: 2,
-          minHeight: 64,
+          minHeight: 80,
           flexShrink: 0,
         }}>
           <Logo />

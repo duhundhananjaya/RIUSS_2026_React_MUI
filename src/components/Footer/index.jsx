@@ -54,7 +54,7 @@ export default function Footer() {
             {/* University emblems row */}
             <Stack direction="row" spacing={1.5} alignItems="center" sx={{ mb: 2 }}>
               <Box sx={{
-                width: 48, height: 48, borderRadius: '50%',
+                width: 62, height: 62, borderRadius: '50%',
                 background: alpha(WHITE, 0.07),
                 border: `1px solid ${alpha(WHITE, 0.15)}`,
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
@@ -64,7 +64,7 @@ export default function Footer() {
                   component="img"
                   src={`${import.meta.env.BASE_URL}images/logos/logo.png`}
                   alt="RIUSS logo"
-                  sx={{ width: '70%', height: '70%', objectFit: 'contain' }}
+                  sx={{ width: '80%', height: '80%', objectFit: 'contain' }}
                 />
               </Box>
             </Stack>
