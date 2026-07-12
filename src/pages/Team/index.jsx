@@ -195,7 +195,7 @@ const EDITORIAL = [
   { name: 'Prof. H.C.E. Wegiriya',     role: 'Senior Editor',   department: '',  img: `${import.meta.env.BASE_URL}images/editorial/Prof. (Mrs.) H.C.E. Wegiriya.jpg`},
   { name: 'Prof. G. D. K. Mahanama',   role: 'Senior Editor',   department: '',  img: `${import.meta.env.BASE_URL}images/editorial/Prof. G. D. K. Mahanama.jpg`},
   { name: 'H. D. M. K. M. Disanayaka', role: 'Junior Editor',   department: '',  img: `${import.meta.env.BASE_URL}images/editorial/H.D.M.K.M.Disanayaka Junior editor Botany Department.jpeg`},
-  { name: 'L. D. D. Dewmini Perera',   role: 'Junior Editor',   department: '',  img: `${import.meta.env.BASE_URL}images/editorial/L.D.D. Dewmini       Perera               Junior Editor (Physical Science).jpeg`},
+  { name: 'L. D. D. Dewmini Perera',   role: 'Junior Editor',   department: '',  img: `${import.meta.env.BASE_URL}images/editorial/L.D.D. Dewmini Perera               Junior Editor (Physical Science).jpeg`},
   { name: 'M. M. K. Saara',            role: 'Junior Editor',   department: '',  img: `${import.meta.env.BASE_URL}images/editorial/M.M.K.Saara Junior Editor (Zoology ).jpg`},
   { name: 'D. P. A. Rashini Perera',   role: 'Editorial Board', department: '',  img: `${import.meta.env.BASE_URL}images/editorial/D.P.A. Rashini Perera CS.jpeg`},
   { name: 'K. M. H. KUMARADASA',       role: 'Editorial Board', department: '',  img: `${import.meta.env.BASE_URL}images/editorial/K.M.H.KUMARADASA Physics.jpg`},
