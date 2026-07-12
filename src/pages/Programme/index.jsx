@@ -156,7 +156,7 @@ export default function Programme() {
                 </Typography>
                 <Button
                   endIcon={<ArrowForwardIcon />}
-                  href="https://cmt3.research.microsoft.com"
+                  href="https://cmt3.research.microsoft.com/RIUSS2026"
                   target="_blank"
                   sx={{
                     background: BLUE, color: WHITE, borderRadius: 50, px: 4, py: 1.4,
@@ -177,7 +177,7 @@ export default function Programme() {
                 }}>
                   <Box
                     component="img"
-                    src={`${import.meta.env.BASE_URL}images/about/2.jpeg`}
+                    src={`${import.meta.env.BASE_URL}images/about/2.webp`}
                     alt="Science Research"
                     sx={{ width: '100%', height: 340, objectFit: 'cover', display: 'block' }}
                   />
@@ -203,7 +203,7 @@ export default function Programme() {
                 }}>
                   <Box
                     component="img"
-                    src={`${import.meta.env.BASE_URL}images/about/1.jpeg`}
+                    src={`${import.meta.env.BASE_URL}images/about/1.png`}
                     alt="Abstract Submission"
                     sx={{ width: '100%', height: 340, objectFit: 'cover', display: 'block' }}
                   />
@@ -253,7 +253,7 @@ export default function Programme() {
 
                 <Button
                   endIcon={<ArrowForwardIcon />}
-                  href="https://cmt3.research.microsoft.com"
+                  href="https://cmt3.research.microsoft.com/RIUSS2026"
                   target="_blank"
                   sx={{
                     background: WHITE, color: BLUE, borderRadius: 50, px: 4, py: 1.4,
@@ -416,7 +416,7 @@ export default function Programme() {
               </Typography>
               <Typography sx={{ color: '#666', maxWidth: 580, mx: 'auto', lineHeight: 1.8, fontSize: '1.25rem' }}>
                 All attendees, including presenters, must complete registration by{' '}
-                <Box component="span" sx={{ color: BLUE, fontWeight: 700 }}>November 10, 2026</Box>.
+                <Box component="span" sx={{ color: BLUE, fontWeight: 700 }}>November 02, 2026</Box>.
                 The Registration Form must be duly filled and submitted.
               </Typography>
             </Box>

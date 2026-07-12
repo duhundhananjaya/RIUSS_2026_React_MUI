@@ -146,7 +146,7 @@ export default function Navbar() {
 
           {/* CMT Login — desktop */}
           <Button
-            href="https://cmt3.research.microsoft.com"
+            href="https://cmt3.research.microsoft.com/RIUSS2026"
             target="_blank"
             sx={{
               display: { xs: 'none', lg: 'flex' },
@@ -305,7 +305,7 @@ export default function Navbar() {
           <Divider sx={{ borderColor: alpha(WHITE, 0.08), mb: 3 }} />
           <Button
             fullWidth
-            href="https://cmt3.research.microsoft.com"
+            href="https://cmt3.research.microsoft.com/RIUSS2026"
             target="_blank"
             sx={{
               background: BLUE,

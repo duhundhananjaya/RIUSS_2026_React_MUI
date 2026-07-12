@@ -130,7 +130,7 @@ export default function Registration() {
               </Typography>
               <Typography sx={{ color: '#666', maxWidth: 580, mx: 'auto', lineHeight: 1.8, fontSize: '1.25rem' }}>
                 All attendees, including presenters, must complete registration by{' '}
-                <Box component="span" sx={{ color: BLUE, fontWeight: 700 }}>November 10, 2026</Box>.
+                <Box component="span" sx={{ color: BLUE, fontWeight: 700 }}>November 02, 2026</Box>.
                 The Registration Form must be duly filled and submitted.
               </Typography>
             </Box>

@@ -171,7 +171,7 @@ const COMMITTEE = [
   { name: 'M. D. K. Oshini Nimeshadhi',           role: 'Secretary',           department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/M.D.K.Oshini Nimeshadhi Secretary.jpg`},
   { name: 'K. Dinithi Jayarangi',                 role: 'Vice President',      department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.Dinithi Jayarangi Vice President.jpg`},
   { name: 'M. A. F. Amha Junior',                 role: 'Junior Treasurer',    department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/M.A.F.Amha Junior tressurer.jpg`},
-  { name: 'K. R. T. Uthsara',                     role: 'Media Co-ordinator',  department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.R.T.Uthsara media_coordinator.jpeg`},
+  { name: 'K. R. T. Uthsara',                     role: 'Media Co-ordinator',  department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.R.T.Uthsara media_coordinator.jpg`},
   { name: 'I. D. Dasun Sandaruwan Weerawardhana', role: 'Junior Co-ordinator', department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/I.D.Dasun Sandaruwan Weerawardhana Junior Coordinator (L3-Bio).jpg`},
   { name: 'K. L. S. A. Amarasekara',              role: 'Junior Co-ordinator', department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.L.S.A.Amarasekara Junior Coordinator .jpeg`},
   { name: 'J. A. N. L. D Jayakody',               role: 'Committee Member',    department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/J.A.N.L.D Jayakody Committee member(L3 physical science ).jpg`},
@@ -204,8 +204,8 @@ const EDITORIAL = [
 ];
 
 const WEB_DEV = [
-  { name: 'Tharuka Uthsara',  role: 'Developer', department: 'Department of Computer Science', img: `${import.meta.env.BASE_URL}images/developers/developer1.jpeg`},
-  { name: 'Duhun Dhananjaya', role: 'Developer', department: 'Department of Computer Science', img: `${import.meta.env.BASE_URL}images/developers/developer2.jpeg`},
+  { name: 'Tharuka Uthsara',  role: 'Developer', department: 'Department of Computer Science', img: `${import.meta.env.BASE_URL}images/developers/developer1.jpg`},
+  { name: 'Duhun Dhananjaya', role: 'Developer', department: 'Department of Computer Science', img: `${import.meta.env.BASE_URL}images/developers/developer2.JPG`},
 ];
 
 /* ═══════════════════════════════════════════════

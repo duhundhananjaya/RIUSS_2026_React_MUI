@@ -150,7 +150,7 @@ const ACCORDION_SECTIONS = [
         <BulletItem text="Abstract & extended abstract should be submitted in two separate files." />
         <BulletItem
           text="Abstracts & Extended Abstracts should be submitted at CMT LINK (Author must have an account in Microsoft CMT for the online submission)."
-          link={{ label: 'CMT LINK', href: 'https://cmt3.research.microsoft.com' }}
+          link={{ label: 'CMT LINK', href: 'https://cmt3.research.microsoft.com/RIUSS2026' }}
         />
         <BulletItem text="The completed Author Declaration Form must be emailed to riuss2026@sci.ruh.ac.lk — do not upload this form to the CMT. The review process will begin only after the form is received via email." />
         <BulletItem text="Maximum number of text pages in the Extended Abstract should be four (04) pages with one column." />
@@ -241,7 +241,6 @@ const ACCORDION_SECTIONS = [
 
 const DOWNLOADS = [
   { label: 'Download Author Instructions', file: 'Author_Instruction.pdf' },
-  { label: 'Download Author Instructions', file: 'Author_Instructions.pdf' },
   { label: 'Download Abstract Template',   file: 'Abstract_Template.docx' },
   { label: 'Download CMT Instructions',    file: 'CMT_Instructions.pdf' },
 ];
@@ -462,7 +461,7 @@ export default function Instructions() {
             <Box sx={{ textAlign: 'center', mt: 6 }}>
               <Button
                 endIcon={<ArrowForwardIcon />}
-                href="https://cmt3.research.microsoft.com"
+                href="https://cmt3.research.microsoft.com/RIUSS2026"
                 target="_blank"
                 sx={{
                   background: BLUE, color: WHITE, borderRadius: 50,
