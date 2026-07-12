@@ -312,7 +312,7 @@ export default function HomePage() {
                 <Button
                   size="large"
                   endIcon={<ArrowForwardIcon />}
-                  href="https://cmt3.research.microsoft.com"
+                  href="https://cmt3.research.microsoft.com/RIUSS2026"
                   target="_blank"
                   sx={{
                     background: BLUE, color: WHITE, fontSize: '1.25rem', py: 1.5, px: 4, borderRadius: 50,
@@ -436,8 +436,7 @@ export default function HomePage() {
                 }}>
                   <Box
                     component="img"
-                    src={`${import.meta.env.BASE_URL}images/about/2.jpeg`} 
-                    src="./images/about/2.jpeg"  
+                    src={`${import.meta.env.BASE_URL}images/about/2.webp`}  
                     alt="RIUSS 2026"
                     sx={{
                       width: '100%',
@@ -755,7 +754,7 @@ export default function HomePage() {
               <Button
                 size="large"
                 endIcon={<ArrowForwardIcon />}
-                href="https://cmt3.research.microsoft.com"
+                href="https://cmt3.research.microsoft.com/RIUSS2026"
                 target="_blank"
                 sx={{
                   background: BLUE, color: WHITE, fontSize: '1rem', py: 1.7, px: 5, borderRadius: 50,
