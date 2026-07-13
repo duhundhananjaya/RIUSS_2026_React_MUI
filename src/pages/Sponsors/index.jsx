@@ -233,9 +233,11 @@ const TIERS = [
   },
 ];
 
+
+
 const CONTACTS = [
-  { name: 'Ms. Maheema', phone: '+94 (71) 687 5137', email: 'riuss2026@sci.ruh.ac.lk' },
-  { name: 'Mr. Sathis',  phone: '+94 (75) 294 0668', email: 'riuss2026@sci.ruh.ac.lk' },
+  { name: 'Dr.E.J.K.P. Nandani', phone: '+94 (71) 570 7250', email: 'riuss2026@sci.ruh.ac.lk' },
+  { name: 'Ms. Oshini',  phone: '+94 (76) 306 7186', email: 'riuss2026@sci.ruh.ac.lk' },
 ];
 
 /* ═══════════════════════════════════════════════
