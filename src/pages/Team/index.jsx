@@ -172,6 +172,7 @@ const COMMITTEE = [
   { name: 'K. Dinithi Jayarangi',                 role: 'Vice President',      department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.Dinithi Jayarangi Vice President.jpg`},
   { name: 'K. R. T. Uthsara',                     role: 'Media Co-ordinator',  department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.R.T.Uthsara media_coordinator.jpg`},
   { name: 'M. A. F. Amha Junior',                 role: 'Junior Treasurer',    department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/M.A.F.Amha Junior tressurer.jpg`},
+  { name: 'K. R. T. Uthsara',                     role: 'Media Co-ordinator',  department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.R.T.Uthsara media_coordinator.jpg`},
   { name: 'I. D. Dasun Sandaruwan Weerawardhana', role: 'Junior Co-ordinator', department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/I.D.Dasun Sandaruwan Weerawardhana Junior Coordinator (L3-Bio).jpg`},
   { name: 'K. L. S. A. Amarasekara',              role: 'Junior Co-ordinator', department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.L.S.A.Amarasekara Junior Coordinator .jpeg`},
   { name: 'J. A. N. L. D Jayakody',               role: 'Committee Member',    department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/J.A.N.L.D Jayakody Committee member(L3 physical science ).jpg`},

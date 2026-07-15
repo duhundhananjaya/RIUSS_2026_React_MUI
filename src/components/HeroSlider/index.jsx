@@ -17,7 +17,7 @@ const HERO_SLIDES = [
     alt: 'University Building',
   },
   {
-    url: `${import.meta.env.BASE_URL}images/hero/4.jpg`,
+    url: `${import.meta.env.BASE_URL}images/hero/4.jpeg`,
     alt: 'Research Lab',
   },
 ];
