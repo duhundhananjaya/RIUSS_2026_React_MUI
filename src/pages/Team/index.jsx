@@ -161,18 +161,26 @@ const CHAIRPERSON = [
 
 // Assumption: both people currently tagged "Secretary" are kept here —
 // trim this array to one if you only want a single Secretary card.
+const TREASURER = [
+  { name: 'Dr. H. M. V. Udayantha',     role: 'Senior Treasurer', department: '', img: `${import.meta.env.BASE_URL}images/advisory/H. M. V. Udayantha (Dr.).jpg`},
+  { name: 'M. A. F. Amha Junior',                 role: 'Junior Treasurer',    department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/M.A.F.Amha Junior tressurer.jpg`},
+];
+
+const PRESIDENT = [
+  { name: 'H. W. Buddhi Induranga',               role: 'President',           department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/President  H.W.Buddhi Induranga.jpg`}, 
+  { name: 'K. Dinithi Jayarangi',                 role: 'Vice President',      department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.Dinithi Jayarangi Vice President.jpg`},
+];
+
 const SECRETARY = [
-  { name: 'Dr. H. M. V. Udayantha',     role: 'Secretary', department: '', img: `${import.meta.env.BASE_URL}images/advisory/H. M. V. Udayantha (Dr.).jpg`}
+  { name: 'M. D. K. Oshini Nimeshadhi',           role: 'Secretary',           department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/M.D.K.Oshini Nimeshadhi Secretary.jpg`},
+  { name: 'L. T. B. S. Thambugala',               role: 'Secretary',           department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/L.T.B.S. Thambugala Secretary.jpeg`},
+];
+
+const MEDIA_COORDINATOR = [
+  { name: 'K. R. T. Uthsara',                     role: 'Media Co-ordinator',  department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.R.T.Uthsara media_coordinator.jpg`},
 ];
 
 const COMMITTEE = [
-  { name: 'H. W. Buddhi Induranga',               role: 'President',           department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/President  H.W.Buddhi Induranga.jpg`},
-   { name: 'M. D. K. Oshini Nimeshadhi',           role: 'Secretary',           department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/M.D.K.Oshini Nimeshadhi Secretary.jpg`},
-  { name: 'L. T. B. S. Thambugala',               role: 'Secretary',           department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/L.T.B.S. Thambugala Secretary.jpeg`},
-  { name: 'K. Dinithi Jayarangi',                 role: 'Vice President',      department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.Dinithi Jayarangi Vice President.jpg`},
-  { name: 'K. R. T. Uthsara',                     role: 'Media Co-ordinator',  department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.R.T.Uthsara media_coordinator.jpg`},
-  { name: 'M. A. F. Amha Junior',                 role: 'Junior Treasurer',    department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/M.A.F.Amha Junior tressurer.jpg`},
-  { name: 'K. R. T. Uthsara',                     role: 'Media Co-ordinator',  department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.R.T.Uthsara media_coordinator.jpg`},
   { name: 'I. D. Dasun Sandaruwan Weerawardhana', role: 'Junior Co-ordinator', department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/I.D.Dasun Sandaruwan Weerawardhana Junior Coordinator (L3-Bio).jpg`},
   { name: 'K. L. S. A. Amarasekara',              role: 'Junior Co-ordinator', department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.L.S.A.Amarasekara Junior Coordinator .jpeg`},
   { name: 'J. A. N. L. D Jayakody',               role: 'Committee Member',    department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/J.A.N.L.D Jayakody Committee member(L3 physical science ).jpg`},
@@ -185,11 +193,11 @@ const COMMITTEE = [
 
 const ADVISORY = [
   { name: 'Mr. A. V. Ravindu Hansana',   role: 'Advisory Board',  department: '', img: `${import.meta.env.BASE_URL}images/advisory/A. V. Ravindu Hansana (Mr.).png`},
-  { name: 'Dr. C. N. Ratnaweera',        role: 'Advisory Board',  department: '', img: `${import.meta.env.BASE_URL}images/advisory/C. N. Ratnaweera (Dr.).jpg`},
-  { name: 'Mr. K.R. Wijeweera',          role: 'Advisory Board',  department: '', img: `${import.meta.env.BASE_URL}images/advisory/K.R. Wijeweera (Mr.).jpg`},
-  { name: 'Mr. K. A. S. Lakshan.jpg',    role: 'Advisory Board',  department: '', img: `${import.meta.env.BASE_URL}images/advisory/Mr. K. A. S. Lakshan.jpg`},
+  { name: 'Dr. C. N. Ratnaweera',        role: 'Advisory Board',  department: 'Department of Chemistry', img: `${import.meta.env.BASE_URL}images/advisory/C. N. Ratnaweera (Dr.).jpg`},
+  { name: 'Mr. K.R. Wijeweera',          role: 'Advisory Board',  department: 'Department of Computer Science', img: `${import.meta.env.BASE_URL}images/advisory/K.R. Wijeweera (Mr.).jpg`},
+  { name: 'Mr. K. A. S. Lakshan',    role: 'Advisory Board',  department: 'Department of Physics', img: `${import.meta.env.BASE_URL}images/advisory/Mr. K. A. S. Lakshan.jpg`},
   { name: 'Dr. S.M.B.C. SAMARAKOON',     role: 'Advisory Board',  department: '', img: `${import.meta.env.BASE_URL}images/advisory/S.M.B.C. SAMARAKOON (Dr.).jpg`},
-  { name: 'Dr. W. K. K. D. Siriwardana', role: 'Advisory Board',  department: '', img: `${import.meta.env.BASE_URL}images/advisory/W. K. K. D. Siriwardana (Dr.).jpg`},
+  { name: 'Dr. W. K. K. D. Siriwardana', role: 'Advisory Board',  department: 'Department of Chemistry', img: `${import.meta.env.BASE_URL}images/advisory/W. K. K. D. Siriwardana (Dr.).jpg`},
 ];
 
 const EDITORIAL = [
@@ -301,11 +309,46 @@ export default function Team() {
             </Grid>
           </Box>
 
+          {/* Treasurer */}
+          <Box sx={{ mb: { xs: 6, md: 8 } }}>
+            <SubHeader label="Treasurer" />
+            <Grid container spacing={3} justifyContent="center">
+              {TREASURER.map(({ name, role, department, img }, i) => (
+                <Grid item xs={8} sm={5} md={3} key={name}>
+                  <TeamCard name={name} role={role} department={department} img={img} delay={i * 0.06} featured />
+                </Grid>
+              ))}
+            </Grid>
+          </Box>
+
+          {/* President */}
+          <Box sx={{ mb: { xs: 6, md: 8 } }}>
+            <SubHeader label="President & Vice President" />
+            <Grid container spacing={3} justifyContent="center">
+              {PRESIDENT.map(({ name, role, department, img }, i) => (
+                <Grid item xs={8} sm={5} md={3} key={name}>
+                  <TeamCard name={name} role={role} department={department} img={img} delay={i * 0.06} featured />
+                </Grid>
+              ))}
+            </Grid>
+          </Box>
+
           {/* Secretary */}
           <Box sx={{ mb: { xs: 6, md: 8 } }}>
             <SubHeader label="Secretary" />
             <Grid container spacing={3} justifyContent="center">
               {SECRETARY.map(({ name, role, department, img }, i) => (
+                <Grid item xs={8} sm={5} md={3} key={name}>
+                  <TeamCard name={name} role={role} department={department} img={img} delay={i * 0.06} featured />
+                </Grid>
+              ))}
+            </Grid>
+          </Box>
+          {/* Media Coordinator */}
+          <Box sx={{ mb: { xs: 6, md: 8 } }}>
+            <SubHeader label="Media Coordinator" />
+            <Grid container spacing={3} justifyContent="center">
+              {MEDIA_COORDINATOR.map(({ name, role, department, img }, i) => (
                 <Grid item xs={8} sm={5} md={3} key={name}>
                   <TeamCard name={name} role={role} department={department} img={img} delay={i * 0.06} featured />
                 </Grid>
