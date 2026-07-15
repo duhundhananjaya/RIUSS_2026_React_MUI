@@ -218,125 +218,172 @@ export default function HomePage() {
 
       {/* ── HERO ──────────────────────────────────── */}
       <Box
-        id="hero"
-        sx={{
-          position: 'relative',
-          minHeight: '100vh',
-          display: 'flex',
-          flexDirection: 'column',
-          overflow: 'hidden',
-        }}
-      >
-        <HeroSlider />
+  id="hero"
+  sx={{
+    position: 'relative',
+    minHeight: '100vh',
+    display: 'flex',
+    flexDirection: 'column',
+    overflow: 'hidden',
+  }}
+>
+  <HeroSlider />
 
-        <Container
-          maxWidth="xl"
+  <Container
+    maxWidth="xl"
+    sx={{
+      position: 'relative',
+      zIndex: 2,
+      pt: { xs: 16, md: 22 },
+      pb: { xs: 12, md: 16 },
+      flexGrow: 1,
+      display: 'flex',
+      alignItems: 'center',
+    }}
+  >
+    <Box sx={{ maxWidth: { xs: '100%', md: 700 } }}>
+
+      {/* RIUSS 2026 — the hero highlight, large */}
+      <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.2}>
+        <Typography
+          variant="h1"
           sx={{
-            position: 'relative',
-            zIndex: 2,
-            pt: { xs: 16, md: 22 },
-            pb: { xs: 12, md: 16 },
-            flexGrow: 1,
-            display: 'flex',
-            alignItems: 'center',
+            display: 'inline-block',
+            fontSize: { xs: '3.4rem', sm: '4.2rem', md: '6rem', lg: '7rem' },
+            color: WHITE,
+            lineHeight: 0.95,
+            mb: 3,
+            fontWeight: 900,
+            letterSpacing: '0.01em',
+            background: `linear-gradient(135deg, ${BLUE_LIGHT}, ${BLUE})`,
+            px: { xs: 2, md: 3 },
+            py: { xs: 0.5, md: 1 },
+            borderRadius: 2,
+            boxShadow: `0 8px 30px ${alpha(BLUE, 0.55)}`,
           }}
         >
-          <Box sx={{ maxWidth: { xs: '100%', md: 700 } }}>
+          RIUSS 2026
+        </Typography>
+      </motion.div>
 
-            <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.2}>
-              <Typography variant="h1" sx={{
-                fontSize: { xs: '3.5rem', sm: '5rem', md: '6.5rem', lg: '2.5rem' },
-                color: WHITE, lineHeight: 0.95, mb: 0, fontWeight: 900,
-                textShadow: '0 2px 30px rgba(0,0,0,0.4)',
-              }}>
-                RUHUNA
-              </Typography>
-            </motion.div>
+      {/* Subtitle group — smaller, clean */}
+      <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.35}>
+        <Typography sx={{
+          fontSize: { xs: '1.15rem', sm: '1.4rem', md: '1.8rem' },
+          color: WHITE,
+          lineHeight: 1.3,
+          mb: 0.5,
+          fontWeight: 700,
+          letterSpacing: '0.04em',
+        }}>
+          RUHUNA INTERNATIONAL
+        </Typography>
+      </motion.div>
 
-            <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.35}>
-              <Typography sx={{
-                fontSize: { xs: '3rem', sm: '4.5rem', md: '5.8rem', lg: '2rem' },
-                color: BLUE_LIGHT, lineHeight: 0.95, mb: 1, fontWeight: 900,
-              }}>
-                INTERNATIONAL
-              </Typography>
-            </motion.div>
+      <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.45}>
+        <Typography sx={{
+          fontWeight: 500,
+          fontSize: { xs: '0.85rem', sm: '0.95rem', md: '1.1rem' },
+          letterSpacing: { xs: '0.06em', md: '0.1em' },
+          textTransform: 'uppercase',
+          color: alpha(WHITE, 0.75),
+          mb: 4,
+        }}>
+          Undergraduate Science Symposium
+        </Typography>
+      </motion.div>
 
-            <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.45}>
-              <Typography sx={{
-                fontWeight: 700,
-                fontSize: { xs: '2.5rem', sm: '3.5rem', md: '2.8rem', lg: '3rem' },
-                letterSpacing: { xs: '0.08em', md: '0.14em' },
-                textTransform: 'uppercase', color: WHITE, mb: 4,
-              }}>
-                Undergraduate Science Symposium
-              </Typography>
-            </motion.div>
-
-            <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.55}>
-              <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2} flexWrap="wrap" sx={{ mb: 4 }}>
-                <Box sx={{
-                  display: 'flex', alignItems: 'center', gap: 1,
-                  background: alpha('#fff', 0.12), backdropFilter: 'blur(10px)',
-                  borderRadius: 1, px: 2, py: 1.2,
-                }}>
-                  <CalendarTodayIcon sx={{ fontSize: '1rem', color: BLUE_LIGHT }} />
-                  <Typography sx={{ color: WHITE, fontSize: '1rem', fontWeight: 600 }}>
-                    <span style={{ color: BLUE_LIGHT, fontWeight: 800 }}>04th</span> November 2026
-                  </Typography>
-                </Box>
-                <Box sx={{
-                  display: 'flex', alignItems: 'center', gap: 1,
-                  background: alpha('#fff', 0.12), backdropFilter: 'blur(10px)',
-                  borderRadius: 1, px: 2, py: 1.2,
-                }}>
-                  <PlaceIcon sx={{ fontSize: '1rem', color: BLUE_LIGHT }} />
-                  <Typography sx={{ color: WHITE, fontSize: '1rem', fontWeight: 500 }}>
-                    Faculty of Science, University of Ruhuna
-                  </Typography>
-                </Box>
-              </Stack>
-            </motion.div>
-
-            <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.65}>
-              <Typography sx={{
-                color: alpha(WHITE, 0.8), fontSize: { xs: '0.95rem', md: '1.25rem' },
-                fontStyle: 'italic', mb: 5, lineHeight: 1.7, maxWidth: 580,
-              }}>
-                "Empowering Future Scientists Through Research"
-              </Typography>
-            </motion.div>
-
-            <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.75}>
-              <Stack direction="row" spacing={2} flexWrap="wrap" gap={1}>
-                <Button
-                  size="large"
-                  endIcon={<ArrowForwardIcon />}
-                  href="https://cmt3.research.microsoft.com/RIUSS2026"
-                  target="_blank"
-                  sx={{
-                    background: BLUE, color: WHITE, fontSize: '1.25rem', py: 1.5, px: 4, borderRadius: 50,
-                    '&:hover': { background: BLUE_DARK },
-                  }}
-                >
-                  Register Now
-                </Button>
-                <Button
-                  size="large"
-                  onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
-                  sx={{
-                    borderColor: alpha(WHITE, 0.6), color: WHITE, borderRadius: 50, py: 1.5, px: 3,
-                    border: `1px solid ${alpha(WHITE, 0.6)}`,
-                    '&:hover': { borderColor: WHITE, background: alpha(WHITE, 0.1) }, fontSize: '1rem',
-                  }}
-                >
-                  Learn More
-                </Button>
-              </Stack>
-            </motion.div>
+      {/* Date highlight + venue */}
+      <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.55}>
+        <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2} flexWrap="wrap" sx={{ mb: 4 }}>
+          <Box sx={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 1,
+            background: `linear-gradient(135deg, ${BLUE}, ${BLUE_DARK})`,
+            border: `1px solid ${alpha(BLUE_LIGHT, 0.5)}`,
+            boxShadow: `0 4px 18px ${alpha(BLUE, 0.5)}`,
+            borderRadius: 50,
+            px: 2.5,
+            py: 1.3,
+          }}>
+            <CalendarTodayIcon sx={{ fontSize: '1.2rem', color: WHITE }} />
+            <Typography sx={{ color: WHITE, fontSize: '1.1rem', fontWeight: 800, letterSpacing: '0.02em' }}>
+              04th November 2026
+            </Typography>
           </Box>
-        </Container>
-      </Box>
+
+          <Box sx={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 1,
+            background: alpha('#fff', 0.12),
+            backdropFilter: 'blur(10px)',
+            borderRadius: 50,
+            px: 2.5,
+            py: 1.3,
+          }}>
+            <PlaceIcon sx={{ fontSize: '1rem', color: BLUE_LIGHT }} />
+            <Typography sx={{ color: WHITE, fontSize: '1rem', fontWeight: 500 }}>
+              Faculty of Science, University of Ruhuna
+            </Typography>
+          </Box>
+        </Stack>
+      </motion.div>
+
+      <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.65}>
+        <Typography sx={{
+          color: alpha(WHITE, 0.8),
+          fontSize: { xs: '0.95rem', md: '1.25rem' },
+          fontStyle: 'italic',
+          mb: 5,
+          lineHeight: 1.7,
+          maxWidth: 580,
+        }}>
+          "Empowering Future Scientists Through Research"
+        </Typography>
+      </motion.div>
+
+      <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.75}>
+        <Stack direction="row" spacing={2} flexWrap="wrap" gap={1}>
+          <Button
+            size="large"
+            endIcon={<ArrowForwardIcon />}
+            href="https://cmt3.research.microsoft.com/RIUSS2026"
+            target="_blank"
+            sx={{
+              background: BLUE,
+              color: WHITE,
+              fontSize: '1.25rem',
+              py: 1.5,
+              px: 4,
+              borderRadius: 50,
+              '&:hover': { background: BLUE_DARK },
+            }}
+          >
+            Register Now
+          </Button>
+          <Button
+            size="large"
+            onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
+            sx={{
+              borderColor: alpha(WHITE, 0.6),
+              color: WHITE,
+              borderRadius: 50,
+              py: 1.5,
+              px: 3,
+              border: `1px solid ${alpha(WHITE, 0.6)}`,
+              '&:hover': { borderColor: WHITE, background: alpha(WHITE, 0.1) },
+              fontSize: '1rem',
+            }}
+          >
+            Learn More
+          </Button>
+        </Stack>
+      </motion.div>
+    </Box>
+  </Container>
+</Box>
 
       {/* ── COUNTDOWN ─────────────────────────────── */}
       <Box sx={{
