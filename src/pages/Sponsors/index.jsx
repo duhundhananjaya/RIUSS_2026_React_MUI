@@ -236,8 +236,9 @@ const TIERS = [
 
 
 const CONTACTS = [
-  { name: 'Dr.E.J.K.P. Nandani', phone: '+94 (71) 570 7250', email: 'riuss2026@sci.ruh.ac.lk' },
+
   { name: 'Ms. Oshini',  phone: '+94 (76) 306 7186', email: 'riuss2026@sci.ruh.ac.lk' },
+  { name: 'Ms. Bhawanthi',  phone: '+94 (77) 811 0785', email: 'riuss2026@sci.ruh.ac.lk' },
 ];
 
 /* ═══════════════════════════════════════════════
