@@ -171,9 +171,9 @@ const SPEAKERS = [
     tag: 'Keynote',
   },
   {
-    name: 'Kapila Mahesh Rajapaksha',
+    name: 'Mr. Kapila Mahesh Rajapaksha',
     title: 'Director General, Central Environmental Authority',
-    affiliation: 'CEA, Sri Lanka',
+    affiliation: 'Sri Lanka',
     img: `${import.meta.env.BASE_URL}images/speakers/speaker2.png`,
     tag: 'Plenary',
   },
@@ -249,13 +249,14 @@ export default function HomePage() {
           variant="h1"
           sx={{
             display: 'inline-block',
-            fontSize: { xs: '3.4rem', sm: '4.2rem', md: '6rem', lg: '7rem' },
+            fontFamily: 'Poppins, sans-serif',
+            fontSize: { xs: '3.4rem', sm: '4.2rem', md: '6rem', lg: '6rem' },
             color: WHITE,
             lineHeight: 0.95,
             mb: 3,
             fontWeight: 900,
             letterSpacing: '0.01em',
-            background: `linear-gradient(135deg, ${BLUE_LIGHT}, ${BLUE})`,
+            background: `Transparent linear-gradient(135deg, ${BLUE}, ${BLUE_DARK})`,
             px: { xs: 2, md: 3 },
             py: { xs: 0.5, md: 1 },
             borderRadius: 2,
@@ -267,7 +268,7 @@ export default function HomePage() {
       </motion.div>
 
       {/* Subtitle group — smaller, clean */}
-      <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.35}>
+      {/*<motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.35}>
         <Typography sx={{
           fontSize: { xs: '1.15rem', sm: '1.4rem', md: '1.8rem' },
           color: WHITE,
@@ -278,7 +279,7 @@ export default function HomePage() {
         }}>
           RUHUNA INTERNATIONAL
         </Typography>
-      </motion.div>
+      </motion.div>*/}
 
       <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.45}>
         <Typography sx={{
@@ -289,7 +290,7 @@ export default function HomePage() {
           color: alpha(WHITE, 0.75),
           mb: 4,
         }}>
-          Undergraduate Science Symposium
+          2 nd Ruhuna International Undergraduate Science Symposium
         </Typography>
       </motion.div>
 
@@ -518,7 +519,7 @@ export default function HomePage() {
               <Typography variant="h2" sx={{
                 color: WHITE, fontSize: { xs: '2rem', md: '3rem' }, mb: 2,
               }}>
-                Conference Speakers
+                Speakers
               </Typography>
               
             </Box>
