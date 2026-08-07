@@ -13,6 +13,7 @@ import PublicIcon from '@mui/icons-material/Public';
 import SchoolIcon from '@mui/icons-material/School';
 import HeroSlider from '../../components/HeroSlider';
 import PastEventSlider from '../../components/PastEventSlider';
+import { Link as RouterLink } from 'react-router-dom';
 
 import {
   BLUE,
@@ -182,7 +183,17 @@ const SPEAKERS = [
 const TIMELINE = [
   {
     date: 'July 31',
-    event: 'Calling for Abstracts',
+    event: (
+      <>
+        Calling for{' '}
+        <RouterLink
+          to="/programme"
+          style={{ color: 'inherit', textDecoration: 'underline' }}
+        >
+          Abstracts
+        </RouterLink>
+      </>
+    ),
     desc: 'Submissions are open through the online Microsoft Conference Management Toolkit (CMT) system.',
   },
   {
@@ -365,19 +376,20 @@ export default function HomePage() {
           </Button>
           <Button
             size="large"
-            onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
+            endIcon={<ArrowForwardIcon />}
+            component={RouterLink}
+            to="/programme"
             sx={{
-              borderColor: alpha(WHITE, 0.6),
+              background: BLUE,
               color: WHITE,
-              borderRadius: 50,
+              fontSize: '1.25rem',
               py: 1.5,
-              px: 3,
-              border: `1px solid ${alpha(WHITE, 0.6)}`,
-              '&:hover': { borderColor: WHITE, background: alpha(WHITE, 0.1) },
-              fontSize: '1rem',
+              px: 4,
+              borderRadius: 50,
+              '&:hover': { background: BLUE_DARK },
             }}
           >
-            Learn More
+            Call for Abstracts
           </Button>
         </Stack>
       </motion.div>
