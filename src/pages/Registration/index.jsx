@@ -4,6 +4,7 @@ import {
 } from '@mui/material';
 import { motion, useInView } from 'framer-motion';
 import DownloadIcon from '@mui/icons-material/Download';
+import OpenInNewIcon from '@mui/icons-material/OpenInNew';
 import DescriptionIcon from '@mui/icons-material/Description';
 
 import {
@@ -29,7 +30,7 @@ function AnimSection({ children, delay = 0, ...props }) {
 // Assumption: these are the 4 downloads most relevant to registering.
 // Swap file/label pairs below if you had different ones in mind.
 const REGISTRATION_DOWNLOADS = [
-  { label: 'Registration Form',              file: 'Registration_Form.pdf' },
+  { label: 'Registration Form',              url: 'https://forms.gle/zSm9FL3nBhUHtPv5A' },
   { label: 'Author Declaration Form (Word)', file: 'Author_Declaration_Form.docx' },
   { label: 'Author Declaration Form (PDF)',  file: 'Author_Declaration_Form.pdf' },
   { label: 'Camera Ready Submission Form',   file: 'Camera_Ready_Submission_Form.pdf' },
@@ -222,8 +223,10 @@ export default function Registration() {
                         <motion.div whileHover={{ x: 4 }} transition={{ duration: 0.2 }}>
                           <Box
                             component="a"
-                            href={`${import.meta.env.BASE_URL}download_files/${item.file}`}
-                            download
+                            href={item.url ?? `${import.meta.env.BASE_URL}download_files/${item.file}`}
+                            {...(item.url
+                              ? { target: '_blank', rel: 'noopener noreferrer' }
+                              : { download: true })}
                             sx={{
                               background: alpha(WHITE, 0.05),
                               textDecoration: 'none',
@@ -248,7 +251,10 @@ export default function Registration() {
                             <Typography sx={{ color: WHITE, fontWeight: 600, fontSize: '1.15rem', flex: 1 }}>
                               {item.label}
                             </Typography>
-                            <DownloadIcon sx={{ color: BLUE_LIGHT, fontSize: '1.05rem', flexShrink: 0 }} />
+                            {item.url
+                              ? <OpenInNewIcon sx={{ color: BLUE_LIGHT, fontSize: '1.05rem', flexShrink: 0 }} />
+                              : <DownloadIcon sx={{ color: BLUE_LIGHT, fontSize: '1.05rem', flexShrink: 0 }} />
+                            }
                           </Box>
                         </motion.div>
                       </AnimSection>
