@@ -64,7 +64,7 @@ const DOWNLOADS = [
   { label: 'CMT Instructions',               file: 'CMT_Instructions.pdf' },
   { label: 'Event Flyer',                    file: 'Event_Flyer.pdf' },
   { label: 'Program Book',                   file: 'Program_Book.pdf' },
-  { label: 'Registration Form',              file: 'Registration_Form.pdf' },
+  { label: 'Registration Form',              url: 'https://forms.gle/zSm9FL3nBhUHtPv5A' },
   { label: 'Sponsor Proposal',               file: 'Final Proposal.pdf' },
 ];
 
@@ -699,27 +699,32 @@ export default function Programme() {
               <Grid item xs={12} sm={6} md={4} key={item.label}>
                 <AnimSection delay={i * 0.05}>
                   <motion.div whileHover={{ y: -3 }} transition={{ duration: 0.2 }}>
-                    <Box 
-                    component="a"
-                    href={`${import.meta.env.BASE_URL}download_files/${item.file}`}
-                    download  
-                    sx={{
-                      background: alpha(WHITE, 0.05),
-                      textDecoration: 'none',
-                      border: `1px solid ${alpha(WHITE, 0.1)}`,
-                      borderRadius: 2.5, px: 3, py: 2,
-                      display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-                      cursor: 'pointer',
-                      transition: 'all 0.25s ease',
-                      '&:hover': {
-                        background: alpha(BLUE, 0.2),
-                        borderColor: alpha(BLUE_LIGHT, 0.4),
-                      },
-                    }}>
+                    <Box
+                      component="a"
+                      href={item.url ?? `${import.meta.env.BASE_URL}download_files/${item.file}`}
+                      {...(item.url
+                        ? { target: '_blank', rel: 'noopener noreferrer' }
+                        : { download: true })}
+                      sx={{
+                        background: alpha(WHITE, 0.05),
+                        textDecoration: 'none',
+                        border: `1px solid ${alpha(WHITE, 0.1)}`,
+                        borderRadius: 2.5, px: 3, py: 2,
+                        display: 'flex', alignItems: 'center', justifyContent: 'space-between',
+                        cursor: 'pointer',
+                        transition: 'all 0.25s ease',
+                        '&:hover': {
+                          background: alpha(BLUE, 0.2),
+                          borderColor: alpha(BLUE_LIGHT, 0.4),
+                        },
+                      }}>
                       <Typography sx={{ color: WHITE, fontWeight: 600, fontSize: '1.15rem' }}>
                         {item.label}
                       </Typography>
-                      <DownloadIcon sx={{ color: BLUE_LIGHT, fontSize: '1.1rem', flexShrink: 0, ml: 1 }} />
+                      {item.url
+                        ? <ArrowForwardIcon sx={{ color: BLUE_LIGHT, fontSize: '1.1rem', flexShrink: 0, ml: 1 }} />
+                        : <DownloadIcon sx={{ color: BLUE_LIGHT, fontSize: '1.1rem', flexShrink: 0, ml: 1 }} />
+                      }
                     </Box>
                   </motion.div>
                 </AnimSection>
