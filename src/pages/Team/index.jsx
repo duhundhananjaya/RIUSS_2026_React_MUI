@@ -20,7 +20,7 @@ function AnimSection({ children, delay = 0, ...props }) {
   );
 }
 
-/* ── Team Card ── */
+/* ── Team Card (light sections) ── */
 function TeamCard({ name, role, department, img, delay = 0, featured = false }) {
   return (
     <AnimSection delay={delay}>
@@ -100,6 +100,45 @@ function TeamCard({ name, role, department, img, delay = 0, featured = false }) 
   );
 }
 
+/* ── Dark Person Card (dark sections: Advisory Board) ── */
+function DarkPersonCard({ name, subtitle, img, delay = 0 }) {
+  return (
+    <AnimSection delay={delay}>
+      <motion.div whileHover={{ y: -6 }} transition={{ duration: 0.25 }}>
+        <Box sx={{
+          background: alpha(WHITE, 0.05),
+          border: `1.5px solid ${alpha(WHITE, 0.1)}`,
+          borderRadius: 4, p: 3, textAlign: 'center',
+          transition: 'all 0.3s ease',
+          height: '100%',
+          '&:hover': {
+            background: alpha(WHITE, 0.09),
+            borderColor: alpha(BLUE_LIGHT, 0.4),
+            boxShadow: `0 16px 40px ${alpha(BLUE, 0.35)}`,
+          },
+        }}>
+          <Box sx={{
+            width: { xs: 80, sm: 160 }, height: { xs: 80, sm: 160 }, borderRadius: '50%', mx: 'auto', mb: 2,
+            border: `3px solid ${alpha(BLUE_LIGHT, 0.4)}`,
+            overflow: 'hidden',
+          }}>
+            <Box component="img" src={img} alt={name}
+              sx={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }} />
+          </Box>
+          <Typography sx={{ fontWeight: 700, fontSize: '1.15rem', color: WHITE, mb: 0.5, lineHeight: 1.3 }}>
+            {name}
+          </Typography>
+          {subtitle && (
+            <Typography sx={{ color: BLUE_LIGHT, fontSize: '0.8rem', fontWeight: 600 }}>
+              {subtitle}
+            </Typography>
+          )}
+        </Box>
+      </motion.div>
+    </AnimSection>
+  );
+}
+
 /* ── Section Header ── */
 function SectionHeader({ overline, title, subtitle, light = false }) {
   return (
@@ -131,30 +170,30 @@ function SectionHeader({ overline, title, subtitle, light = false }) {
   );
 }
 
-/* ── Sub-section label (for tiers within Team Members) ── */
-function SubHeader({ label }) {
+/* ── Sub-section label (for tiers within a section) ── */
+function SubHeader({ label, light = false }) {
+  const lineColor = light ? alpha(WHITE, 0.3) : alpha(BLUE, 0.25);
   return (
     <AnimSection>
       <Stack direction="row" alignItems="center" justifyContent="center" spacing={2} sx={{ mb: 3 }}>
-        <Box sx={{ flex: 1, maxWidth: 80, height: '1px', background: alpha(BLUE, 0.25) }} />
+        <Box sx={{ flex: 1, maxWidth: 80, height: '1px', background: lineColor }} />
         <Typography sx={{
-          color: BLUE, fontWeight: 700, fontSize: '1rem',
+          color: light ? BLUE_LIGHT : BLUE, fontWeight: 700, fontSize: '1rem',
           letterSpacing: '0.15em', textTransform: 'uppercase',
           whiteSpace: 'nowrap',
         }}>
           {label}
         </Typography>
-        <Box sx={{ flex: 1, maxWidth: 80, height: '1px', background: alpha(BLUE, 0.25) }} />
+        <Box sx={{ flex: 1, maxWidth: 80, height: '1px', background: lineColor }} />
       </Stack>
     </AnimSection>
   );
 }
 
 /* ── Data ──────────────────────────────────────
-   Team Members is now split into three tiers: Chairperson, Secretary,
-   and Committee Members. Everyone who isn't Chairperson or Secretary
-   (VP, Treasurer, Media Co-ordinator, Junior Co-ordinators, existing
-   committee members) falls under Committee Members. */
+   Team Members tiers: Chairperson, Treasurer, President, Secretary,
+   Media Coordinator. Committee Members have been moved to the
+   Advisory Board section below. */
 const CHAIRPERSON = [
   { name: 'Dr. E. J. K. P. Nandani', role: 'Chairperson', department: '', img: `${import.meta.env.BASE_URL}images/advisory/E. J. K. P. Nandani (Dr.).png` }
 ];
@@ -172,7 +211,7 @@ const PRESIDENT = [
 ];
 
 const SECRETARY = [
-  { name: 'M. D. K. Oshini Nimeshadhi',           role: 'Secretary',           department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/M.D.K.Oshini Nimeshadhi Secretary.jpg`},
+  { name: 'M. D. K. Oshini Nimeshadi',           role: 'Secretary',           department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/M.D.K.Oshini Nimeshadhi Secretary.jpg`},
   { name: 'L. T. B. S. Thambugala',               role: 'Secretary',           department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/L.T.B.S. Thambugala Secretary.jpeg`},
 ];
 
@@ -192,11 +231,11 @@ const COMMITTEE = [
 ];
 
 const ADVISORY = [
-  { name: 'Mr. A. V. Ravindu Hansana',   role: 'Advisory Board',  department: '', img: `${import.meta.env.BASE_URL}images/advisory/A. V. Ravindu Hansana (Mr.).png`},
+  { name: 'Mr. A. V. Ravindu Hansana',   role: 'Advisory Board',  department: 'Department of Mathematics', img: `${import.meta.env.BASE_URL}images/advisory/A. V. Ravindu Hansana (Mr.).png`},
   { name: 'Dr. C. N. Ratnaweera',        role: 'Advisory Board',  department: 'Department of Chemistry', img: `${import.meta.env.BASE_URL}images/advisory/C. N. Ratnaweera (Dr.).jpg`},
   { name: 'Mr. K.R. Wijeweera',          role: 'Advisory Board',  department: 'Department of Computer Science', img: `${import.meta.env.BASE_URL}images/advisory/K.R. Wijeweera (Mr.).jpg`},
   { name: 'Mr. K. A. S. Lakshan',    role: 'Advisory Board',  department: 'Department of Physics', img: `${import.meta.env.BASE_URL}images/advisory/Mr. K. A. S. Lakshan.jpg`},
-  { name: 'Dr. S.M.B.C. SAMARAKOON',     role: 'Advisory Board',  department: '', img: `${import.meta.env.BASE_URL}images/advisory/S.M.B.C. SAMARAKOON (Dr.).jpg`},
+  { name: 'Dr. S.M.B.C. SAMARAKOON',     role: 'Advisory Board',  department: 'Department of Botany', img: `${import.meta.env.BASE_URL}images/advisory/S.M.B.C. SAMARAKOON (Dr.).jpg`},
   { name: 'Dr. W. K. K. D. Siriwardana', role: 'Advisory Board',  department: 'Department of Chemistry', img: `${import.meta.env.BASE_URL}images/advisory/W. K. K. D. Siriwardana (Dr.).jpg`},
 ];
 
@@ -206,6 +245,7 @@ const EDITORIAL = [
   { name: 'H. D. M. K. M. Disanayaka', role: 'Junior Editor',   department: '',  img: `${import.meta.env.BASE_URL}images/editorial/H.D.M.K.M.Disanayaka Junior editor Botany Department.jpeg`},
   { name: 'L. D. D. Dewmini Perera',   role: 'Junior Editor',   department: '',  img: `${import.meta.env.BASE_URL}images/editorial/L.D.D. Dewmini Perera               Junior Editor (Physical Science).jpeg`},
   { name: 'M. M. K. Saara',            role: 'Junior Editor',   department: '',  img: `${import.meta.env.BASE_URL}images/editorial/M.M.K.Saara Junior Editor (Zoology ).jpg`},
+  { name: 'V. T. Eranda',            role: 'Junior Editor',   department: '',  img: `${import.meta.env.BASE_URL}images/editorial/V.T.Eranda.jpg`},
   { name: 'D. P. A. Rashini Perera',   role: 'Editorial Board', department: '',  img: `${import.meta.env.BASE_URL}images/editorial/D.P.A. Rashini Perera CS.jpeg`},
   { name: 'K. M. H. KUMARADASA',       role: 'Editorial Board', department: '',  img: `${import.meta.env.BASE_URL}images/editorial/K.M.H.KUMARADASA Physics.jpg`},
   { name: 'N. G. D. M. Karunarathna',  role: 'Editorial Board', department: '',  img: `${import.meta.env.BASE_URL}images/editorial/N.G.D.M.Karunarathna (Bio Science).jpg`},
@@ -344,25 +384,14 @@ export default function Team() {
               ))}
             </Grid>
           </Box>
+
           {/* Media Coordinator */}
-          <Box sx={{ mb: { xs: 6, md: 8 } }}>
+          <Box>
             <SubHeader label="Media Coordinator" />
             <Grid container spacing={3} justifyContent="center">
               {MEDIA_COORDINATOR.map(({ name, role, department, img }, i) => (
                 <Grid item xs={8} sm={5} md={3} key={name}>
                   <TeamCard name={name} role={role} department={department} img={img} delay={i * 0.06} featured />
-                </Grid>
-              ))}
-            </Grid>
-          </Box>
-
-          {/* Committee Members */}
-          <Box>
-            <SubHeader label="Committee Members" />
-            <Grid container spacing={3} justifyContent="center">
-              {COMMITTEE.map(({ name, role, department, img }, i) => (
-                <Grid item xs={6} sm={4} md={3} key={name}>
-                  <TeamCard name={name} role={role} department={department} img={img} delay={i * 0.06} />
                 </Grid>
               ))}
             </Grid>
@@ -383,38 +412,27 @@ export default function Team() {
             light
           />
           <Grid container spacing={3} justifyContent="center">
-            {ADVISORY.map(({ name, role, department, img }, i) => (
+            {ADVISORY.map(({ name, department, img }, i) => (
               <Grid item xs={6} sm={4} md={3} key={name}>
-                <AnimSection delay={i * 0.08}>
-                  <motion.div whileHover={{ y: -6 }} transition={{ duration: 0.25 }}>
-                    <Box sx={{
-                      background: alpha(WHITE, 0.05),
-                      border: `1.5px solid ${alpha(WHITE, 0.1)}`,
-                      borderRadius: 4, p: 3, textAlign: 'center',
-                      transition: 'all 0.3s ease',
-                      '&:hover': {
-                        background: alpha(WHITE, 0.09),
-                        borderColor: alpha(BLUE_LIGHT, 0.4),
-                        boxShadow: `0 16px 40px ${alpha(BLUE, 0.35)}`,
-                      },
-                    }}>
-                      <Box sx={{
-                        width: { xs: 80, sm: 160 }, height: { xs: 80, sm: 160 }, borderRadius: '50%', mx: 'auto', mb: 2,
-                        border: `3px solid ${alpha(BLUE_LIGHT, 0.4)}`,
-                        overflow: 'hidden',
-                      }}>
-                        <Box component="img" src={img} alt={name}
-                          sx={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }} />
-                      </Box>
-                      <Typography sx={{ fontWeight: 700, fontSize: '1.15rem', color: WHITE, mb: 0.5, lineHeight: 1.3 }}>
-                        {name}
-                      </Typography>
-                      <Typography sx={{ color: BLUE_LIGHT, fontSize: '0.75rem', fontWeight: 600 }}>
-                        {department}
-                      </Typography>
-                    </Box>
-                  </motion.div>
-                </AnimSection>
+                <DarkPersonCard name={name} subtitle={department} img={img} delay={i * 0.08} />
+              </Grid>
+            ))}
+          </Grid>
+        </Container>
+      </Box>
+
+      {/* ── COMMITTEE MEMBERS (independent, white cards) ── */}
+      <Box sx={{ py: { xs: 8, md: 12 }, background: '#f4f6fb' }}>
+        <Container maxWidth="xl">
+          <SectionHeader
+            overline="Organizing Team"
+            title="Committee Members"
+            subtitle="The student committee driving the planning and coordination of RIUSS"
+          />
+          <Grid container spacing={3} justifyContent="center">
+            {COMMITTEE.map(({ name, role, department, img }, i) => (
+              <Grid item xs={6} sm={4} md={3} key={name}>
+                <TeamCard name={name} role={role} department={department} img={img} delay={i * 0.06} />
               </Grid>
             ))}
           </Grid>
