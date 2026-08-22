@@ -219,6 +219,10 @@ const MEDIA_COORDINATOR = [
   { name: 'K. R. T. Uthsara',                     role: 'Media Co-ordinator',  department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.R.T.Uthsara media_coordinator.jpg`},
 ];
 
+const CMT_COORDINATOR = [
+  { name: 'Dr. W.G. Dilan Chathuranga',                     role: 'CMT Co-ordinator',  department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/Dr. W.G. Dilan Chathuranga.jpg`},
+];
+
 const COMMITTEE = [
   { name: 'I. D. Dasun Sandaruwan Weerawardhana', role: 'Junior Co-ordinator', department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/I.D.Dasun Sandaruwan Weerawardhana Junior Coordinator (L3-Bio).jpg`},
   { name: 'K. L. S. A. Amarasekara',              role: 'Junior Co-ordinator', department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.L.S.A.Amarasekara Junior Coordinator .jpeg`},
@@ -390,6 +394,17 @@ export default function Team() {
             <SubHeader label="Media Coordinator" />
             <Grid container spacing={3} justifyContent="center">
               {MEDIA_COORDINATOR.map(({ name, role, department, img }, i) => (
+                <Grid item xs={8} sm={5} md={3} key={name}>
+                  <TeamCard name={name} role={role} department={department} img={img} delay={i * 0.06} featured />
+                </Grid>
+              ))}
+            </Grid>
+          </Box>
+          {/* CMT Coordinator */}
+          <Box sx={{ mb: { xs: 8, md: 10 } }}>
+            <SubHeader label="CMT Coordinator" />
+            <Grid container spacing={3} justifyContent="center">
+              {CMT_COORDINATOR.map(({ name, role, department, img }, i) => (
                 <Grid item xs={8} sm={5} md={3} key={name}>
                   <TeamCard name={name} role={role} department={department} img={img} delay={i * 0.06} featured />
                 </Grid>
