@@ -13,6 +13,7 @@ import PublicIcon from '@mui/icons-material/Public';
 import SchoolIcon from '@mui/icons-material/School';
 import HeroSlider from '../../components/HeroSlider';
 import PastEventSlider from '../../components/PastEventSlider';
+import { Link as RouterLink } from 'react-router-dom';
 
 import {
   BLUE,
@@ -209,7 +210,17 @@ const SPEAKERS = [
 const TIMELINE = [
   {
     date: 'July 31',
-    event: 'Calling for Abstracts',
+    event: (
+      <>
+        Calling for{' '}
+        <RouterLink
+          to="/programme"
+          style={{ color: 'inherit', textDecoration: 'underline' }}
+        >
+          Abstracts
+        </RouterLink>
+      </>
+    ),
     desc: 'Submissions are open through the online Microsoft Conference Management Toolkit (CMT) system.',
   },
   {
@@ -302,6 +313,80 @@ export default function HomePage() {
                 RIUSS 2026
               </Typography>
             </motion.div>
+
+          <Box sx={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 1,
+            background: alpha('#fff', 0.12),
+            backdropFilter: 'blur(10px)',
+            borderRadius: 50,
+            px: 2.5,
+            py: 1.3,
+          }}>
+            <PlaceIcon sx={{ fontSize: '1rem', color: BLUE_LIGHT }} />
+            <Typography sx={{ color: WHITE, fontSize: '1rem', fontWeight: 500 }}>
+              Faculty of Science, University of Ruhuna
+            </Typography>
+          </Box>
+        </Stack>
+      </motion.div>
+
+      <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.65}>
+        <Typography sx={{
+          color: alpha(WHITE, 0.8),
+          fontSize: { xs: '0.95rem', md: '1.25rem' },
+          fontStyle: 'italic',
+          mb: 5,
+          lineHeight: 1.7,
+          maxWidth: 580,
+        }}>
+          "Empowering Future Scientists Through Research"
+        </Typography>
+      </motion.div>
+
+      <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.75}>
+        <Stack direction="row" spacing={2} flexWrap="wrap" gap={1}>
+          <Button
+            size="large"
+            endIcon={<ArrowForwardIcon />}
+            href="https://cmt3.research.microsoft.com/RIUSS2026"
+            target="_blank"
+            sx={{
+              background: BLUE,
+              color: WHITE,
+              fontSize: '1.25rem',
+              py: 1.5,
+              px: 4,
+              borderRadius: 50,
+              '&:hover': { background: BLUE_DARK },
+            }}
+          >
+            Register Now
+          </Button>
+          <Button
+            size="large"
+            endIcon={<ArrowForwardIcon />}
+            component={RouterLink}
+            to="/programme"
+            sx={{
+              background: BLUE,
+              color: WHITE,
+              fontSize: '1.25rem',
+              py: 1.5,
+              px: 4,
+              borderRadius: 50,
+              '&:hover': { background: BLUE_DARK },
+            }}
+          >
+            Call for Abstracts
+          </Button>
+        </Stack>
+      </motion.div>
+    </Box>
+  </Container>
+</Box>
+
 
             <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.45}>
               <Typography sx={{
