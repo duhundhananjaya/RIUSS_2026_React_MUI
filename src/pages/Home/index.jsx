@@ -20,7 +20,7 @@ import {
   BLUE_LIGHT,
   WHITE,
   DARK_BG,
-  PURPLE_BG, 
+  PURPLE_BG,
   BLUE_MID
 } from '../../theme/theme.js';
 
@@ -103,12 +103,31 @@ function CountBlock({ value, label }) {
   }, [value]);
 
   return (
-    <Box sx={{ textAlign: 'center', minWidth: { xs: 64, sm: 88 } }}>
+    <Box sx={{ textAlign: 'center', minWidth: { xs: 60, sm: 84 } }}>
       <Box sx={{
-        background: 'rgba(0,0,0,0.35)',
-        backdropFilter: 'blur(8px)',
-        borderRadius: 2, px: { xs: 1.5, sm: 2.5 }, py: { xs: 1, sm: 1.5 },
+        position: 'relative',
+        background: `linear-gradient(160deg, ${alpha(BLUE, 0.55)} 0%, rgba(0,0,0,0.55) 100%)`,
+        backdropFilter: 'blur(14px)',
+        border: `1.5px solid ${alpha(BLUE_LIGHT, 0.45)}`,
+        borderRadius: 3,
+        px: { xs: 1.5, sm: 2.5 },
+        py: { xs: 1, sm: 1.5 },
         mb: 1,
+        boxShadow: `0 12px 40px ${alpha(BLUE, 0.45)}, inset 0 1px 0 ${alpha(WHITE, 0.25)}`,
+        overflow: 'hidden',
+        transition: 'transform 0.3s ease, box-shadow 0.3s ease',
+        '&:hover': {
+          transform: 'translateY(-4px)',
+          boxShadow: `0 18px 50px ${alpha(BLUE, 0.6)}, inset 0 1px 0 ${alpha(WHITE, 0.3)}`,
+        },
+        // subtle sheen across the top half of the tile
+        '&::before': {
+          content: '""',
+          position: 'absolute',
+          top: 0, left: 0, right: 0, height: '50%',
+          background: `linear-gradient(${alpha(WHITE, 0.16)}, transparent)`,
+          pointerEvents: 'none',
+        },
       }}>
         <AnimatePresence mode="wait">
           <motion.div
@@ -120,9 +139,13 @@ function CountBlock({ value, label }) {
             style={{ transformOrigin: 'center top' }}
           >
             <Typography sx={{
+              fontFamily: 'Poppins, sans-serif',
               fontWeight: 900,
-              fontSize: { xs: '2rem', sm: '2.8rem' }, color: WHITE,
-              lineHeight: 1, letterSpacing: '-0.02em',
+              fontSize: { xs: '1.8rem', sm: '2.6rem' },
+              color: WHITE,
+              lineHeight: 1,
+              letterSpacing: '-0.02em',
+              textShadow: `0 4px 24px ${alpha(BLUE_LIGHT, 0.8)}`,
             }}>
               {String(prev).padStart(2, '0')}
             </Typography>
@@ -130,8 +153,11 @@ function CountBlock({ value, label }) {
         </AnimatePresence>
       </Box>
       <Typography sx={{
-        fontSize: '0.7rem', fontWeight: 600, letterSpacing: '0.15em',
-        textTransform: 'uppercase', color: alpha(WHITE, 0.75),
+        fontSize: '0.68rem',
+        fontWeight: 700,
+        letterSpacing: '0.15em',
+        textTransform: 'uppercase',
+        color: alpha(WHITE, 0.9),
       }}>
         {label}
       </Typography>
@@ -219,198 +245,227 @@ export default function HomePage() {
 
       {/* ── HERO ──────────────────────────────────── */}
       <Box
-  id="hero"
-  sx={{
-    position: 'relative',
-    minHeight: '100vh',
-    display: 'flex',
-    flexDirection: 'column',
-    overflow: 'hidden',
-  }}
->
-  <HeroSlider />
+        id="hero"
+        sx={{
+          position: 'relative',
+          minHeight: '100vh',
+          display: 'flex',
+          flexDirection: 'column',
+          overflow: 'hidden',
+        }}
+      >
+        <HeroSlider />
 
-  <Container
-    maxWidth="xl"
-    sx={{
-      position: 'relative',
-      zIndex: 2,
-      pt: { xs: 16, md: 22 },
-      pb: { xs: 12, md: 16 },
-      flexGrow: 1,
-      display: 'flex',
-      alignItems: 'center',
-    }}
-  >
-    <Box sx={{ maxWidth: { xs: '100%', md: 700 } }}>
-
-      {/* RIUSS 2026 — the hero highlight, large */}
-      <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.2}>
-        <Typography
-          variant="h1"
+        {/* Main hero content (grows to fill space so countdown sits at the bottom) */}
+        <Container
+          maxWidth="xl"
           sx={{
-            display: 'inline-block',
-            fontFamily: 'Poppins, sans-serif',
-            fontSize: { xs: '3.4rem', sm: '4.2rem', md: '6rem', lg: '6rem' },
-            color: WHITE,
-            lineHeight: 0.95,
-            mb: 3,
-            fontWeight: 900,
-            letterSpacing: '0.01em',
-            background: `Transparent linear-gradient(135deg, ${BLUE}, ${BLUE_DARK})`,
-            px: { xs: 2, md: 3 },
-            py: { xs: 0.5, md: 1 },
-            borderRadius: 2,
-            boxShadow: `0 8px 30px ${alpha(BLUE, 0.55)}`,
+            position: 'relative',
+            zIndex: 2,
+            pt: { xs: 16, md: 22 },
+            pb: { xs: 10, md: 14 },
+            flexGrow: 1,
+            display: 'flex',
+            alignItems: 'center',
           }}
         >
-          RIUSS 2026
-        </Typography>
-      </motion.div>
-
-      {/* Subtitle group — smaller, clean */}
-      {/*<motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.35}>
-        <Typography sx={{
-          fontSize: { xs: '1.15rem', sm: '1.4rem', md: '1.8rem' },
-          color: WHITE,
-          lineHeight: 1.3,
-          mb: 0.5,
-          fontWeight: 700,
-          letterSpacing: '0.04em',
-        }}>
-          RUHUNA INTERNATIONAL
-        </Typography>
-      </motion.div>*/}
-
-      <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.45}>
-        <Typography sx={{
-          fontWeight: 500,
-          fontSize: { xs: '0.85rem', sm: '0.95rem', md: '1.1rem' },
-          letterSpacing: { xs: '0.06em', md: '0.1em' },
-          textTransform: 'uppercase',
-          color: alpha(WHITE, 0.75),
-          mb: 4,
-        }}>
-          2 nd Ruhuna International Undergraduate Science Symposium
-        </Typography>
-      </motion.div>
-
-      {/* Date highlight + venue */}
-      <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.55}>
-        <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2} flexWrap="wrap" sx={{ mb: 4 }}>
           <Box sx={{
+            width: '100%',
             display: 'flex',
-            alignItems: 'center',
-            gap: 1,
-            background: `linear-gradient(135deg, ${BLUE}, ${BLUE_DARK})`,
-            border: `1px solid ${alpha(BLUE_LIGHT, 0.5)}`,
-            boxShadow: `0 4px 18px ${alpha(BLUE, 0.5)}`,
-            borderRadius: 50,
-            px: 2.5,
-            py: 1.3,
+            flexDirection: { xs: 'column', lg: 'row' },
+            alignItems: { xs: 'flex-start', lg: 'flex-end' },
+            justifyContent: 'space-between',
+            gap: { xs: 5, lg: 4 },
           }}>
-            <CalendarTodayIcon sx={{ fontSize: '1.2rem', color: WHITE }} />
-            <Typography sx={{ color: WHITE, fontSize: '1.1rem', fontWeight: 800, letterSpacing: '0.02em' }}>
-              04th November 2026
-            </Typography>
-          </Box>
+            <Box sx={{ maxWidth: { xs: '100%', lg: 700 } }}>
 
-          <Box sx={{
-            display: 'flex',
-            alignItems: 'center',
-            gap: 1,
-            background: alpha('#fff', 0.12),
-            backdropFilter: 'blur(10px)',
-            borderRadius: 50,
-            px: 2.5,
-            py: 1.3,
-          }}>
-            <PlaceIcon sx={{ fontSize: '1rem', color: BLUE_LIGHT }} />
-            <Typography sx={{ color: WHITE, fontSize: '1rem', fontWeight: 500 }}>
-              Faculty of Science, University of Ruhuna
-            </Typography>
-          </Box>
-        </Stack>
-      </motion.div>
+            {/* RIUSS 2026 — the hero highlight, large */}
+            <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.2}>
+              <Typography
+                variant="h1"
+                sx={{
+                  display: 'inline-block',
+                  fontFamily: 'Poppins, sans-serif',
+                  fontSize: { xs: '3.4rem', sm: '4.2rem', md: '6rem', lg: '6rem' },
+                  color: WHITE,
+                  lineHeight: 0.95,
+                  mb: 3,
+                  fontWeight: 900,
+                  letterSpacing: '0.01em',
+                  background: `Transparent linear-gradient(135deg, ${BLUE}, ${BLUE_DARK})`,
+                  px: { xs: 2, md: 3 },
+                  py: { xs: 0.5, md: 1 },
+                  borderRadius: 2,
+                  boxShadow: `0 8px 30px ${alpha(BLUE, 0.55)}`,
+                }}
+              >
+                RIUSS 2026
+              </Typography>
+            </motion.div>
 
-      <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.65}>
-        <Typography sx={{
-          color: alpha(WHITE, 0.8),
-          fontSize: { xs: '0.95rem', md: '1.25rem' },
-          fontStyle: 'italic',
-          mb: 5,
-          lineHeight: 1.7,
-          maxWidth: 580,
-        }}>
-          "Empowering Future Scientists Through Research"
-        </Typography>
-      </motion.div>
+            <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.45}>
+              <Typography sx={{
+                fontWeight: 500,
+                fontSize: { xs: '0.85rem', sm: '0.95rem', md: '1.1rem' },
+                letterSpacing: { xs: '0.06em', md: '0.1em' },
+                textTransform: 'uppercase',
+                color: alpha(WHITE, 0.75),
+                mb: 4,
+              }}>
+                2 nd Ruhuna International Undergraduate Science Symposium
+              </Typography>
+            </motion.div>
 
-      <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.75}>
-        <Stack direction="row" spacing={2} flexWrap="wrap" gap={1}>
-          <Button
-            size="large"
-            endIcon={<ArrowForwardIcon />}
-            href="https://cmt3.research.microsoft.com/RIUSS2026"
-            target="_blank"
-            sx={{
-              background: BLUE,
-              color: WHITE,
-              fontSize: '1.25rem',
-              py: 1.5,
-              px: 4,
-              borderRadius: 50,
-              '&:hover': { background: BLUE_DARK },
-            }}
-          >
-            Register Now
-          </Button>
-          <Button
-            size="large"
-            onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
-            sx={{
-              borderColor: alpha(WHITE, 0.6),
-              color: WHITE,
-              borderRadius: 50,
-              py: 1.5,
-              px: 3,
-              border: `1px solid ${alpha(WHITE, 0.6)}`,
-              '&:hover': { borderColor: WHITE, background: alpha(WHITE, 0.1) },
-              fontSize: '1rem',
-            }}
-          >
-            Learn More
-          </Button>
-        </Stack>
-      </motion.div>
-    </Box>
-  </Container>
-</Box>
-
-      {/* ── COUNTDOWN ─────────────────────────────── */}
-      <Box sx={{
-        background: `linear-gradient(135deg, ${PURPLE_BG} 0%, ${BLUE} 60%, ${BLUE_DARK} 100%)`,
-        py: { xs: 5, md: 6 },
-      }}>
-        <Container maxWidth="lg">
-          <AnimSection>
-            <Grid container spacing={4} alignItems="center">
-              <Grid item xs={12} md={6}>
-                <Typography variant="h3" sx={{
-                  color: WHITE, mb: 0.5, fontSize: { xs: '1.6rem', md: '2rem' },
-                  fontWeight: 700, textAlign: { xs: 'center', md: 'left' },
+            {/* Date highlight + venue */}
+            <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.55}>
+              <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2} flexWrap="wrap" sx={{ mb: 4 }}>
+                <Box sx={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: 1,
+                  background: `linear-gradient(135deg, ${BLUE}, ${BLUE_DARK})`,
+                  border: `1px solid ${alpha(BLUE_LIGHT, 0.5)}`,
+                  boxShadow: `0 4px 18px ${alpha(BLUE, 0.5)}`,
+                  borderRadius: 50,
+                  px: 2.5,
+                  py: 1.3,
                 }}>
-                  Event Starts In
-                </Typography>
-                <Typography sx={{
-                  color: alpha(WHITE, 0.75), fontSize: '1.15rem',
-                  textAlign: { xs: 'center', md: 'left' },
+                  <CalendarTodayIcon sx={{ fontSize: '1.2rem', color: WHITE }} />
+                  <Typography sx={{ color: WHITE, fontSize: '1.1rem', fontWeight: 800, letterSpacing: '0.02em' }}>
+                    04th November 2026
+                  </Typography>
+                </Box>
+
+                <Box sx={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: 1,
+                  background: alpha('#fff', 0.12),
+                  backdropFilter: 'blur(10px)',
+                  borderRadius: 50,
+                  px: 2.5,
+                  py: 1.3,
                 }}>
-                  Next Stop: Symposium Day - 04th November 2026
-                </Typography>
-              </Grid>
-              <Grid item xs={12} md={6}>
-                <Stack direction="row" spacing={{ xs: 1.5, sm: 3 }} justifyContent={{ xs: 'center', md: 'flex-end' }}>
+                  <PlaceIcon sx={{ fontSize: '1rem', color: BLUE_LIGHT }} />
+                  <Typography sx={{ color: WHITE, fontSize: '1rem', fontWeight: 500 }}>
+                    Faculty of Science, University of Ruhuna
+                  </Typography>
+                </Box>
+              </Stack>
+            </motion.div>
+
+            <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.65}>
+              <Typography sx={{
+                color: alpha(WHITE, 0.8),
+                fontSize: { xs: '0.95rem', md: '1.25rem' },
+                fontStyle: 'italic',
+                mb: 5,
+                lineHeight: 1.7,
+                maxWidth: 580,
+              }}>
+                "Empowering Future Scientists Through Research"
+              </Typography>
+            </motion.div>
+
+            <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.75}>
+              <Stack direction="row" spacing={2} flexWrap="wrap" gap={1}>
+                <Button
+                  size="large"
+                  endIcon={<ArrowForwardIcon />}
+                  href="https://cmt3.research.microsoft.com/RIUSS2026"
+                  target="_blank"
+                  sx={{
+                    background: BLUE,
+                    color: WHITE,
+                    fontSize: '1.25rem',
+                    py: 1.5,
+                    px: 4,
+                    borderRadius: 50,
+                    '&:hover': { background: BLUE_DARK },
+                  }}
+                >
+                  Register Now
+                </Button>
+                <Button
+                  size="large"
+                  onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
+                  sx={{
+                    borderColor: alpha(WHITE, 0.6),
+                    color: WHITE,
+                    borderRadius: 50,
+                    py: 1.5,
+                    px: 3,
+                    border: `1px solid ${alpha(WHITE, 0.6)}`,
+                    '&:hover': { borderColor: WHITE, background: alpha(WHITE, 0.1) },
+                    fontSize: '1rem',
+                  }}
+                >
+                  Learn More
+                </Button>
+              </Stack>
+            </motion.div>
+            </Box>
+
+            {/* ── COUNTDOWN — sits directly to the right of the hero buttons ── */}
+            <motion.div
+              initial="hidden"
+              animate="visible"
+              variants={fadeUp}
+              custom={0.9}
+              style={{ maxWidth: '100%' }}
+            >
+              <Box sx={{
+                position: 'relative',
+                borderRadius: 5,
+                px: { xs: 2.5, md: 3.5 },
+                py: { xs: 2.5, md: 2.5 },
+                background: `linear-gradient(120deg, ${alpha('#000', 0.5)} 0%, ${alpha(BLUE_DARK, 0.45)} 100%)`,
+                backdropFilter: 'blur(18px)',
+                border: `1px solid ${alpha(BLUE_LIGHT, 0.35)}`,
+                boxShadow: `0 24px 70px ${alpha('#000', 0.45)}`,
+                display: 'inline-flex',
+                width: 'auto',
+                flexDirection: 'column',
+                alignItems: { xs: 'flex-start', lg: 'center' },
+                gap: 2,
+                overflow: 'hidden',
+                // accent bar highlighting the panel
+                '&::before': {
+                  content: '""',
+                  position: 'absolute',
+                  top: 0, left: 0, right: 0, height: 4,
+                  background: `linear-gradient(90deg, ${BLUE_LIGHT}, ${BLUE}, ${BLUE_DARK})`,
+                },
+              }}>
+                {/* Label */}
+                <Box sx={{ textAlign: { xs: 'left', lg: 'center' } }}>
+                  <Typography sx={{
+                    color: BLUE_LIGHT,
+                    fontSize: { xs: '0.7rem', md: '0.78rem' },
+                    fontWeight: 800,
+                    letterSpacing: '0.25em',
+                    textTransform: 'uppercase',
+                    mb: 0.5,
+                  }}>
+                    Event Starts In
+                  </Typography>
+                  <Typography sx={{
+                    color: WHITE,
+                    fontSize: { xs: '1rem', md: '1.15rem' },
+                    fontWeight: 700,
+                    lineHeight: 1.3,
+                  }}>
+                    Symposium Day — 04th November 2026
+                  </Typography>
+                </Box>
+
+                {/* Timer blocks */}
+                <Stack
+                  direction="row"
+                  spacing={{ xs: 1.5, sm: 2 }}
+                  justifyContent="center"
+                  sx={{ flexShrink: 0 }}
+                >
                   {[
                     { value: countdown.days,    label: 'Days' },
                     { value: countdown.hours,   label: 'Hours' },
@@ -420,9 +475,9 @@ export default function HomePage() {
                     <CountBlock key={label} value={value} label={label} />
                   ))}
                 </Stack>
-              </Grid>
-            </Grid>
-          </AnimSection>
+              </Box>
+            </motion.div>
+          </Box>
         </Container>
       </Box>
 
@@ -438,16 +493,14 @@ export default function HomePage() {
                 }}>
                   About RIUSS 2026
                 </Typography>
-                
+
                 <Typography sx={{ color: '#444', lineHeight: 1.85, mb: 3, fontSize: '1.25rem' }}>
-                  The Faculty of Science, University of Ruhuna is proud to organize the 2nd Ruhuna International Undergraduate Science Symposium (RIUSS) 2026, a premier undergraduate science symposium dedicated to showcasing and promoting the research achievements of undergraduate students in science disciplines. 
+                  The Faculty of Science, University of Ruhuna is proud to organize the 2nd Ruhuna International Undergraduate Science Symposium (RIUSS) 2026, a premier undergraduate science symposium dedicated to showcasing and promoting the research achievements of undergraduate students in science disciplines.
                 </Typography>
                 <Typography sx={{ color: '#666', lineHeight: 1.85, mb: 4, fontSize: '1.25rem' }}>
                   Under the theme “Empowering Future Scientists Through Research”, RIUSS 2026 aims to empower young mind to purse meaningfully to scientific advancement.  The symposium is committed to nurturing young researchers by providing opportunities to develop their   knowledge, research skills, and professional networks while addressing contemporary scientific and global challenges
                 </Typography>
 
-                
-                
                 <Box>
                   <Typography sx={{
                     fontSize: '1.3rem', fontWeight: 700, letterSpacing: '0.18em',
@@ -485,7 +538,7 @@ export default function HomePage() {
                 }}>
                   <Box
                     component="img"
-                    src={`${import.meta.env.BASE_URL}images/about/3.jpeg`}  
+                    src={`${import.meta.env.BASE_URL}images/about/3.jpeg`}
                     alt="RIUSS 2026"
                     sx={{
                       width: '100%',
@@ -522,7 +575,7 @@ export default function HomePage() {
               }}>
                 Speakers
               </Typography>
-              
+
             </Box>
           </AnimSection>
 
@@ -833,7 +886,6 @@ export default function HomePage() {
           </Typography>
           <Typography sx={{
             color: '#191919',
-            fontSize: '1rem',
             fontSize: '0.9rem',
             lineHeight: 1.7,
             textAlign: 'center',
