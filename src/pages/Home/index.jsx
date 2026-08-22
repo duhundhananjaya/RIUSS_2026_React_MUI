@@ -142,12 +142,13 @@ function CountBlock({ value, label }) {
 
 /* ── Data ────────────────────────────────────── */
 const DISCIPLINES = [
-  { icon: <BiotechIcon />, label: 'Biological Sciences' },
-  { icon: <ScienceIcon />, label: 'Chemistry' },
-  { icon: <PublicIcon />, label: 'Earth Sciences' },
-  { icon: <ScienceIcon />, label: 'Physics' },
   { icon: <SchoolIcon />, label: 'Mathematics' },
+  { icon: <ScienceIcon />, label: 'Chemistry' },
+  { icon: <ScienceIcon />, label: 'Physics' },
   { icon: <BiotechIcon />, label: 'Computer Science' },
+  { icon: <BiotechIcon />, label: 'Biological Sciences' },
+
+  { icon: <PublicIcon />, label: 'Earth Sciences' },
 ];
 
 const STATS = [
@@ -444,7 +445,7 @@ export default function HomePage() {
             <Grid item xs={12} lg={6}>
               <AnimSection>
                 <Typography sx={{
-                  color: BLUE, fontWeight: 700, fontSize: '0.8rem',
+                  color: BLUE, fontWeight: 700, fontSize: '1.5rem',
                   letterSpacing: '0.2em', textTransform: 'uppercase', mb: 1.5,
                 }}>
                   About RIUSS 2026
@@ -461,7 +462,7 @@ export default function HomePage() {
                 
                 <Box>
                   <Typography sx={{
-                    fontSize: '0.72rem', fontWeight: 700, letterSpacing: '0.18em',
+                    fontSize: '1.3rem', fontWeight: 700, letterSpacing: '0.18em',
                     textTransform: 'uppercase', color: BLUE, mb: 1.5,
                   }}>
                     Research Disciplines
@@ -496,7 +497,7 @@ export default function HomePage() {
                 }}>
                   <Box
                     component="img"
-                    src={`${import.meta.env.BASE_URL}images/about/2.webp`}  
+                    src={`${import.meta.env.BASE_URL}images/about/3.jpeg`}  
                     alt="RIUSS 2026"
                     sx={{
                       width: '100%',
