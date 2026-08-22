@@ -61,7 +61,7 @@ const DOWNLOADS = [
   { label: 'Author Instructions',            file: 'Author_Instruction.pdf' },
   { label: 'Camera Ready Submission Form',   file: 'Camera_Ready_Submission_Form.pdf' },
   { label: 'Camera Ready Template',          file: 'Camera Ready Template.docx' },
-  { label: 'CMT Instructions',               file: 'CMT_Instructions.pdf' },
+  { label: 'CMT Instructions',               file: 'CMT instructions.pdf' },
   { label: 'Event Flyer',                    file: 'Event_Flyer.pdf' },
   { label: 'Program Book',                   file: 'Program_Book.pdf' },
   { label: 'Registration Form',              url: 'https://forms.gle/zSm9FL3nBhUHtPv5A' },
