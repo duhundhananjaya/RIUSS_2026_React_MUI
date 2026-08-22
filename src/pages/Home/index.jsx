@@ -221,6 +221,7 @@ const TIMELINE = [
         </RouterLink>
       </>
     ),
+    key: 'calling-for-abstracts',
     desc: 'Submissions are open through the online Microsoft Conference Management Toolkit (CMT) system.',
   },
   {
@@ -314,80 +315,6 @@ export default function HomePage() {
               </Typography>
             </motion.div>
 
-          <Box sx={{
-            display: 'flex',
-            alignItems: 'center',
-            gap: 1,
-            background: alpha('#fff', 0.12),
-            backdropFilter: 'blur(10px)',
-            borderRadius: 50,
-            px: 2.5,
-            py: 1.3,
-          }}>
-            <PlaceIcon sx={{ fontSize: '1rem', color: BLUE_LIGHT }} />
-            <Typography sx={{ color: WHITE, fontSize: '1rem', fontWeight: 500 }}>
-              Faculty of Science, University of Ruhuna
-            </Typography>
-          </Box>
-        </Stack>
-      </motion.div>
-
-      <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.65}>
-        <Typography sx={{
-          color: alpha(WHITE, 0.8),
-          fontSize: { xs: '0.95rem', md: '1.25rem' },
-          fontStyle: 'italic',
-          mb: 5,
-          lineHeight: 1.7,
-          maxWidth: 580,
-        }}>
-          "Empowering Future Scientists Through Research"
-        </Typography>
-      </motion.div>
-
-      <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.75}>
-        <Stack direction="row" spacing={2} flexWrap="wrap" gap={1}>
-          <Button
-            size="large"
-            endIcon={<ArrowForwardIcon />}
-            href="https://cmt3.research.microsoft.com/RIUSS2026"
-            target="_blank"
-            sx={{
-              background: BLUE,
-              color: WHITE,
-              fontSize: '1.25rem',
-              py: 1.5,
-              px: 4,
-              borderRadius: 50,
-              '&:hover': { background: BLUE_DARK },
-            }}
-          >
-            Register Now
-          </Button>
-          <Button
-            size="large"
-            endIcon={<ArrowForwardIcon />}
-            component={RouterLink}
-            to="/programme"
-            sx={{
-              background: BLUE,
-              color: WHITE,
-              fontSize: '1.25rem',
-              py: 1.5,
-              px: 4,
-              borderRadius: 50,
-              '&:hover': { background: BLUE_DARK },
-            }}
-          >
-            Call for Abstracts
-          </Button>
-        </Stack>
-      </motion.div>
-    </Box>
-  </Container>
-</Box>
-
-
             <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0.45}>
               <Typography sx={{
                 fontWeight: 500,
@@ -473,19 +400,20 @@ export default function HomePage() {
                 </Button>
                 <Button
                   size="large"
-                  onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
+                  endIcon={<ArrowForwardIcon />}
+                  component={RouterLink}
+                  to="/programme"
                   sx={{
-                    borderColor: alpha(WHITE, 0.6),
+                    background: BLUE,
                     color: WHITE,
-                    borderRadius: 50,
+                    fontSize: '1.25rem',
                     py: 1.5,
-                    px: 3,
-                    border: `1px solid ${alpha(WHITE, 0.6)}`,
-                    '&:hover': { borderColor: WHITE, background: alpha(WHITE, 0.1) },
-                    fontSize: '1rem',
+                    px: 4,
+                    borderRadius: 50,
+                    '&:hover': { background: BLUE_DARK },
                   }}
                 >
-                  Learn More
+                  Call for Abstracts
                 </Button>
               </Stack>
             </motion.div>
@@ -762,7 +690,7 @@ export default function HomePage() {
               borderRadius: 2,
             }} />
 
-            {TIMELINE.map(({ date, event, desc }, i) => {
+            {TIMELINE.map(({ date, event, desc, key }, i) => {
               const isLeft = i % 2 === 0;
               const isLast = i === TIMELINE.length - 1;
 
@@ -815,7 +743,7 @@ export default function HomePage() {
               );
 
               return (
-                <AnimSection key={event} delay={i * 0.1}>
+                <AnimSection key={key || date} delay={i * 0.1}>
                   <Box sx={{
                     display: 'flex',
                     alignItems: 'flex-start',
