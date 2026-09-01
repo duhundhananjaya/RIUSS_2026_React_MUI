@@ -136,8 +136,6 @@ const ACCORDION_SECTIONS = [
       <Stack>
         <BulletItem text="Open to all undergraduate students currently enrolled in a recognized university or higher education institution." />
         <BulletItem text="Students from all scientific disciplines are welcome to submit research abstracts." />
-        <BulletItem text="Each student may submit a maximum of two (02) abstracts as the primary author." />
-        <BulletItem text="Co-authorship with postgraduate students or academic staff is permitted, provided the presenting author is an undergraduate." />
         <BulletItem text="International undergraduate students are encouraged to participate." />
       </Stack>
     ),
@@ -173,12 +171,24 @@ const ACCORDION_SECTIONS = [
     title: 'Extended Abstract Guidelines',
     content: (
       <Stack>
-        <BulletItem text="Extended abstracts should be a maximum of four (04) pages including figures, tables, and references." />
-        <BulletItem text="Use the provided Extended Abstract Template available in the Downloads section." />
-        <BulletItem text="Font: Times New Roman, 12pt for body text, single column format." />
-        <BulletItem text="All figures and tables must be clearly labeled and referenced within the text." />
-        <BulletItem text="References should follow the APA 7th edition format." />
-        <BulletItem text="Plagiarism must be below 20% as checked by approved software." />
+        <Typography sx={{ color: '#555', fontSize: '1.25rem', lineHeight: 1.75, mb: 1.8 }}>
+          Following sections should be included in the EXTENDED ABSTRACT:
+        </Typography>
+        <BulletItem text="Title (Font: Times New Roman, 14, bold)" />
+        <BulletItem text="Abstract" />
+        <BulletItem text="Introduction (Font: Times New Roman, 12, line spacing 1.5)" />
+        <BulletItem text="Materials & Methods (Font: Times New Roman, 12, line spacing 1.5)" />
+        <BulletItem text="Results and Discussion (Font: Times New Roman, 12, line spacing 1.5)" />
+        <BulletItem text="Conclusions (as applicable): (Font: Times New Roman, 12, line spacing 1.5)" />
+        <BulletItem text="References: Maximum of 8 citations (Font: Times New Roman, 12, line spacing 1.5)" />
+        <Box sx={{
+          mt: 2, p: 2, background: alpha(BLUE, 0.06),
+          border: `1px solid ${alpha(BLUE, 0.2)}`, borderRadius: 2,
+        }}>
+          <Typography sx={{ color: BLUE, fontSize: '0.88rem', fontWeight: 700 }}>
+            For more details download the author instructions document from the bottom of the page.
+          </Typography>
+        </Box>
       </Stack>
     ),
   },
@@ -189,20 +199,23 @@ const ACCORDION_SECTIONS = [
         <Typography sx={{ fontWeight: 700, color: DARK_BG, fontSize: '0.9rem', mb: 1.5 }}>
           Oral Presentations
         </Typography>
-        <BulletItem text="Each oral presentation is allocated 12 minutes: 10 minutes for the presentation and 2 minutes for Q&A." />
-        <BulletItem text="Presentations must be in Microsoft PowerPoint (.pptx) format." />
-        <BulletItem text="Slides must be submitted to the organizing committee 48 hours before the event." />
-        <BulletItem text="Presenters must be present at least 15 minutes before their scheduled session." />
+        <BulletItem text="Presenters are required to be physically present for their oral presentations." />
+        <BulletItem text="Each session includes a 10-minute presentation followed by a 5-minute Q&A session." />
 
         <Divider sx={{ my: 2, borderColor: alpha(BLUE, 0.1) }} />
 
         <Typography sx={{ fontWeight: 700, color: DARK_BG, fontSize: '0.9rem', mb: 1.5 }}>
-          Poster Presentations
+          Poster Presentation
         </Typography>
-        <BulletItem text="Poster size: A0 (841 × 1189 mm), portrait orientation." />
-        <BulletItem text="Posters must be printed and brought to the venue on the day of the symposium." />
-        <BulletItem text="A 3-minute lightning talk may be required during the poster session." />
-        <BulletItem text="Posters will be evaluated by a panel of judges throughout the session." />
+        <BulletItem text="Posters must be digitally printed with dimensions of 27 inches (width) x 40 inches (height) and should be in portrait orientation." />
+        <BulletItem text="The reference number assigned by RIUSS must be displayed at the top-left corner of the poster." />
+        <BulletItem text="The heading should clearly present the title, author(s), and affiliation(s) as stated in the accepted abstract." />
+        <BulletItem text="The poster must include the following sections: Abstract, Introduction, Methodology, Results, Discussion/Conclusion, and References." />
+        <BulletItem text="Each section should have a clear title to allow easy navigation for viewers." />
+        <BulletItem text="Ensure the text is large enough to be read from a distance of 1 to 1.5 meters. Font sizes must be appropriate, and graphics should be enlarged as needed. If the text or visuals are unclear from the specified distance, it will be considered the author's responsibility." />
+        <BulletItem text="Use enlarged figures, graphs, or photographs to effectively present results. Avoid excessive use of tables, as they are less engaging for viewers." />
+        <BulletItem text="Each figure, graph, or diagram must include a detailed, explanatory title." />
+        <BulletItem text="Posters should be designed to be self-explanatory, enabling viewers to understand the content with minimal verbal explanation." />
       </Stack>
     ),
   },
@@ -210,14 +223,16 @@ const ACCORDION_SECTIONS = [
     title: 'Registration',
     content: (
       <Stack>
-        <BulletItem text="All presenters and participants must complete registration before November 04, 2026." />
-        <BulletItem text="Registration Fee — Local Attendees: LKR 750 | International Attendees: USD 5." />
-        <BulletItem text="Payment must be made via bank transfer or direct deposit to the University of Ruhuna account." />
-        <BulletItem text="Upload your payment slip/receipt to the registration form and bring it on the event day for verification." />
-        <BulletItem
-          text="All registered participants and presenters will receive a complimentary conference pack & Certificate."
-          highlight
-        />
+        <Typography sx={{ color: '#555', fontSize: '1.25rem', lineHeight: 1.75, mb: 1.8 }}>
+          Upon acceptance, participants should submit a duly completed Registration Form, Author Declaration Form (Camera Ready Submission), and Bank Receipt to confirm the payment of requested Registration Fees. (Bank details will be sent later).
+        </Typography>
+        <BulletItem text="Deadline for registration: October 20, 2025" />
+        <BulletItem text="Certification of the supervisor is a must in the author declaration form." />
+        <BulletItem text="Registration Fee" />
+        <Box sx={{ pl: 5, mt: -1 }}>
+          <BulletItem text="LKR 750.00 per participant (Local)" />
+          <BulletItem text="USD 5.00 per participant (International)" />
+        </Box>
       </Stack>
     ),
   },
@@ -225,15 +240,8 @@ const ACCORDION_SECTIONS = [
     title: 'Submissions',
     content: (
       <Stack>
-        <BulletItem text="All submissions must be made through the Microsoft CMT system." />
-        <BulletItem text="Create a free account at cmt3.research.microsoft.com before submitting." />
-        <BulletItem text="Ensure your abstract follows the provided template before submission." />
-        <BulletItem text="The submission portal opens July 31, 2026 and closes September 10, 2026." />
-        <BulletItem text="Late submissions will not be accepted under any circumstances." />
-        <BulletItem
-          text="Authors will be notified of acceptance by October 25, 2026."
-          highlight
-        />
+        <BulletItem text="All paper submissions are through the online via Microsoft Conference Management Toolkit (CMT) system." />
+        <BulletItem text="Download the instructions in the bottom of the page." />
       </Stack>
     ),
   },
