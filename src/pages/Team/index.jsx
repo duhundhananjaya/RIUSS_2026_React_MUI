@@ -250,10 +250,10 @@ const EDITORIAL = [
   { name: 'L. D. D. Dewmini Perera',   role: 'Junior Editor',   department: '',  img: `${import.meta.env.BASE_URL}images/editorial/L.D.D. Dewmini Perera               Junior Editor (Physical Science).jpeg`},
   { name: 'M. M. K. Saara',            role: 'Junior Editor',   department: '',  img: `${import.meta.env.BASE_URL}images/editorial/M.M.K.Saara Junior Editor (Zoology ).jpg`},
   { name: 'V. T. Eranda',            role: 'Junior Editor',   department: '',  img: `${import.meta.env.BASE_URL}images/editorial/V.T.Eranda.jpg`},
-  { name: 'D. P. A. Rashini Perera',   role: 'Editorial Board', department: '',  img: `${import.meta.env.BASE_URL}images/editorial/D.P.A. Rashini Perera CS.jpeg`},
-  { name: 'K. M. H. KUMARADASA',       role: 'Editorial Board', department: '',  img: `${import.meta.env.BASE_URL}images/editorial/K.M.H.KUMARADASA Physics.jpg`},
-  { name: 'N. G. D. M. Karunarathna',  role: 'Editorial Board', department: '',  img: `${import.meta.env.BASE_URL}images/editorial/N.G.D.M.Karunarathna (Bio Science).jpg`},
-  { name: 'R. P. D. Rajapaksha',       role: 'Editorial Board', department: '',  img: `${import.meta.env.BASE_URL}images/editorial/R.P.D.Rajapaksha Chemistry.jpg`},
+  { name: 'D. P. A. Rashini Perera',   role: 'Junior Editor', department: '',  img: `${import.meta.env.BASE_URL}images/editorial/D.P.A. Rashini Perera CS.jpeg`},
+  { name: 'K. M. H. KUMARADASA',       role: 'Junior Editor', department: '',  img: `${import.meta.env.BASE_URL}images/editorial/K.M.H.KUMARADASA Physics.jpg`},
+  { name: 'N. G. D. M. Karunarathna',  role: 'Junior Editor', department: '',  img: `${import.meta.env.BASE_URL}images/editorial/N.G.D.M.Karunarathna (Bio Science).jpg`},
+  { name: 'R. P. D. Rajapaksha',       role: 'Junior Editor', department: '',  img: `${import.meta.env.BASE_URL}images/editorial/R.P.D.Rajapaksha Chemistry.jpg`},
 ];
 
 const WEB_DEV = [

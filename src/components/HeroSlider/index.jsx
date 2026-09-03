@@ -12,14 +12,7 @@ const HERO_SLIDES = [
     url: `${import.meta.env.BASE_URL}images/hero/2.jpg`,
     alt: 'Science Faculty',
   },
-  {
-    url: `${import.meta.env.BASE_URL}images/hero/3.jpg`,
-    alt: 'University Building',
-  },
-  {
-    url: `${import.meta.env.BASE_URL}images/hero/4.jpeg`,
-    alt: 'Research Lab',
-  },
+
 ];
 
 const AUTO_INTERVAL = 5000;
