@@ -226,7 +226,7 @@ const ACCORDION_SECTIONS = [
         <Typography sx={{ color: '#555', fontSize: '1.25rem', lineHeight: 1.75, mb: 1.8 }}>
           Upon acceptance, participants should submit a duly completed Registration Form, Author Declaration Form (Camera Ready Submission), and Bank Receipt to confirm the payment of requested Registration Fees. (Bank details will be sent later).
         </Typography>
-        <BulletItem text="Deadline for registration: October 20, 2025" />
+        <BulletItem text="Deadline for registration: September 10, 2026" />
         <BulletItem text="Certification of the supervisor is a must in the author declaration form." />
         <BulletItem text="Registration Fee" />
         <Box sx={{ pl: 5, mt: -1 }}>
@@ -257,7 +257,7 @@ const CONTACTS = [
   { name: 'Dr .E.J.K.P. Nandani ', phone: '+94 (71) 570 7250' },
   { name: 'Mr. Buddhika', phone: '+94 (76) 555 0915' },
   { name: 'Ms. Oshini',  phone: '+94 (76) 306 7186', email: 'oshinimeshadi2001@gmail.com' },
-  { name: 'Ms. Bhawanthi',  phone: '+94 (77) 811 0785', email: 'bhawanthithambugala2000@gmail.com' },
+  { name: 'Ms. Bhawani',  phone: '+94 (77) 811 0785', email: 'bhawanthithambugala2000@gmail.com' },
 ];
 
 /* ═══════════════════════════════════════════════

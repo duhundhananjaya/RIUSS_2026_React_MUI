@@ -61,7 +61,7 @@ const DOWNLOADS = [
   { label: 'Author Instructions',            file: 'Author_Instruction.pdf' },
   { label: 'Camera Ready Submission Form',   file: 'Camera_Ready_Submission_Form.pdf' },
   { label: 'Camera Ready Template',          file: 'Camera Ready Template.docx' },
-  { label: 'CMT Instructions',               file: 'CMT instructions.pdf' },
+  { label: 'CMT Instructions',               file: 'CMT_Instructions.pdf' },
   { label: 'Event Flyer',                    file: 'Event_Flyer.pdf' },
   { label: 'Program Book',                   file: 'Program_Book.pdf' },
   { label: 'Registration Form',              url: 'https://forms.gle/zSm9FL3nBhUHtPv5A' },
@@ -72,8 +72,7 @@ const CONTACTS = [
   { name: 'Dr.E.J.K.P. Nandani ', phone: '+94 (71) 570 7250' },
   { name: 'Ms. Oshini',   phone: '+94 (76) 306 7186' },
   { name: 'Mr. Buddhika', phone: '+94 (76) 555 0915' },
-  { name: 'Ms. Oshini',   phone: '+94 (76) 306 7186' },
-  { name: 'Ms. Bhawanthi',   phone: '+94 (77) 811 0785' },
+  { name: 'Ms. Bhawani',   phone: '+94 (77) 811 0785' },
 ];
 
 /* ═══════════════════════════════════════════════
