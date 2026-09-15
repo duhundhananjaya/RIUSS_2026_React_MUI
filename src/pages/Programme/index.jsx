@@ -48,7 +48,7 @@ const KEY_AREAS = [
 
 const IMPORTANT_DATES = [
   { date: 'July 31, 2026',      label: 'Calling for Abstracts' },
-  { date: 'September 10, 2026', label: 'Abstract Submission Deadline' },
+  { date: 'September 15, 2026', label: 'Abstract Submission Deadline' },
   { date: 'October 25, 2026',   label: 'Notification of Acceptance' },
   { date: 'November 10, 2026',  label: 'Camera Ready Submission' },
   { date: 'November 4, 2026',  label: 'Symposium' },

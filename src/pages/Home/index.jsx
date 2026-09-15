@@ -225,9 +225,9 @@ const TIMELINE = [
     desc: 'Submissions are open through the online Microsoft Conference Management Toolkit (CMT) system.',
   },
   {
-    date: 'September 10',
+    date: 'September 15',
     event: 'Deadline for Submission of Abstracts',
-    desc: 'Abstracts must be submitted by 30 September 2026 to be considered for the symposium.',
+    desc: 'Abstracts must be submitted by 15 September 2026 to be considered for the symposium.',
   },
   {
     date: 'October 15',
