@@ -66,6 +66,7 @@ const DOWNLOADS = [
   { label: 'Program Book',                   file: 'Program_Book.pdf' },
   { label: 'Registration Form',              url: 'https://forms.gle/zSm9FL3nBhUHtPv5A' },
   { label: 'Sponsor Proposal',               file: 'Final Proposal.pdf' },
+   { label: 'Author Response to Reviewers',               file: 'Author_Response_to_Reviewers.docx' },
 ];
 
 const CONTACTS = [

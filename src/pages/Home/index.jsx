@@ -205,6 +205,13 @@ const SPEAKERS = [
     img: `${import.meta.env.BASE_URL}images/speakers/speaker2.png`,
     tag: 'Plenary',
   },
+  {
+    name: 'Dr. Amrit Krishna Mitra',
+    title: 'Assistant Professor, Post-Graduate Department of Chemistry',
+    affiliation: 'Bidhannagar College, India',
+    img: `${import.meta.env.BASE_URL}images/speakers/speaker3.png`,
+    tag: 'Plenary',
+  },
 ];
 
 const TIMELINE = [
