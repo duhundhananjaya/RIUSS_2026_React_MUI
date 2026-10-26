@@ -192,12 +192,12 @@ const STATS_ABOUT = [
 
 const SPEAKERS = [
   {
-    name: 'Dr. Nadeeka Rathnayake',
-    title: 'Senior Scientist, Environmental Chemistry & Geochemistry',
-    affiliation: 'Milton, Queensland, Australia',
-    img: `${import.meta.env.BASE_URL}images/speakers/speaker1.png`,
-    tag: 'Keynote',
-  },
+  name: 'Dr. Nadeeka Rathnayake',
+  title: 'PhD, MSc, BSc (Hons), MRACI CChem — Senior Scientist in Environmental Chemistry and Geochemistry',
+  affiliation: 'Hydrobiology, Queensland, Australia',
+  img: `${import.meta.env.BASE_URL}images/speakers/speaker1.png`,
+  tag: 'Keynote',
+},
   {
     name: 'Mr. Kapila Mahesh Rajapaksha',
     title: 'Director General, Central Environmental Authority',

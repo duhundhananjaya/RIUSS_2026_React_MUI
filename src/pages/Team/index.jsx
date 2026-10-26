@@ -232,6 +232,7 @@ const COMMITTEE = [
   { name: 'O. H. V. I. Ranahansa',                role: 'Committee Member',    department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/O.H.V.I.Ranahansa Committee member (L3-Bio).jpg`},
   { name: 'H. K. K. Ranaweera',                   role: 'Committee Member',    department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/H.K.K.Ranaweera Committee members Bio. Sci. Level I).jpeg`},
   { name: 'K. A. N. Kehara',                      role: 'Committee Member',    department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/K.A.N.Kehara committee member L2 BIOSCIENCE.jpg`},
+  { name: 'Y. M. Kumarasihi',                      role: 'Committee Member',    department: '',  img: `${import.meta.env.BASE_URL}images/committee_members/Y M Kumarasihi.jpg`},
 ];
 
 const ADVISORY = [
