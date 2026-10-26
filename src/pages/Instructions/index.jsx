@@ -248,7 +248,7 @@ const ACCORDION_SECTIONS = [
 ];
 
 const DOWNLOADS = [
-  { label: 'Download Author Instructions', file: 'Author_Instruction.pdf' },
+  { label: 'Download Author Instructions', file: 'Author_instruction_RIUSS2026.pdf' },
   { label: 'Download Abstract Template',   file: 'Abstract_Template.docx' },
   { label: 'Download CMT Instructions',    file: 'CMT_Instructions.pdf' },
   { label: 'Camera Ready Template',    file: 'Camera_Ready_Template.docx' },
