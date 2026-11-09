@@ -14,7 +14,7 @@ const NAV_LINKS = [
   { label: 'Registration', href: '/registration', type: 'route' },
   { label: 'Instructions', href: '/instructions', type: 'route' },
   { label: 'Team',         href: '/team',         type: 'route' },
-  { label: 'Sponsors',     href: '/sponsors',     type: 'route' },
+ /* { label: 'Sponsors',     href: '/sponsors',     type: 'route' },*/
   { label: 'Past Events',  href: '/past-events',  type: 'route' },
 ];
 
